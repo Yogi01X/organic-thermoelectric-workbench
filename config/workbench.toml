@@ -1,0 +1,16 @@
+[paths]
+root = "."
+registry = "data/registry"
+raw = "data/raw"
+normalized = "data/normalized"
+science = "data/science"
+qa = "data/qa"
+index = "index"
+
+[policy]
+raw_is_immutable = true
+keep_external_source_path = true
+require_sha256 = true
+
+[extraction]
+preferred_routes = ["jats", "tei", "latex", "pdf_text", "docling", "ocr"]

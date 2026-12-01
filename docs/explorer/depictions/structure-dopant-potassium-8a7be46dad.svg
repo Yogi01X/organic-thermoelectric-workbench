@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" baseProfile="full" xml:space="preserve" width="440px" height="280px" viewBox="0 0 440 280">
+
+<rect style="opacity:1.0;fill:#FFFFFF;stroke:none" width="440.0" height="280.0" x="0.0" y="0.0"> </rect>
+<path class="atom-0" d="M 201.8 125.9 L 205.6 125.9 L 205.6 154.2 L 201.8 154.2 L 201.8 125.9 M 217.5 125.9 L 222.7 125.9 L 211.5 138.8 L 223.6 154.2 L 218.5 154.2 L 206.5 139.0 L 217.5 125.9 " fill="#000000" />
+<path class="atom-0" d="M 225.9 131.0 L 230.9 131.0 L 230.9 125.8 L 233.1 125.8 L 233.1 131.0 L 238.2 131.0 L 238.2 132.9 L 233.1 132.9 L 233.1 138.2 L 230.9 138.2 L 230.9 132.9 L 225.9 132.9 L 225.9 131.0 " fill="#000000" />
+</svg>

@@ -1,0 +1,4 @@
+sample_id,material,temperature_K,geometry,conductivity_S_cm,seebeck_uV_K,reported_pf_uW_m_K2,recomputed_pf_uW_m_K2,source_locator,qa_flag,data_origin
+A,P3HT,300,in_plane_film,20,80,12.8,12.8,Demo table row A,pf_consistent,synthetic_demo
+B,P3HT,300,in_plane_film,50,60,25.0,18.0,Demo table row B,pf_inconsistent,synthetic_demo
+C,P3HT,300,in_plane_film,80,40,12.8,12.8,Demo table row C,pf_consistent,synthetic_demo

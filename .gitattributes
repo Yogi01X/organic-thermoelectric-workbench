@@ -1,0 +1,10 @@
+# Keep deterministic public exports byte-identical across operating systems.
+docs/explorer/index.html text eol=lf
+docs/explorer/benchmark/index.html text eol=lf
+docs/explorer/depictions/*.svg text eol=lf
+docs/demo/*.html text eol=lf
+docs/demo/*.css text eol=lf
+docs/demo/*.js text eol=lf
+docs/guide/*.html text eol=lf
+docs/guide/*.css text eol=lf
+docs/guide/*.js text eol=lf

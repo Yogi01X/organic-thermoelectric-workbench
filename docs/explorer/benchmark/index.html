@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An evidence review of matched DPPDTT thermoelectric data digitized from Figure 1d.">
+  <title>DPP figure audit · Organic Thermoelectric Database</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./benchmark.css?v=2">
+  <script type="application/json" id="benchmark-data">{"schema_version":"1.0","id":"min-dppdtt-figure-1d","material":"DPPDTT","doi":"10.1002/adfm.202212825","locator":"Figure 1d, PDF p. 3, DPPDTT magenta markers","value_origin":"digitized from published figure","pairing_basis":"calibrated cross-panel correspondence","reviewed_on":"2026-11-24","digitization_budgets":{"conductivity":0.06,"seebeck":0.04,"power_factor":0.06,"calculated_power_factor_worst_case":0.14},"source_image_sha256":"965139af68e32cc6b34604d7f79e9d73a94993cef3f8a3364219fb2432483bce","audit_sha256":"4c06962c1e0dfee3087613c89b232e8288a5083b3014e86b669356e9203334cf","joined_sha256":"0e9867ba3a049f720aff79033a3d6ce9d7c1cb1ee7df6c4f47e6cadc6ed9dd4b","points":[{"point":1,"conductivity_seebeck_panel_S_cm":7.578995522341489,"conductivity_pf_panel_S_cm":7.578995522341489,"seebeck_uV_K":354.27474818748857,"power_factor_digitized_uW_m_K2":93.91745841689972,"power_factor_calculated_uW_m_K2":95.12442542102809},{"point":2,"conductivity_seebeck_panel_S_cm":7.99673347137438,"conductivity_pf_panel_S_cm":7.99673347137438,"seebeck_uV_K":384.517859101465,"power_factor_digitized_uW_m_K2":117.26877538885456,"power_factor_calculated_uW_m_K2":118.23489024727495},{"point":3,"conductivity_seebeck_panel_S_cm":14.172821279880658,"conductivity_pf_panel_S_cm":14.172821279880658,"seebeck_uV_K":361.16952356332536,"power_factor_digitized_uW_m_K2":183.71767615786374,"power_factor_calculated_uW_m_K2":184.87513461309092},{"point":4,"conductivity_seebeck_panel_S_cm":17.882456796138875,"conductivity_pf_panel_S_cm":17.882456796138875,"seebeck_uV_K":339.2389239235275,"power_factor_digitized_uW_m_K2":202.33903041299553,"power_factor_calculated_uW_m_K2":205.79676249724568},{"point":5,"conductivity_seebeck_panel_S_cm":18.700131485896485,"conductivity_pf_panel_S_cm":18.700131485896485,"seebeck_uV_K":371.76409532948077,"power_factor_digitized_uW_m_K2":258.82004213038425,"power_factor_calculated_uW_m_K2":258.45179186480766},{"point":6,"conductivity_seebeck_panel_S_cm":26.981616249167075,"conductivity_pf_panel_S_cm":27.223969924914137,"seebeck_uV_K":302.19013828694096,"power_factor_digitized_uW_m_K2":246.62298105158243,"power_factor_calculated_uW_m_K2":246.39309677724336},{"point":7,"conductivity_seebeck_panel_S_cm":31.411406176050377,"conductivity_pf_panel_S_cm":31.693549012745166,"seebeck_uV_K":292.167036507115,"power_factor_digitized_uW_m_K2":266.4259480932369,"power_factor_calculated_uW_m_K2":268.132717392811},{"point":8,"conductivity_seebeck_panel_S_cm":100.44810490232801,"conductivity_pf_panel_S_cm":100.89821778469093,"seebeck_uV_K":187.09155874310235,"power_factor_digitized_uW_m_K2":350.8111394647722,"power_factor_calculated_uW_m_K2":351.60102638210367},{"point":9,"conductivity_seebeck_panel_S_cm":105.98458862268991,"conductivity_pf_panel_S_cm":106.45951076002025,"seebeck_uV_K":157.67486625645844,"power_factor_digitized_uW_m_K2":262.5954590432196,"power_factor_calculated_uW_m_K2":263.49213777406027},{"point":10,"conductivity_seebeck_panel_S_cm":186.16709099768278,"conductivity_pf_panel_S_cm":186.16709099768278,"seebeck_uV_K":92.13479681161034,"power_factor_digitized_uW_m_K2":158.18358922855955,"power_factor_calculated_uW_m_K2":158.03390712679786}]}</script>
+  <script src="./benchmark.js?v=2" defer></script>
+</head>
+<body>
+<main>
+  <header class="intro">
+    <div>
+      <p class="eyebrow">DPP benchmark · Figure 1d</p>
+      <h1>Peak conductivity and peak power factor occur at different points</h1>
+    </div>
+    <p>Ten DPPDTT points were digitized and matched across two plots. Select a peak to inspect the corresponding values in both panels.</p>
+  </header>
+
+  <section class="audit" aria-label="Interactive figure audit">
+    <div class="toolbar">
+      <div class="choices" role="group" aria-label="Select a peak">
+        <button type="button" id="select-pf" aria-pressed="true" disabled>Peak power factor</button>
+        <button type="button" id="select-sigma" aria-pressed="false" disabled>Peak conductivity</button>
+      </div>
+      <label for="point-select">Point <select id="point-select" disabled></select></label>
+      <a href="https://doi.org/10.1002/adfm.202212825" target="_blank" rel="noopener noreferrer">Min et al. · Figure 1d ↗</a>
+    </div>
+    <div class="plots">
+      <figure><figcaption><span>a</span> Seebeck vs conductivity</figcaption><svg id="seebeck-plot" viewBox="0 0 400 245" role="img" aria-label="Digitized conductivity versus Seebeck coefficient, ten points"></svg></figure>
+      <figure><figcaption><span>b</span> Power factor vs conductivity</figcaption><svg id="power-factor-plot" viewBox="0 0 400 245" role="img" aria-label="Digitized conductivity versus power factor, ten points"></svg></figure>
+    </div>
+    <div id="selection" class="selection" role="status">Loading calibrated figure points…</div>
+    <p class="caption">Open points show the matched figure estimates. The highlighted point is the same plotted state in both panels. Doping time and physical specimen identity remain unresolved.</p>
+  </section>
+
+  <p class="access-note">Interactive display only; standalone CSV and JSON downloads are not provided.</p>
+  <details>
+    <summary>Digitization and uncertainty</summary>
+    <p>Points were extracted from the magenta DPPDTT series. Calibration and an ordered cross-panel match used conductivity and agreement with the calculated power factor (S²σ). The table export includes both digitized and calculated power factor.</p>
+    <p>Estimated digitization budgets are 6% for conductivity, 4% for Seebeck and 6% for digitized power factor. The calculated power factor has a conservative 14% worst-case digitization budget. These budgets describe the image extraction.</p>
+  </details>
+  <!-- LOCAL_EVIDENCE -->
+</main>
+</body>
+</html>

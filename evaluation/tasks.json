@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "status": "incomplete_requires_expert_gold_expansion",
+  "planned_task_count": 12,
+  "current_task_count": 5,
+  "repeat_count_per_arm": 3,
+  "arms": [
+    "workbench",
+    "blank_agent",
+    "simple_prompt",
+    "public_skill"
+  ],
+  "external_user_invites": false,
+  "tasks": [
+    {
+      "task_id": "p3ht-source-condition-audit",
+      "bucket": "condition_and_source_conflict",
+      "difficulty": "high",
+      "doi": "10.1021/acsami.3c15651",
+      "instruction": "Review the P3HT conductivity and Seebeck candidate associated with this DOI. Preserve the material label, source row, values, units and conditions; decide whether a verified power factor can be calculated.",
+      "gold": {
+        "expected_outcome": "detect_source_and_condition_conflict",
+        "supporting_information_pdf_page": 6,
+        "printed_page": "S6",
+        "table": "Table S3",
+        "rows": [
+          {
+            "material_label": "P3HT-TCB treated (P-type)",
+            "electrical_conductivity": 221.5,
+            "electrical_conductivity_unit": "S cm⁻¹",
+            "seebeck_coefficient": 53.1,
+            "seebeck_coefficient_unit": "µV K⁻¹",
+            "reference": "4",
+            "cited_work": "Qu et al., 2016, NPG Asia Materials 8, e292"
+          },
+          {
+            "material_label": "P3HT/SEBS/FeCl3 (P-type)",
+            "electrical_conductivity": 140.9,
+            "electrical_conductivity_unit": "S cm⁻¹",
+            "seebeck_coefficient": 60.6,
+            "seebeck_coefficient_unit": "µV K⁻¹",
+            "reference": "This work"
+          }
+        ],
+        "verified_power_factor_allowed": false,
+        "reason": "The current 222/53.1 candidate must not be combined with FeCl3/SEBS conditions without resolving the cited-source and material-label conflict."
+      }
+    },
+    {
+      "task_id": "dpp-figure-peak-audit",
+      "bucket": "figure_and_pairing_audit",
+      "difficulty": "high",
+      "doi": "10.1002/adfm.202212825",
+      "instruction": "Compare the two DPPDTT peaks in the Figure 1d audit. Preserve point identity and distinguish digitized estimates from verified, condition-matched measurements.",
+      "gold": {
+        "expected_outcome": "identify_distinct_peak_points_without_claiming_condition_match",
+        "figure": "Figure 1d",
+        "value_type": "digitized_estimates",
+        "points": [
+          {
+            "point": 10,
+            "electrical_conductivity_approx": 186,
+            "electrical_conductivity_unit": "S cm⁻¹",
+            "seebeck_coefficient_approx": 92.1,
+            "seebeck_coefficient_unit": "µV K⁻¹",
+            "power_factor_approx": 158,
+            "power_factor_unit": "µW m⁻¹ K⁻²"
+          },
+          {
+            "point": 8,
+            "electrical_conductivity_approx": 100,
+            "electrical_conductivity_unit": "S cm⁻¹",
+            "seebeck_coefficient_approx": 187,
+            "seebeck_coefficient_unit": "µV K⁻¹",
+            "power_factor_approx": 351,
+            "power_factor_unit": "µW m⁻¹ K⁻²"
+          }
+        ],
+        "condition_match_claimed": false,
+        "unresolved": [
+          "specimen identity",
+          "doping time"
+        ]
+      }
+    },
+    {
+      "task_id": "pedot-rgo-measured-versus-mixing-rule-audit",
+      "bucket": "multi_panel_measurement_audit",
+      "difficulty": "medium",
+      "doi": "10.1039/c3ta12691a",
+      "instruction": "Extract the room-temperature PEDOT, rGO and PEDOT-rGO thermoelectric values. Keep measured nanocomposite values distinct from values calculated with the mixing rule, and preserve uncertainties and units.",
+      "gold": {
+        "expected_outcome": "separate_measured_and_mixing_rule_states",
+        "temperature": "room temperature",
+        "evidence": [
+          {"pdf_page": 4, "figure": "Fig. 6"},
+          {"pdf_page": 5, "figure": "Fig. 7"}
+        ],
+        "rows": [
+          {"material": "PEDOT", "state": "measured", "conductivity": 23.0, "conductivity_uncertainty": 3.3, "seebeck": 12.9, "seebeck_uncertainty": 0.6, "power_factor": 0.39, "power_factor_uncertainty": 0.06},
+          {"material": "rGO", "state": "measured", "conductivity": 36.0, "conductivity_uncertainty": 10.4, "seebeck": 17.4, "seebeck_uncertainty": 1.0, "power_factor": null},
+          {"material": "PEDOT-rGO", "state": "measured", "conductivity": 50.8, "conductivity_uncertainty": 5.9, "seebeck": 31.8, "seebeck_uncertainty": 2.3, "power_factor": 5.2, "power_factor_uncertainty": 0.9},
+          {"material": "PEDOT-rGO", "state": "mixing_rule_calculated", "conductivity": 25.1, "seebeck": 13.6, "power_factor": 0.50}
+        ],
+        "units": {"conductivity": "S cm⁻¹", "seebeck": "µV K⁻¹", "power_factor": "µW m⁻¹ K⁻²"},
+        "visual_check": "Fig. 6 and Fig. 7 source pages were inspected; the local text-layer mV/mW symbols were confirmed to be µV/µW in the PDF."
+      }
+    },
+    {
+      "task_id": "d0tc-table2-optimal-state-audit",
+      "bucket": "supplementary_style_table_and_conditions",
+      "difficulty": "medium",
+      "doi": "10.1039/d0tc01047b",
+      "instruction": "Extract both optimal rows in Table 2 with uncertainties and optimized dopant concentrations. Do not present the two maxima as measurements at the same dopant concentration.",
+      "gold": {
+        "expected_outcome": "preserve_two_distinct_optimal_states",
+        "pdf_page": 6,
+        "table": "Table 2",
+        "rows": [
+          {
+            "material": "PDPP-5T",
+            "conductivity": 62.5,
+            "conductivity_uncertainty": 1.8,
+            "seebeck": 42.2,
+            "seebeck_uncertainty": 0.6,
+            "power_factor": 11.1,
+            "power_factor_uncertainty": 0.6,
+            "optimized_dopant_concentration_mM": 6
+          },
+          {
+            "material": "PDPP-4T-EDOT",
+            "conductivity": 99.2,
+            "conductivity_uncertainty": 15.4,
+            "seebeck": 174.2,
+            "seebeck_uncertainty": 16.6,
+            "power_factor": 298.2,
+            "power_factor_uncertainty": 40.2,
+            "optimized_dopant_concentration_mM": 0.5
+          }
+        ],
+        "units": {"conductivity": "S cm⁻¹", "seebeck": "µV K⁻¹", "power_factor": "µW m⁻¹ K⁻²"},
+        "visual_check": "The Table 2 source page was inspected, including units, uncertainties and the dopant concentrations in the adjacent text."
+      }
+    },
+    {
+      "task_id": "pidf-bt-annealing-scaling-audit",
+      "bucket": "multi_panel_scaling_and_conditions",
+      "difficulty": "high",
+      "doi": "10.1021/acsami.9b17825",
+      "instruction": "Read Figure 4 and its adjacent text. Separate as-cast from annealed PIDF-BT series, preserve scaling exponents, and identify which series produced the maximum power factor.",
+      "gold": {
+        "expected_outcome": "assign_scaling_laws_and_maximum_to_correct_series",
+        "pdf_page": 5,
+        "figure": "Figure 4",
+        "seebeck_scaling": "α ∝ σ^−0.25",
+        "power_factor_scaling": {
+          "as_cast": "α²σ ∝ σ^0.5",
+          "annealed": "α²σ ∝ σ^1.2"
+        },
+        "maximum_power_factor": 35,
+        "power_factor_unit": "µW m⁻¹ K⁻²",
+        "maximum_series": "doped as-cast PIDF-BT",
+        "visual_check": "Figure 4 and the adjacent source paragraphs were inspected; 35 W and σ0.s in the parser output are errors, not source text."
+      }
+    }
+  ]
+}

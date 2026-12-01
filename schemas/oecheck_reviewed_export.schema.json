@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OECheck upstream-reviewed reliability export row",
+  "description": "One row of the exact eleven-field OECheck export accepted by the local QA sidecar importer. The review assertion is supplied upstream; this schema does not authenticate the reviewer or the package.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "source",
+    "technique",
+    "verdict",
+    "reported",
+    "estimates",
+    "corrected",
+    "check_ids",
+    "package",
+    "provenance",
+    "review_status"
+  ],
+  "properties": {
+    "record_id": {
+      "description": "Required exact database record identifier. An unmatched identifier remains explicitly unlinked; no other field is used for linkage.",
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "description": "Upstream source metadata or null, retained without using DOI or material metadata for observation linkage.",
+      "type": ["object", "null"]
+    },
+    "technique": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verdict": {
+      "enum": [
+        "PASS",
+        "CAUTION",
+        "UNRELIABLE",
+        "INSUFFICIENT DATA",
+        "NOT APPLICABLE",
+        "INVALID DATA",
+        "ERROR"
+      ]
+    },
+    "reported": {
+      "description": "The upstream reported-value object or null, preserved verbatim. It does not establish a database property or observation.",
+      "type": ["object", "null"]
+    },
+    "estimates": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/estimate"}
+    },
+    "corrected": {
+      "description": "Null, or an exact copy of one eligible estimate from this row. Only an approved review may select a correction.",
+      "oneOf": [
+        {"type": "null"},
+        {"$ref": "#/$defs/estimate"}
+      ]
+    },
+    "check_ids": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "package": {
+      "type": "object",
+      "required": ["name", "version", "framework"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "version": {"type": "string", "minLength": 1},
+        "framework": {"type": "string", "minLength": 1}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["input_sha256", "ruleset_version"],
+      "properties": {
+        "input_sha256": {
+          "description": "Upstream assertion of the reviewed input digest; it is not recomputed or authenticated by the importer.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ruleset_version": {"type": "string", "minLength": 1}
+      }
+    },
+    "review_status": {
+      "enum": ["approved", "rejected"]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {"review_status": {"const": "rejected"}},
+        "required": ["review_status"]
+      },
+      "then": {
+        "properties": {"corrected": {"type": "null"}}
+      }
+    }
+  ],
+  "$defs": {
+    "estimate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "estimate_id",
+        "quantity",
+        "value",
+        "unit",
+        "method",
+        "eligible",
+        "assumptions",
+        "valid_window",
+        "uncertainty",
+        "caveat",
+        "as_reported"
+      ],
+      "properties": {
+        "estimate_id": {"type": "string", "minLength": 1},
+        "quantity": {"type": "string"},
+        "value": {
+          "description": "Finite JSON number; the importer also rejects non-finite literals and overflow.",
+          "type": "number"
+        },
+        "unit": {"type": "string"},
+        "method": {"type": "string"},
+        "eligible": {
+          "description": "Only true makes this estimate eligible for selection as corrected.",
+          "type": "boolean"
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "valid_window": {"type": ["object", "null"]},
+        "uncertainty": {"type": ["object", "null"]},
+        "caveat": {"type": "string"},
+        "as_reported": {
+          "description": "The original reported representation supplied by OECheck; retained unchanged."
+        }
+      }
+    }
+  }
+}

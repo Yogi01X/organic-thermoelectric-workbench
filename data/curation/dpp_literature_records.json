@@ -1,0 +1,473 @@
+{
+  "schema_version": "1.0",
+  "description": "Curated DPP literature observations. Every value is a number printed in the cited paper; conditions distinguish distinct samples and optima.",
+  "records": [
+    {
+      "record_id": "horates:p_type:Feuil1:10",
+      "material": "PDPP-3T",
+      "dataset_type": "p_type",
+      "condition": {
+        "polymer": "PDPP-3T",
+        "dopant": "Magic Blue",
+        "doping_method": "sequential immersion",
+        "dopant_ratio_raw": "sample N_v(UV Vis) = 0.7 × 10^26 m^-3",
+        "solvent_dopant": "acetonitrile/chloroform (3:1 v/v)",
+        "processing_method_polymer": "spin-coated film",
+        "form_of_sample": "thin film"
+      },
+      "source": {
+        "doi": ["10.1002/aelm.202000249"],
+        "reference": "Hofmann et al. Chemical Doping of Conjugated Polymers with the Strong Oxidant Magic Blue. Advanced Electronic Materials 2020, 6, 2000249."
+      },
+      "source_anchor": {
+        "source_id": "paper:10.1002/aelm.202000249",
+        "dataset": "DPP_LITERATURE",
+        "doi": ["10.1002/aelm.202000249"],
+        "printed_page": 5,
+        "table_id": "Table 1, row 1",
+        "coordinate_status": "full_text_table_read",
+        "text_quote": "N_v=0.7±0.1 [10^26 m−3], σ=0.10±0.01 S cm−1, μ=0.009±0.001 cm2 V−1 s−1"
+      },
+      "observations": [
+        {
+          "property_id": "charge_carrier_density",
+          "property_label_in_source": "N_v(UV Vis)",
+          "value_raw": "0.7 ± 0.1",
+          "value": 0.7,
+          "uncertainty": 0.1,
+          "unit": "10^26 m^-3",
+          "method_raw": "spectroelectrochemistry and chronoamperometry",
+          "determination_method": "uv_vis_spectroelectrochemistry_chronoamperometry",
+          "temperature_raw": null
+        },
+        {
+          "property_id": "charge_carrier_mobility",
+          "property_label_in_source": "μ",
+          "value_raw": "0.009 ± 0.001",
+          "value": 0.009,
+          "uncertainty": 0.001,
+          "unit": "cm^2 V^-1 s^-1",
+          "method_raw": "μ = σ/(e N_v(UV Vis)), as reported by the authors",
+          "determination_method": "author_reported_from_sigma_over_eN",
+          "value_basis": "author_derived_reported_value",
+          "temperature_raw": null
+        }
+      ]
+    },
+    {
+      "record_id": "horates:p_type:Feuil1:11",
+      "material": "PDPP-3T",
+      "dataset_type": "p_type",
+      "condition": {
+        "polymer": "PDPP-3T",
+        "dopant": "Magic Blue",
+        "doping_method": "sequential immersion",
+        "dopant_ratio_raw": "sample N_v(UV Vis) = 1.6 × 10^26 m^-3",
+        "solvent_dopant": "acetonitrile/chloroform (3:1 v/v)",
+        "processing_method_polymer": "spin-coated film",
+        "form_of_sample": "thin film"
+      },
+      "source": {
+        "doi": ["10.1002/aelm.202000249"],
+        "reference": "Hofmann et al. Advanced Electronic Materials 2020, 6, 2000249."
+      },
+      "source_anchor": {
+        "source_id": "paper:10.1002/aelm.202000249",
+        "dataset": "DPP_LITERATURE",
+        "doi": ["10.1002/aelm.202000249"],
+        "printed_page": 5,
+        "table_id": "Table 1, row 2",
+        "coordinate_status": "full_text_table_read",
+        "text_quote": "N_v=1.6±0.2 [10^26 m−3], σ=3.6±0.4 S cm−1, μ=0.14±0.02 cm2 V−1 s−1"
+      },
+      "observations": [
+        {
+          "property_id": "charge_carrier_density",
+          "property_label_in_source": "N_v(UV Vis)",
+          "value_raw": "1.6 ± 0.2",
+          "value": 1.6,
+          "uncertainty": 0.2,
+          "unit": "10^26 m^-3",
+          "method_raw": "spectroelectrochemistry and chronoamperometry",
+          "determination_method": "uv_vis_spectroelectrochemistry_chronoamperometry",
+          "temperature_raw": null
+        },
+        {
+          "property_id": "charge_carrier_mobility",
+          "property_label_in_source": "μ",
+          "value_raw": "0.14 ± 0.02",
+          "value": 0.14,
+          "uncertainty": 0.02,
+          "unit": "cm^2 V^-1 s^-1",
+          "method_raw": "μ = σ/(e N_v(UV Vis)), as reported by the authors",
+          "determination_method": "author_reported_from_sigma_over_eN",
+          "value_basis": "author_derived_reported_value",
+          "temperature_raw": null
+        }
+      ]
+    },
+    {
+      "record_id": "horates:p_type:Feuil1:12",
+      "material": "PDPP-3T",
+      "dataset_type": "p_type",
+      "condition": {
+        "polymer": "PDPP-3T",
+        "dopant": "Magic Blue",
+        "doping_method": "sequential immersion",
+        "dopant_ratio_raw": "sample N_v(UV Vis) = 2.7 × 10^26 m^-3",
+        "solvent_dopant": "acetonitrile/chloroform (3:1 v/v)",
+        "processing_method_polymer": "spin-coated film",
+        "form_of_sample": "thin film"
+      },
+      "source": {
+        "doi": ["10.1002/aelm.202000249"],
+        "reference": "Hofmann et al. Advanced Electronic Materials 2020, 6, 2000249."
+      },
+      "source_anchor": {
+        "source_id": "paper:10.1002/aelm.202000249",
+        "dataset": "DPP_LITERATURE",
+        "doi": ["10.1002/aelm.202000249"],
+        "printed_page": 5,
+        "table_id": "Table 1, row 3",
+        "coordinate_status": "full_text_table_read",
+        "text_quote": "N_v=2.7±0.3 [10^26 m−3], σ=22±2 S cm−1, μ=0.51±0.07 cm2 V−1 s−1"
+      },
+      "observations": [
+        {
+          "property_id": "charge_carrier_density",
+          "property_label_in_source": "N_v(UV Vis)",
+          "value_raw": "2.7 ± 0.3",
+          "value": 2.7,
+          "uncertainty": 0.3,
+          "unit": "10^26 m^-3",
+          "method_raw": "spectroelectrochemistry and chronoamperometry",
+          "determination_method": "uv_vis_spectroelectrochemistry_chronoamperometry",
+          "temperature_raw": null
+        },
+        {
+          "property_id": "charge_carrier_mobility",
+          "property_label_in_source": "μ",
+          "value_raw": "0.51 ± 0.07",
+          "value": 0.51,
+          "uncertainty": 0.07,
+          "unit": "cm^2 V^-1 s^-1",
+          "method_raw": "μ = σ/(e N_v(UV Vis)), as reported by the authors",
+          "determination_method": "author_reported_from_sigma_over_eN",
+          "value_basis": "author_derived_reported_value",
+          "temperature_raw": null
+        }
+      ]
+    },
+    {
+      "record_id": "literature:dpp:wang2021:dppttt-p21wt",
+      "material": "DPPTTT",
+      "dataset_type": "p_type",
+      "condition": {
+        "polymer": "DPPTTT",
+        "dopant": "FeCl3",
+        "dopant_ratio_raw": "21 wt% FeCl3",
+        "solvent_polymer": "o-dichlorobenzene",
+        "solvent_dopant": "nitromethane",
+        "processing_method_solvent": "mixed solution dropped on glass and dried at room temperature",
+        "doping_method": "mixed-solution drop casting",
+        "form_of_sample": "thin film"
+      },
+      "source": {
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "reference": "Wang et al. P-Type Chemical Doping-Induced High Bipolar Electrical Conductivities in a Thermoelectric Donor–Acceptor Copolymer. CCS Chemistry 2021, 3, 2482–2493."
+      },
+      "source_anchor": {
+        "source_id": "paper:10.31635/ccschem.021.202101070",
+        "dataset": "DPP_LITERATURE",
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "printed_page": 2484,
+        "figure_id": "Figure 2",
+        "panel": "a",
+        "coordinate_status": "full_text_number_read",
+        "text_quote": "The electrical conductivity ... maximum of 130.6 S/cm at the FeCl3 concentration of 21 wt %."
+      },
+      "observations": [
+        {
+          "property_id": "electrical_conductivity",
+          "property_label_in_source": "Electrical conductivity, maximum p-type",
+          "value_raw": "130.6",
+          "value": 130.6,
+          "unit": "S/cm",
+          "method_raw": "film conductivity at room temperature",
+          "determination_method": "film_electrical_conductivity",
+          "temperature_raw": "room temperature"
+        }
+      ]
+    },
+    {
+      "record_id": "literature:dpp:wang2021:dppttt-p-optimum",
+      "material": "DPPTTT",
+      "dataset_type": "p_type",
+      "condition": {
+        "polymer": "DPPTTT",
+        "dopant": "FeCl3",
+        "dopant_ratio_raw": "highest p-type PF sample; exact concentration not stated in the main-text sentence",
+        "doping_method": "mixed-solution drop casting",
+        "form_of_sample": "thin film"
+      },
+      "source": {
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "reference": "Wang et al. CCS Chemistry 2021, 3, 2482–2493."
+      },
+      "source_anchor": {
+        "source_id": "paper:10.31635/ccschem.021.202101070",
+        "dataset": "DPP_LITERATURE",
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "printed_page": 2483,
+        "figure_id": "Supporting Information Figure S7",
+        "coordinate_status": "main_text_value_with_si_pointer",
+        "text_quote": "p-type thermoelectric power factor of 23.4 μW/(mK2)"
+      },
+      "observations": [
+        {
+          "property_id": "power_factor",
+          "property_label_in_source": "p-type thermoelectric power factor",
+          "value_raw": "23.4",
+          "value": 23.4,
+          "unit": "μW/(m K^2)",
+          "method_raw": "reported optimum; see Supporting Information Figure S7",
+          "determination_method": "reported_power_factor",
+          "temperature_raw": "room temperature"
+        }
+      ]
+    },
+    {
+      "record_id": "literature:dpp:wang2021:dppttt-p10wt",
+      "material": "DPPTTT",
+      "dataset_type": "p_type",
+      "condition": {
+        "polymer": "DPPTTT",
+        "dopant": "FeCl3",
+        "dopant_ratio_raw": "10 wt% FeCl3",
+        "doping_method": "mixed-solution drop casting",
+        "form_of_sample": "thin film"
+      },
+      "source": {
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "reference": "Wang et al. CCS Chemistry 2021, 3, 2482–2493."
+      },
+      "source_anchor": {
+        "source_id": "paper:10.31635/ccschem.021.202101070",
+        "dataset": "DPP_LITERATURE",
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "printed_page": 2484,
+        "figure_id": "Figure 2",
+        "panel": "b",
+        "coordinate_status": "full_text_number_read",
+        "text_quote": "The Seebeck coefficient of DPPTTT(FeCl3)−10 wt % was +223 μV/K"
+      },
+      "observations": [
+        {
+          "property_id": "seebeck_coefficient",
+          "property_label_in_source": "Seebeck coefficient",
+          "value_raw": "+223",
+          "value": 223.0,
+          "unit": "μV/K",
+          "method_raw": "film Seebeck coefficient at room temperature",
+          "determination_method": "film_seebeck_coefficient",
+          "temperature_raw": "room temperature"
+        }
+      ]
+    },
+    {
+      "record_id": "literature:dpp:wang2021:dppttt-n47wt",
+      "material": "DPPTTT",
+      "dataset_type": "n_type",
+      "condition": {
+        "polymer": "DPPTTT",
+        "dopant": "FeCl3",
+        "dopant_ratio_raw": "47 wt% FeCl3",
+        "doping_method": "mixed-solution drop casting",
+        "form_of_sample": "thin film"
+      },
+      "source": {
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "reference": "Wang et al. CCS Chemistry 2021, 3, 2482–2493."
+      },
+      "source_anchor": {
+        "source_id": "paper:10.31635/ccschem.021.202101070",
+        "dataset": "DPP_LITERATURE",
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "printed_page": 2485,
+        "figure_id": "Figure 2",
+        "panel": "a,b",
+        "coordinate_status": "full_text_number_read",
+        "text_quote": "The maximum n-type electrical conductivity ... 14.2 S/cm (DPPTTT(FeCl3)−47 wt %)"
+      },
+      "observations": [
+        {
+          "property_id": "electrical_conductivity",
+          "property_label_in_source": "Electrical conductivity, maximum n-type",
+          "value_raw": "14.2",
+          "value": 14.2,
+          "unit": "S/cm",
+          "method_raw": "film conductivity at room temperature",
+          "determination_method": "film_electrical_conductivity",
+          "temperature_raw": "room temperature"
+        }
+      ]
+    },
+    {
+      "record_id": "literature:dpp:wang2021:dppttt-n84wt",
+      "material": "DPPTTT",
+      "dataset_type": "n_type",
+      "condition": {
+        "polymer": "DPPTTT",
+        "dopant": "FeCl3",
+        "dopant_ratio_raw": "84 wt% FeCl3",
+        "doping_method": "mixed-solution drop casting",
+        "form_of_sample": "thin film"
+      },
+      "source": {
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "reference": "Wang et al. CCS Chemistry 2021, 3, 2482–2493."
+      },
+      "source_anchor": {
+        "source_id": "paper:10.31635/ccschem.021.202101070",
+        "dataset": "DPP_LITERATURE",
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "printed_page": 2485,
+        "figure_id": "Figure 2",
+        "panel": "b",
+        "coordinate_status": "full_text_number_read",
+        "text_quote": "maximum Seebeck coefficient were ... −78.9 μV/K (DPPTTT(FeCl3)−84 wt %)"
+      },
+      "observations": [
+        {
+          "property_id": "seebeck_coefficient",
+          "property_label_in_source": "Seebeck coefficient, maximum negative magnitude",
+          "value_raw": "−78.9",
+          "value": -78.9,
+          "unit": "μV/K",
+          "method_raw": "film Seebeck coefficient at room temperature",
+          "determination_method": "film_seebeck_coefficient",
+          "temperature_raw": "room temperature"
+        }
+      ]
+    },
+    {
+      "record_id": "literature:dpp:wang2021:dppttt-n-optimum",
+      "material": "DPPTTT",
+      "dataset_type": "n_type",
+      "condition": {
+        "polymer": "DPPTTT",
+        "dopant": "FeCl3",
+        "dopant_ratio_raw": "highest n-type PF sample; exact concentration not stated in the main-text sentence",
+        "doping_method": "mixed-solution drop casting",
+        "form_of_sample": "thin film"
+      },
+      "source": {
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "reference": "Wang et al. CCS Chemistry 2021, 3, 2482–2493."
+      },
+      "source_anchor": {
+        "source_id": "paper:10.31635/ccschem.021.202101070",
+        "dataset": "DPP_LITERATURE",
+        "doi": ["10.31635/ccschem.021.202101070"],
+        "printed_page": 2483,
+        "figure_id": "Supporting Information Figure S7",
+        "coordinate_status": "main_text_value_with_si_pointer",
+        "text_quote": "high n-type thermoelectric power factor of 0.66 μW/(mK2)"
+      },
+      "observations": [
+        {
+          "property_id": "power_factor",
+          "property_label_in_source": "n-type thermoelectric power factor",
+          "value_raw": "0.66",
+          "value": 0.66,
+          "unit": "μW/(m K^2)",
+          "method_raw": "reported optimum; see Supporting Information Figure S7",
+          "determination_method": "reported_power_factor",
+          "temperature_raw": "room temperature"
+        }
+      ]
+    },
+    {
+      "record_id": "literature:dpp:chemmater2026:dppt-f4tcnq-before-anneal",
+      "material": "DPP-C6C8-T",
+      "dataset_type": "p_type",
+      "condition": {
+        "polymer": "DPP-C6C8-T",
+        "dopant": "F4TCNQ",
+        "dopant_ratio_raw": "18 mol% F4TCNQ",
+        "solvent_polymer": "chlorobenzene",
+        "processing_method_polymer": "spin-coated onto Au-patterned substrate",
+        "form_of_sample": "thin film",
+        "thermal_history": "as-prepared, before annealing",
+        "atmosphere_of_te_measurement": "nitrogen glovebox"
+      },
+      "source": {
+        "doi": ["10.1021/acs.chemmater.5c02923"],
+        "reference": "Tuning Thermal Stability through Dopant Size in Chemically Doped DPP–Thiophene Polymers. Chemistry of Materials 2026, 38, 2293."
+      },
+      "source_anchor": {
+        "source_id": "paper:10.1021/acs.chemmater.5c02923",
+        "dataset": "DPP_LITERATURE",
+        "doi": ["10.1021/acs.chemmater.5c02923"],
+        "figure_id": "Figure 2",
+        "panel": "f",
+        "coordinate_status": "full_text_number_read",
+        "text_quote": "in-plane conductivity ... 4.6 ± 0.9 × 10–2 S cm–1 ... before annealing."
+      },
+      "observations": [
+        {
+          "property_id": "electrical_conductivity",
+          "property_label_in_source": "In-plane electrical conductivity before thermal annealing",
+          "value_raw": "4.6 ± 0.9 × 10^-2",
+          "value": 0.046,
+          "uncertainty": 0.009,
+          "unit": "S cm^-1",
+          "method_raw": "in-plane conductivity, Au-patterned devices; as-prepared film",
+          "determination_method": "in_plane_film_conductivity",
+          "temperature_raw": null
+        }
+      ]
+    },
+    {
+      "record_id": "literature:dpp:chemmater2026:dppt-f4tcnq-after-anneal",
+      "material": "DPP-C6C8-T",
+      "dataset_type": "p_type",
+      "condition": {
+        "polymer": "DPP-C6C8-T",
+        "dopant": "F4TCNQ",
+        "dopant_ratio_raw": "18 mol% F4TCNQ",
+        "solvent_polymer": "chlorobenzene",
+        "processing_method_polymer": "spin-coated onto Au-patterned substrate",
+        "form_of_sample": "thin film",
+        "thermal_history": "120 °C for 30 min in N2, then conductivity measurement",
+        "atmosphere_of_te_measurement": "nitrogen glovebox"
+      },
+      "source": {
+        "doi": ["10.1021/acs.chemmater.5c02923"],
+        "reference": "Tuning Thermal Stability through Dopant Size in Chemically Doped DPP–Thiophene Polymers. Chemistry of Materials 2026, 38, 2293."
+      },
+      "source_anchor": {
+        "source_id": "paper:10.1021/acs.chemmater.5c02923",
+        "dataset": "DPP_LITERATURE",
+        "doi": ["10.1021/acs.chemmater.5c02923"],
+        "figure_id": "Figure 2",
+        "panel": "f",
+        "coordinate_status": "full_text_number_read",
+        "text_quote": "decreases ... to 2.0 ± 1.9 × 10–3 S cm–1, after annealing at 120 °C for 30 min in N2."
+      },
+      "observations": [
+        {
+          "property_id": "electrical_conductivity",
+          "property_label_in_source": "In-plane electrical conductivity after thermal annealing",
+          "value_raw": "2.0 ± 1.9 × 10^-3",
+          "value": 0.002,
+          "uncertainty": 0.0019,
+          "unit": "S cm^-1",
+          "method_raw": "in-plane conductivity after 120 °C for 30 min in N2",
+          "determination_method": "in_plane_film_conductivity",
+          "temperature_raw": "annealed at 120 °C; measurement temperature not explicitly stated"
+        }
+      ]
+    }
+  ]
+}

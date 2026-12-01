@@ -1,0 +1,962 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Five born-digital HORATES PDFs queued for structure figure extraction; no proposed structure is asserted yet.",
+  "records": [
+    {
+      "queue_id": "structure_extract:horates_10_3390_molecules26040963",
+      "paper_id": "horates_10_3390_molecules26040963",
+      "version_id": "zotero_fb97f6490f",
+      "source_id": "src_fb97f6490f20c679",
+      "managed_pdf": "data/raw/fb97f6490f20c679_Xie et al. - 2021 - Effect of side chain substituent volume on thermoelectric properties of IDT-based conjugated polymer.pdf",
+      "normalized_path": "data/normalized/horates_10_3390_molecules26040963/zotero_fb97f6490f",
+      "candidate_methods": [
+        "chemscraper",
+        "decimer-segmentation",
+        "decimer-image-transformer"
+      ],
+      "preferred_targets": [
+        "small_molecule_dopants",
+        "monomers"
+      ],
+      "polymer_repeat_unit_policy": "manual_expert_encoding; OSR proposals require human review",
+      "source_type": "literature_extracted",
+      "review_status": "pending_literature_verification",
+      "status": "pending_manual_extraction",
+      "figure_count": 209,
+      "figure_candidates": [
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-1-1",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-1-1",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-1-2",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-1-2",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-1-3",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-1-3",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-1-4",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-1-4",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-1-5",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-1-5",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-1",
+          "pdf_page": 4,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-1",
+            "pdf_page": 4,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-2",
+          "pdf_page": 4,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-2",
+            "pdf_page": 4,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-3",
+          "pdf_page": 4,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-3",
+            "pdf_page": 4,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-4",
+          "pdf_page": 4,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-4",
+            "pdf_page": 4,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-5",
+          "pdf_page": 4,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-5",
+            "pdf_page": 4,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-6",
+          "pdf_page": 4,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-6",
+            "pdf_page": 4,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-7",
+          "pdf_page": 4,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_3390_molecules26040963",
+            "version_id": "zotero_fb97f6490f",
+            "figure": "horates_10_3390_molecules26040963:zotero_fb97f6490f:image-4-7",
+            "pdf_page": 4,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "queue_id": "structure_extract:horates_10_1002_aelm_202201293",
+      "paper_id": "horates_10_1002_aelm_202201293",
+      "version_id": "zotero_f073b2181d",
+      "source_id": "src_f073b2181d89d842",
+      "managed_pdf": "data/raw/f073b2181d89d842_Kim et al. - 2023 - Effects of connecting polymer structure and morphology at inter-tube junctions on the thermoelectric.pdf",
+      "normalized_path": "data/normalized/horates_10_1002_aelm_202201293/zotero_f073b2181d",
+      "candidate_methods": [
+        "chemscraper",
+        "decimer-segmentation",
+        "decimer-image-transformer"
+      ],
+      "preferred_targets": [
+        "small_molecule_dopants",
+        "monomers"
+      ],
+      "polymer_repeat_unit_policy": "manual_expert_encoding; OSR proposals require human review",
+      "source_type": "literature_extracted",
+      "review_status": "pending_literature_verification",
+      "status": "pending_manual_extraction",
+      "figure_count": 7,
+      "figure_candidates": [
+        {
+          "figure_id": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-1-1",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_202201293",
+            "version_id": "zotero_f073b2181d",
+            "figure": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-1-1",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-1-2",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_202201293",
+            "version_id": "zotero_f073b2181d",
+            "figure": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-1-2",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-3-1",
+          "pdf_page": 3,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_202201293",
+            "version_id": "zotero_f073b2181d",
+            "figure": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-3-1",
+            "pdf_page": 3,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-4-1",
+          "pdf_page": 4,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_202201293",
+            "version_id": "zotero_f073b2181d",
+            "figure": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-4-1",
+            "pdf_page": 4,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-6-1",
+          "pdf_page": 6,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_202201293",
+            "version_id": "zotero_f073b2181d",
+            "figure": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-6-1",
+            "pdf_page": 6,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-7-1",
+          "pdf_page": 7,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_202201293",
+            "version_id": "zotero_f073b2181d",
+            "figure": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-7-1",
+            "pdf_page": 7,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-8-1",
+          "pdf_page": 8,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_202201293",
+            "version_id": "zotero_f073b2181d",
+            "figure": "horates_10_1002_aelm_202201293:zotero_f073b2181d:image-8-1",
+            "pdf_page": 8,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "queue_id": "structure_extract:horates_10_1002_aelm_201900945",
+      "paper_id": "horates_10_1002_aelm_201900945",
+      "version_id": "zotero_2d24118211",
+      "source_id": "src_2d241182114076a4",
+      "managed_pdf": "data/raw/2d241182114076a4_Guo et al. - 2020 - Doping high-mobility donor–acceptor copolymer semiconductors with an organic salt for high-performan.pdf",
+      "normalized_path": "data/normalized/horates_10_1002_aelm_201900945/zotero_2d24118211",
+      "candidate_methods": [
+        "chemscraper",
+        "decimer-segmentation",
+        "decimer-image-transformer"
+      ],
+      "preferred_targets": [
+        "small_molecule_dopants",
+        "monomers"
+      ],
+      "polymer_repeat_unit_policy": "manual_expert_encoding; OSR proposals require human review",
+      "source_type": "literature_extracted",
+      "review_status": "pending_literature_verification",
+      "status": "pending_manual_extraction",
+      "figure_count": 6,
+      "figure_candidates": [
+        {
+          "figure_id": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-1-1",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_201900945",
+            "version_id": "zotero_2d24118211",
+            "figure": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-1-1",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-1-2",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_201900945",
+            "version_id": "zotero_2d24118211",
+            "figure": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-1-2",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-3-1",
+          "pdf_page": 3,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_201900945",
+            "version_id": "zotero_2d24118211",
+            "figure": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-3-1",
+            "pdf_page": 3,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-3-2",
+          "pdf_page": 3,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_201900945",
+            "version_id": "zotero_2d24118211",
+            "figure": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-3-2",
+            "pdf_page": 3,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-4-1",
+          "pdf_page": 4,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_201900945",
+            "version_id": "zotero_2d24118211",
+            "figure": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-4-1",
+            "pdf_page": 4,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-5-1",
+          "pdf_page": 5,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_aelm_201900945",
+            "version_id": "zotero_2d24118211",
+            "figure": "horates_10_1002_aelm_201900945:zotero_2d24118211:image-5-1",
+            "pdf_page": 5,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "queue_id": "structure_extract:horates_10_1002_adma_202006694",
+      "paper_id": "horates_10_1002_adma_202006694",
+      "version_id": "zotero_be605397e3",
+      "source_id": "src_be605397e3b3a910",
+      "managed_pdf": "data/raw/be605397e3b3a910_Liu et al. - 2021 - Amphipathic Side Chain of a Conjugated Polymer Opt.pdf",
+      "normalized_path": "data/normalized/horates_10_1002_adma_202006694/zotero_be605397e3",
+      "candidate_methods": [
+        "chemscraper",
+        "decimer-segmentation",
+        "decimer-image-transformer"
+      ],
+      "preferred_targets": [
+        "small_molecule_dopants",
+        "monomers"
+      ],
+      "polymer_repeat_unit_policy": "manual_expert_encoding; OSR proposals require human review",
+      "source_type": "literature_extracted",
+      "review_status": "pending_literature_verification",
+      "status": "pending_manual_extraction",
+      "figure_count": 7,
+      "figure_candidates": [
+        {
+          "figure_id": "horates_10_1002_adma_202006694:zotero_be605397e3:image-1-1",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_adma_202006694",
+            "version_id": "zotero_be605397e3",
+            "figure": "horates_10_1002_adma_202006694:zotero_be605397e3:image-1-1",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_adma_202006694:zotero_be605397e3:image-1-2",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_adma_202006694",
+            "version_id": "zotero_be605397e3",
+            "figure": "horates_10_1002_adma_202006694:zotero_be605397e3:image-1-2",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_adma_202006694:zotero_be605397e3:image-3-1",
+          "pdf_page": 3,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_adma_202006694",
+            "version_id": "zotero_be605397e3",
+            "figure": "horates_10_1002_adma_202006694:zotero_be605397e3:image-3-1",
+            "pdf_page": 3,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_adma_202006694:zotero_be605397e3:image-5-1",
+          "pdf_page": 5,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_adma_202006694",
+            "version_id": "zotero_be605397e3",
+            "figure": "horates_10_1002_adma_202006694:zotero_be605397e3:image-5-1",
+            "pdf_page": 5,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_adma_202006694:zotero_be605397e3:image-6-1",
+          "pdf_page": 6,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_adma_202006694",
+            "version_id": "zotero_be605397e3",
+            "figure": "horates_10_1002_adma_202006694:zotero_be605397e3:image-6-1",
+            "pdf_page": 6,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_adma_202006694:zotero_be605397e3:image-6-2",
+          "pdf_page": 6,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_adma_202006694",
+            "version_id": "zotero_be605397e3",
+            "figure": "horates_10_1002_adma_202006694:zotero_be605397e3:image-6-2",
+            "pdf_page": 6,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_1002_adma_202006694:zotero_be605397e3:image-7-1",
+          "pdf_page": 7,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_1002_adma_202006694",
+            "version_id": "zotero_be605397e3",
+            "figure": "horates_10_1002_adma_202006694:zotero_be605397e3:image-7-1",
+            "pdf_page": 7,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              782.3619995117188
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "queue_id": "structure_extract:horates_10_7567_apex_9_125103",
+      "paper_id": "horates_10_7567_apex_9_125103",
+      "version_id": "zotero_3ddf3d7ef4",
+      "source_id": "src_3ddf3d7ef4acf4c3",
+      "managed_pdf": "data/raw/3ddf3d7ef4acf4c3_Hayashi et al. - 2016 - Improvement of thermoelectric performance of single-wall carbon nanotubes by heavy doping effect of.pdf",
+      "normalized_path": "data/normalized/horates_10_7567_apex_9_125103/zotero_3ddf3d7ef4",
+      "candidate_methods": [
+        "chemscraper",
+        "decimer-segmentation",
+        "decimer-image-transformer"
+      ],
+      "preferred_targets": [
+        "small_molecule_dopants",
+        "monomers"
+      ],
+      "polymer_repeat_unit_policy": "manual_expert_encoding; OSR proposals require human review",
+      "source_type": "literature_extracted",
+      "review_status": "pending_literature_verification",
+      "status": "pending_manual_extraction",
+      "figure_count": 6,
+      "figure_candidates": [
+        {
+          "figure_id": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-1-1",
+          "pdf_page": 1,
+          "bbox": [
+            0,
+            0,
+            595.0,
+            842.0
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_7567_apex_9_125103",
+            "version_id": "zotero_3ddf3d7ef4",
+            "figure": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-1-1",
+            "pdf_page": 1,
+            "bbox": [
+              0,
+              0,
+              595.0,
+              842.0
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-2-1",
+          "pdf_page": 2,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_7567_apex_9_125103",
+            "version_id": "zotero_3ddf3d7ef4",
+            "figure": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-2-1",
+            "pdf_page": 2,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-3-1",
+          "pdf_page": 3,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_7567_apex_9_125103",
+            "version_id": "zotero_3ddf3d7ef4",
+            "figure": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-3-1",
+            "pdf_page": 3,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-3-2",
+          "pdf_page": 3,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_7567_apex_9_125103",
+            "version_id": "zotero_3ddf3d7ef4",
+            "figure": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-3-2",
+            "pdf_page": 3,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-3-3",
+          "pdf_page": 3,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_7567_apex_9_125103",
+            "version_id": "zotero_3ddf3d7ef4",
+            "figure": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-3-3",
+            "pdf_page": 3,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        },
+        {
+          "figure_id": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-4-1",
+          "pdf_page": 4,
+          "bbox": [
+            0,
+            0,
+            595.2760009765625,
+            841.8900146484375
+          ],
+          "source_anchor": {
+            "paper_id": "horates_10_7567_apex_9_125103",
+            "version_id": "zotero_3ddf3d7ef4",
+            "figure": "horates_10_7567_apex_9_125103:zotero_3ddf3d7ef4:image-4-1",
+            "pdf_page": 4,
+            "bbox": [
+              0,
+              0,
+              595.2760009765625,
+              841.8900146484375
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

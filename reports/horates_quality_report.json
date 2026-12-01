@@ -1,0 +1,3761 @@
+{
+  "schema_version": "1.0",
+  "record_count": 311,
+  "observation_count": 869,
+  "numeric_observation_count": 813,
+  "doi_linked_observation_count": 808,
+  "zotero_linked_observation_count": 542,
+  "source_id_linked_observation_count": 556,
+  "parse_kinds": {
+    "failed": 56,
+    "exact": 776,
+    "scientific": 9,
+    "approx": 14,
+    "scalar_with_uncertainty": 8,
+    "scalar": 6
+  },
+  "quality_statuses": {
+    "failed": 56,
+    "unverified": 703,
+    "verified": 8,
+    "needs_review": 87,
+    "partial": 15
+  },
+  "quality_flags": {
+    "parse_failed": 56,
+    "resolved_via_literature_correction": 14,
+    "pf_consistency_failed": 21,
+    "pf_consistent_with_sigma_seebeck": 138,
+    "trailing_text": 33,
+    "out_of_bounds": 7,
+    "suspect_unit": 4,
+    "loose_sci_notation": 6,
+    "approximate": 14,
+    "value_disputed_literature": 5,
+    "temperature_multiple_values": 14,
+    "decimal_comma": 3,
+    "negative_seebeck_p_type": 1,
+    "pf_cross_extrema_pairing_excluded": 3,
+    "pf_independent_extremum": 1,
+    "pf_suspect_unit_factor_1000": 1,
+    "same_value_across_geometry": 2,
+    "pf_pairing_condition_incomplete": 2
+  },
+  "physical_pair_count": 210,
+  "pf_comparison_count": 173,
+  "no_reported_pf_pair_count": 37,
+  "inconsistent_pf_count": 21,
+  "suspect_unit_factor_count": 1,
+  "duplicate_group_count": 0,
+  "duplicate_observation_count": 0,
+  "output": "data/science/horates_observations.jsonl",
+  "review_item_count": 155,
+  "review_items": [
+    {
+      "observation_id": "horates_obs_203afca5df90c7e8",
+      "record_id": "horates:n_type:Feuil1:2",
+      "property_id": "power_factor",
+      "value_raw": "(in plane)",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 2,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_203afca5df90c7e8"
+    },
+    {
+      "observation_id": "horates_obs_3c188b84204de3ee",
+      "record_id": "horates:n_type:Feuil1:2",
+      "property_id": "power_factor",
+      "value_raw": "(out of plane)",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 2,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_3c188b84204de3ee"
+    },
+    {
+      "observation_id": "horates_obs_3184e5b19980976e",
+      "record_id": "horates:n_type:Feuil1:3",
+      "property_id": "electrical_conductivity",
+      "value_raw": "[S/cm]",
+      "value": null,
+      "unit": "S cm⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_3184e5b19980976e"
+    },
+    {
+      "observation_id": "horates_obs_997fd23df820edcc",
+      "record_id": "horates:n_type:Feuil1:3",
+      "property_id": "electrical_conductivity",
+      "value_raw": "[S/cm]",
+      "value": null,
+      "unit": "S cm⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_997fd23df820edcc"
+    },
+    {
+      "observation_id": "horates_obs_6d16df22607e2e43",
+      "record_id": "horates:n_type:Feuil1:3",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "(microV/K)",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_6d16df22607e2e43"
+    },
+    {
+      "observation_id": "horates_obs_d688d88615ece19c",
+      "record_id": "horates:n_type:Feuil1:3",
+      "property_id": "thermal_conductivity",
+      "value_raw": "[W/(mK)]",
+      "value": null,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_d688d88615ece19c"
+    },
+    {
+      "observation_id": "horates_obs_86edc51c70b04eb3",
+      "record_id": "horates:n_type:Feuil1:3",
+      "property_id": "thermal_conductivity",
+      "value_raw": "[W/(mK)]",
+      "value": null,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_86edc51c70b04eb3"
+    },
+    {
+      "observation_id": "horates_obs_a33eb4195bfee476",
+      "record_id": "horates:n_type:Feuil1:3",
+      "property_id": "power_factor",
+      "value_raw": "[microW/mK^2]",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_a33eb4195bfee476"
+    },
+    {
+      "observation_id": "horates_obs_7751087f449f89ab",
+      "record_id": "horates:n_type:Feuil1:3",
+      "property_id": "power_factor",
+      "value_raw": "[microW/mK^2]",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_7751087f449f89ab"
+    },
+    {
+      "observation_id": "horates_obs_7a68c7b533f82cfa",
+      "record_id": "horates:n_type:Feuil1:5",
+      "property_id": "power_factor",
+      "value_raw": "0.05",
+      "value": 0.05,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_38c968285d115402",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 5,
+        "doi": [
+          "10.1002/adma.201505521"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_7a68c7b533f82cfa"
+    },
+    {
+      "observation_id": "horates_obs_5e73518a8472dee3",
+      "record_id": "horates:n_type:Feuil1:6",
+      "property_id": "power_factor",
+      "value_raw": "0.07",
+      "value": 0.07,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_38c968285d115402",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 6,
+        "doi": [
+          "10.1002/adma.201505521"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_5e73518a8472dee3"
+    },
+    {
+      "observation_id": "horates_obs_f805e339995157c4",
+      "record_id": "horates:n_type:Feuil1:12",
+      "property_id": "power_factor",
+      "value_raw": "0.041",
+      "value": 0.041,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed",
+        "pf_suspect_unit_factor_1000"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 12,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_f805e339995157c4"
+    },
+    {
+      "observation_id": "horates_obs_49a34c218eba3545",
+      "record_id": "horates:n_type:Feuil1:12",
+      "property_id": "figure_of_merit",
+      "value_raw": "0.34 (at 120 °C)",
+      "value": 0.34,
+      "unit": "dimensionless",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 12,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_49a34c218eba3545"
+    },
+    {
+      "observation_id": "horates_obs_80210bc7cfc4919d",
+      "record_id": "horates:n_type:Feuil1:13",
+      "property_id": "thermal_conductivity",
+      "value_raw": "150",
+      "value": 150.0,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "out_of_bounds",
+        "suspect_unit"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 13,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_80210bc7cfc4919d"
+    },
+    {
+      "observation_id": "horates_obs_12e219cdae9d30ce",
+      "record_id": "horates:n_type:Feuil1:13",
+      "property_id": "power_factor",
+      "value_raw": "5.632e-05",
+      "value": 5.632e-05,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "out_of_bounds",
+        "pf_consistency_failed",
+        "pf_suspect_unit_factor_1000"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 13,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_12e219cdae9d30ce"
+    },
+    {
+      "observation_id": "horates_obs_cf1a543ea27fcb5f",
+      "record_id": "horates:n_type:Feuil1:14",
+      "property_id": "power_factor",
+      "value_raw": "0.00011",
+      "value": 0.00011,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "out_of_bounds",
+        "pf_consistency_failed",
+        "pf_suspect_unit_factor_1000"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 14,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_cf1a543ea27fcb5f"
+    },
+    {
+      "observation_id": "horates_obs_fbf087751e6426da",
+      "record_id": "horates:n_type:Feuil1:16",
+      "property_id": "power_factor",
+      "value_raw": "0.028",
+      "value": 0.028,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed",
+        "pf_suspect_unit_factor_1000"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 16,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_fbf087751e6426da"
+    },
+    {
+      "observation_id": "horates_obs_61fe2b4d4e92ea03",
+      "record_id": "horates:n_type:Feuil1:22",
+      "property_id": "electrical_conductivity",
+      "value_raw": "9.1 ± 4.7 × 10−6",
+      "value": 9.1,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 22,
+        "doi": [
+          "10.1021/acs.macromol.1c00317"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_61fe2b4d4e92ea03"
+    },
+    {
+      "observation_id": "horates_obs_31385b4b1d13a9c8",
+      "record_id": "horates:n_type:Feuil1:22",
+      "property_id": "power_factor",
+      "value_raw": "8.6 × 10−6",
+      "value": 8.599999999999999e-06,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "loose_sci_notation",
+        "out_of_bounds",
+        "pf_consistency_failed",
+        "suspect_unit"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 22,
+        "doi": [
+          "10.1021/acs.macromol.1c00317"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_31385b4b1d13a9c8"
+    },
+    {
+      "observation_id": "horates_obs_488db65cfc148926",
+      "record_id": "horates:n_type:Feuil1:23",
+      "property_id": "electrical_conductivity",
+      "value_raw": "7.0 ± 1.2 × 10−4",
+      "value": 7.0,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 23,
+        "doi": [
+          "10.1021/acs.macromol.1c00317"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_488db65cfc148926"
+    },
+    {
+      "observation_id": "horates_obs_d2077040aa412b69",
+      "record_id": "horates:n_type:Feuil1:23",
+      "property_id": "power_factor",
+      "value_raw": "10−5",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 23,
+        "doi": [
+          "10.1021/acs.macromol.1c00317"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_d2077040aa412b69"
+    },
+    {
+      "observation_id": "horates_obs_5b472dcabaca65c6",
+      "record_id": "horates:n_type:Feuil1:24",
+      "property_id": "electrical_conductivity",
+      "value_raw": "1.9 ± 0.1 × 10−3",
+      "value": 1.9,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 24,
+        "doi": [
+          "10.1021/acs.macromol.1c00317"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_5b472dcabaca65c6"
+    },
+    {
+      "observation_id": "horates_obs_9855d343f9cd4bf9",
+      "record_id": "horates:n_type:Feuil1:24",
+      "property_id": "power_factor",
+      "value_raw": "10−5",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 24,
+        "doi": [
+          "10.1021/acs.macromol.1c00317"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_9855d343f9cd4bf9"
+    },
+    {
+      "observation_id": "horates_obs_8b0313aae5411df8",
+      "record_id": "horates:n_type:Feuil1:25",
+      "property_id": "electrical_conductivity",
+      "value_raw": "5.0 ± 2.7 × 10−2",
+      "value": 5.0,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 25,
+        "doi": [
+          "10.1021/acs.macromol.1c00317"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_8b0313aae5411df8"
+    },
+    {
+      "observation_id": "horates_obs_4de488e0ac649a21",
+      "record_id": "horates:n_type:Feuil1:25",
+      "property_id": "power_factor",
+      "value_raw": "0.24",
+      "value": 0.24,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 25,
+        "doi": [
+          "10.1021/acs.macromol.1c00317"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_4de488e0ac649a21"
+    },
+    {
+      "observation_id": "horates_obs_a2977487fe4bf513",
+      "record_id": "horates:n_type:Feuil1:27",
+      "property_id": "power_factor",
+      "value_raw": "0.041",
+      "value": 0.041,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed",
+        "pf_suspect_unit_factor_1000"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 27,
+        "doi": [
+          "10.1038/s41467-020-19537-8"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_a2977487fe4bf513"
+    },
+    {
+      "observation_id": "horates_obs_3adb27b79589bdbf",
+      "record_id": "horates:n_type:Feuil1:28",
+      "property_id": "power_factor",
+      "value_raw": "0.083",
+      "value": 0.083,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed",
+        "pf_suspect_unit_factor_1000"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 28,
+        "doi": [
+          "10.1038/s41467-020-19537-8"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_3adb27b79589bdbf"
+    },
+    {
+      "observation_id": "horates_obs_1ea92f331c1f6d40",
+      "record_id": "horates:n_type:Feuil1:29",
+      "property_id": "power_factor",
+      "value_raw": "0.016",
+      "value": 0.016,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed",
+        "pf_suspect_unit_factor_1000"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 29,
+        "doi": [
+          "10.1002/adma.201701641"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_1ea92f331c1f6d40"
+    },
+    {
+      "observation_id": "horates_obs_5e6cc115792e197a",
+      "record_id": "horates:n_type:Feuil1:30",
+      "property_id": "electrical_conductivity",
+      "value_raw": "7.0 × 10−4",
+      "value": 0.0007,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "loose_sci_notation"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 30,
+        "doi": [
+          "10.1002/adma.201804290"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_5e6cc115792e197a"
+    },
+    {
+      "observation_id": "horates_obs_7797fc11c860d660",
+      "record_id": "horates:n_type:Feuil1:30",
+      "property_id": "power_factor",
+      "value_raw": "2.3 × 10−7",
+      "value": 2.2999999999999997e-07,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "loose_sci_notation",
+        "out_of_bounds",
+        "pf_consistency_failed",
+        "pf_suspect_unit_factor_1000",
+        "suspect_unit"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 30,
+        "doi": [
+          "10.1002/adma.201804290"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_7797fc11c860d660"
+    },
+    {
+      "observation_id": "horates_obs_de8a1c04b87e179e",
+      "record_id": "horates:n_type:Feuil1:31",
+      "property_id": "power_factor",
+      "value_raw": "0.0046",
+      "value": 0.0046,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed",
+        "pf_suspect_unit_factor_1000"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 31,
+        "doi": [
+          "10.1002/adma.201804290"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_de8a1c04b87e179e"
+    },
+    {
+      "observation_id": "horates_obs_cf135cd95cbe7de9",
+      "record_id": "horates:n_type:Feuil1:33",
+      "property_id": "electrical_conductivity",
+      "value_raw": "~8",
+      "value": 8.0,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 33,
+        "doi": [
+          "10.1002/aenm.201900817"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_cf135cd95cbe7de9"
+    },
+    {
+      "observation_id": "horates_obs_bb9b70ef3eab80a0",
+      "record_id": "horates:n_type:Feuil1:33",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "~-70",
+      "value": -70.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 33,
+        "doi": [
+          "10.1002/aenm.201900817"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_bb9b70ef3eab80a0"
+    },
+    {
+      "observation_id": "horates_obs_3e359e5cb555ce5e",
+      "record_id": "horates:n_type:Feuil1:33",
+      "property_id": "power_factor",
+      "value_raw": "~5.8",
+      "value": 5.8,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 33,
+        "doi": [
+          "10.1002/aenm.201900817"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_3e359e5cb555ce5e"
+    },
+    {
+      "observation_id": "horates_obs_bd83cb6a580605f2",
+      "record_id": "horates:n_type:Feuil1:34",
+      "property_id": "electrical_conductivity",
+      "value_raw": "~1.8",
+      "value": 1.8,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 34,
+        "doi": [
+          "10.1002/aenm.201900817"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_bd83cb6a580605f2"
+    },
+    {
+      "observation_id": "horates_obs_8f0a9b1c89030a5d",
+      "record_id": "horates:n_type:Feuil1:34",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "~-80",
+      "value": -80.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 34,
+        "doi": [
+          "10.1002/aenm.201900817"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_8f0a9b1c89030a5d"
+    },
+    {
+      "observation_id": "horates_obs_4c4b2afc9e67ff8e",
+      "record_id": "horates:n_type:Feuil1:34",
+      "property_id": "power_factor",
+      "value_raw": "~1.1",
+      "value": 1.1,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 34,
+        "doi": [
+          "10.1002/aenm.201900817"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_4c4b2afc9e67ff8e"
+    },
+    {
+      "observation_id": "horates_obs_7bafd39356e74aa0",
+      "record_id": "horates:n_type:Feuil1:35",
+      "property_id": "electrical_conductivity",
+      "value_raw": "~5.8",
+      "value": 5.8,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 35,
+        "doi": [
+          "10.1002/aenm.201900817"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_7bafd39356e74aa0"
+    },
+    {
+      "observation_id": "horates_obs_4e6ce4433832d539",
+      "record_id": "horates:n_type:Feuil1:35",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "~-60",
+      "value": -60.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 35,
+        "doi": [
+          "10.1002/aenm.201900817"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_4e6ce4433832d539"
+    },
+    {
+      "observation_id": "horates_obs_78bf24ffe5b04512",
+      "record_id": "horates:n_type:Feuil1:35",
+      "property_id": "power_factor",
+      "value_raw": "~2",
+      "value": 2.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 35,
+        "doi": [
+          "10.1002/aenm.201900817"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_78bf24ffe5b04512"
+    },
+    {
+      "observation_id": "horates_obs_41b99e743616d1ac",
+      "record_id": "horates:n_type:Feuil1:46",
+      "property_id": "power_factor",
+      "value_raw": "0.0029",
+      "value": 0.0029,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 46,
+        "doi": [
+          "10.1002/aelm.202100407"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_41b99e743616d1ac"
+    },
+    {
+      "observation_id": "horates_obs_37dc3b4cc55e5c71",
+      "record_id": "horates:n_type:Feuil1:50",
+      "property_id": "power_factor",
+      "value_raw": "9.9",
+      "value": 9.9,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 50,
+        "doi": [
+          "10.1002/adma.202002060"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_37dc3b4cc55e5c71"
+    },
+    {
+      "observation_id": "horates_obs_f98e34b99f1863ee",
+      "record_id": "horates:n_type:Feuil1:66",
+      "property_id": "power_factor",
+      "value_raw": "0.6",
+      "value": 0.6,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 66,
+        "doi": [
+          "10.1021/acs.macromol.6b02313"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_f98e34b99f1863ee"
+    },
+    {
+      "observation_id": "horates_obs_b20eaf45b2e774f6",
+      "record_id": "horates:n_type:Feuil1:72",
+      "property_id": "power_factor",
+      "value_raw": "200",
+      "value": 200.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_87e758e3fc62d5f6",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 72,
+        "doi": [
+          "10.1126/sciadv.adf3495"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_b20eaf45b2e774f6"
+    },
+    {
+      "observation_id": "horates_obs_1bb52caf098ed025",
+      "record_id": "horates:n_type:Feuil1:76",
+      "property_id": "power_factor",
+      "value_raw": "10",
+      "value": 10.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 76,
+        "doi": [
+          "10.1021/jacs.0c11608"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_1bb52caf098ed025"
+    },
+    {
+      "observation_id": "horates_obs_a2b6b5ff3dc475b0",
+      "record_id": "horates:n_type:Feuil1:86",
+      "property_id": "electrical_conductivity",
+      "value_raw": "4.9 ± 0.4 (3.1 ± 0.2)",
+      "value": 4.9,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values",
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_69ab805a1c2c8d4b",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 86,
+        "doi": [
+          "10.1021/jacs.7b05344"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_a2b6b5ff3dc475b0"
+    },
+    {
+      "observation_id": "horates_obs_afb0687c14776aef",
+      "record_id": "horates:n_type:Feuil1:86",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "-665 ± 34 (-568 ± 28)",
+      "value": -665.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values",
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_69ab805a1c2c8d4b",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 86,
+        "doi": [
+          "10.1021/jacs.7b05344"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_afb0687c14776aef"
+    },
+    {
+      "observation_id": "horates_obs_476fa7649b2c38c3",
+      "record_id": "horates:n_type:Feuil1:86",
+      "property_id": "thermal_conductivity",
+      "value_raw": "0.34 ± 0.05 (0.25 ± 0.03)",
+      "value": 0.34,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values",
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_69ab805a1c2c8d4b",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 86,
+        "doi": [
+          "10.1021/jacs.7b05344"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_476fa7649b2c38c3"
+    },
+    {
+      "observation_id": "horates_obs_4099aaca774451a5",
+      "record_id": "horates:n_type:Feuil1:86",
+      "property_id": "thermal_conductivity",
+      "value_raw": "0.27 ± 0.03 (0.20 ± 0.01)",
+      "value": 0.27,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values",
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_69ab805a1c2c8d4b",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 86,
+        "doi": [
+          "10.1021/jacs.7b05344"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_4099aaca774451a5"
+    },
+    {
+      "observation_id": "horates_obs_a98769fe28ece928",
+      "record_id": "horates:n_type:Feuil1:86",
+      "property_id": "power_factor",
+      "value_raw": "217 ± 19 (95 ± 10)",
+      "value": 217.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values",
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_69ab805a1c2c8d4b",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 86,
+        "doi": [
+          "10.1021/jacs.7b05344"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_a98769fe28ece928"
+    },
+    {
+      "observation_id": "horates_obs_4404aa8671a3d58b",
+      "record_id": "horates:n_type:Feuil1:86",
+      "property_id": "figure_of_merit",
+      "value_raw": "0.23 ± 0.03 (0.11 ± 0.01)",
+      "value": 0.23,
+      "unit": "dimensionless",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values",
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_69ab805a1c2c8d4b",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 86,
+        "doi": [
+          "10.1021/jacs.7b05344"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_4404aa8671a3d58b"
+    },
+    {
+      "observation_id": "horates_obs_d3d7ca7ebaf2d783",
+      "record_id": "horates:n_type:Feuil1:87",
+      "property_id": "electrical_conductivity",
+      "value_raw": "0.24 ± 0.04 (0.11 ± 0.01)",
+      "value": 0.24,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values",
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_69ab805a1c2c8d4b",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 87,
+        "doi": [
+          "10.1021/jacs.7b05344"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_d3d7ca7ebaf2d783"
+    },
+    {
+      "observation_id": "horates_obs_96db2f7586fc9ff0",
+      "record_id": "horates:n_type:Feuil1:87",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "-420 ± 35 (-383 ± 25)",
+      "value": -420.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values",
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_69ab805a1c2c8d4b",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 87,
+        "doi": [
+          "10.1021/jacs.7b05344"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_96db2f7586fc9ff0"
+    },
+    {
+      "observation_id": "horates_obs_9a90830194478e29",
+      "record_id": "horates:n_type:Feuil1:87",
+      "property_id": "power_factor",
+      "value_raw": "4.2 ± 0.7 (1.7 ± 0.4)",
+      "value": 4.2,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values",
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_69ab805a1c2c8d4b",
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 87,
+        "doi": [
+          "10.1021/jacs.7b05344"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_9a90830194478e29"
+    },
+    {
+      "observation_id": "horates_obs_95e7fb1ca2c054f1",
+      "record_id": "horates:n_type:Feuil1:88",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "-127.8 ± 2.6 (-9.3 ± 0.8)",
+      "value": -127.8,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values",
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 88,
+        "doi": [
+          "10.1002/admi.202202416"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_95e7fb1ca2c054f1"
+    },
+    {
+      "observation_id": "horates_obs_9b70d48baf994354",
+      "record_id": "horates:n_type:Feuil1:91",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "`--",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 91,
+        "doi": [
+          "10.1002/adma.202300084"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_9b70d48baf994354"
+    },
+    {
+      "observation_id": "horates_obs_6d1b94286e39b29c",
+      "record_id": "horates:n_type:Feuil1:92",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "`--",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 92,
+        "doi": [
+          "10.1002/adma.202300084"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_6d1b94286e39b29c"
+    },
+    {
+      "observation_id": "horates_obs_65041072c14e870e",
+      "record_id": "horates:n_type:Feuil1:93",
+      "property_id": "power_factor",
+      "value_raw": "76",
+      "value": 76.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 93,
+        "doi": [
+          "10.1002/adma.202005946"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_65041072c14e870e"
+    },
+    {
+      "observation_id": "horates_obs_60ebae7c3c86c1c5",
+      "record_id": "horates:n_type:Feuil1:95",
+      "property_id": "power_factor",
+      "value_raw": "40",
+      "value": 40.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 95,
+        "doi": [
+          "10.1002/adma.202005946"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_60ebae7c3c86c1c5"
+    },
+    {
+      "observation_id": "horates_obs_f3c58bfd1c17ac81",
+      "record_id": "horates:n_type:Feuil1:99",
+      "property_id": "power_factor",
+      "value_raw": "7.96",
+      "value": 7.96,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 99,
+        "doi": [
+          "10.1038/s41428-022-00717-w"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_f3c58bfd1c17ac81"
+    },
+    {
+      "observation_id": "horates_obs_0addbdaa6f337748",
+      "record_id": "horates:n_type:Feuil1:101",
+      "property_id": "power_factor",
+      "value_raw": "1.34",
+      "value": 1.34,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 101,
+        "doi": [
+          "10.1002/adfm.202300809"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_0addbdaa6f337748"
+    },
+    {
+      "observation_id": "horates_obs_5c31379f2206b186",
+      "record_id": "horates:n_type:Feuil1:103",
+      "property_id": "power_factor",
+      "value_raw": "7.71",
+      "value": 7.71,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 103,
+        "doi": [
+          "10.1002/anie.202219262"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_5c31379f2206b186"
+    },
+    {
+      "observation_id": "horates_obs_646bfa9e12b5de7a",
+      "record_id": "horates:n_type:Feuil1:114",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "~-300",
+      "value": -300.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 114,
+        "doi": [
+          "10.1002/anie.202219262"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_646bfa9e12b5de7a"
+    },
+    {
+      "observation_id": "horates_obs_b9cffea3cee74d01",
+      "record_id": "horates:n_type:Feuil1:117",
+      "property_id": "power_factor",
+      "value_raw": "94.3",
+      "value": 94.3,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-N-type-update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 117,
+        "doi": [
+          "10.1002/advs.202302629"
+        ],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_b9cffea3cee74d01"
+    },
+    {
+      "observation_id": "horates_obs_40978556a01fddb7",
+      "record_id": "horates:p_type:Feuil1:2",
+      "property_id": "power_factor",
+      "value_raw": "(in-plane)",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 2,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_40978556a01fddb7"
+    },
+    {
+      "observation_id": "horates_obs_b94c44eca7c3596a",
+      "record_id": "horates:p_type:Feuil1:2",
+      "property_id": "power_factor",
+      "value_raw": "(out of plane)",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 2,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_b94c44eca7c3596a"
+    },
+    {
+      "observation_id": "horates_obs_4b4de0547751ed1f",
+      "record_id": "horates:p_type:Feuil1:3",
+      "property_id": "electrical_conductivity",
+      "value_raw": "[S/cm]",
+      "value": null,
+      "unit": "S cm⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_4b4de0547751ed1f"
+    },
+    {
+      "observation_id": "horates_obs_82acea92452127ea",
+      "record_id": "horates:p_type:Feuil1:3",
+      "property_id": "electrical_conductivity",
+      "value_raw": "[S/cm]",
+      "value": null,
+      "unit": "S cm⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_82acea92452127ea"
+    },
+    {
+      "observation_id": "horates_obs_9bb7094cf9a8d100",
+      "record_id": "horates:p_type:Feuil1:3",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "(microV/K)",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_9bb7094cf9a8d100"
+    },
+    {
+      "observation_id": "horates_obs_25b35746edee2f16",
+      "record_id": "horates:p_type:Feuil1:3",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "[microV/K]",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_25b35746edee2f16"
+    },
+    {
+      "observation_id": "horates_obs_99f039151887760b",
+      "record_id": "horates:p_type:Feuil1:3",
+      "property_id": "thermal_conductivity",
+      "value_raw": "[W/(mK)]",
+      "value": null,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_99f039151887760b"
+    },
+    {
+      "observation_id": "horates_obs_ee8188672ca0f672",
+      "record_id": "horates:p_type:Feuil1:3",
+      "property_id": "thermal_conductivity",
+      "value_raw": "[W/(mK)]",
+      "value": null,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_ee8188672ca0f672"
+    },
+    {
+      "observation_id": "horates_obs_ff2d93793fb64cf7",
+      "record_id": "horates:p_type:Feuil1:3",
+      "property_id": "power_factor",
+      "value_raw": "[microW/mK^2]",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_ff2d93793fb64cf7"
+    },
+    {
+      "observation_id": "horates_obs_3a259427815ca6b9",
+      "record_id": "horates:p_type:Feuil1:3",
+      "property_id": "power_factor",
+      "value_raw": "[microW/mK^2]",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": null,
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 3,
+        "doi": [],
+        "coordinate_status": "workbook_row_only"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_3a259427815ca6b9"
+    },
+    {
+      "observation_id": "horates_obs_0b25cbf64d003aab",
+      "record_id": "horates:p_type:Feuil1:8",
+      "property_id": "power_factor",
+      "value_raw": "0.08",
+      "value": 0.08,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_38c968285d115402",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 8,
+        "doi": [
+          "10.1002/adma.201505521"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_0b25cbf64d003aab"
+    },
+    {
+      "observation_id": "horates_obs_3db8d917b38fbc65",
+      "record_id": "horates:p_type:Feuil1:20",
+      "property_id": "electrical_conductivity",
+      "value_raw": "1,1",
+      "value": 1.1,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "decimal_comma"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_cda1feeaa5ed18fe",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 20,
+        "doi": [
+          "10.1002/aelm.202000249"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_3db8d917b38fbc65"
+    },
+    {
+      "observation_id": "horates_obs_d7a3af7614781264",
+      "record_id": "horates:p_type:Feuil1:29",
+      "property_id": "electrical_conductivity",
+      "value_raw": "55,3",
+      "value": 55.3,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "decimal_comma"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ddf60256185dbf4b",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 29,
+        "doi": [
+          "10.1039/c8tc01593g"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_d7a3af7614781264"
+    },
+    {
+      "observation_id": "horates_obs_5e0ded90f2b4087e",
+      "record_id": "horates:p_type:Feuil1:30",
+      "property_id": "electrical_conductivity",
+      "value_raw": "0,24",
+      "value": 0.24,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "decimal_comma"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ddf60256185dbf4b",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 30,
+        "doi": [
+          "10.1039/c8tc01593g"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_5e0ded90f2b4087e"
+    },
+    {
+      "observation_id": "horates_obs_f0bb246ada3c521e",
+      "record_id": "horates:p_type:Feuil1:41",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "-35.8",
+      "value": -35.8,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "negative_seebeck_p_type"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_c88fe1a1fe9373ea",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 41,
+        "doi": [
+          "10.1063/5.0047338"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_f0bb246ada3c521e"
+    },
+    {
+      "observation_id": "horates_obs_ebb5a5246b830f0d",
+      "record_id": "horates:p_type:Feuil1:41",
+      "property_id": "thermal_conductivity",
+      "value_raw": "19",
+      "value": 19.0,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "out_of_bounds",
+        "suspect_unit"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_c88fe1a1fe9373ea",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 41,
+        "doi": [
+          "10.1063/5.0047338"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_ebb5a5246b830f0d"
+    },
+    {
+      "observation_id": "horates_obs_8d58522f3346720f",
+      "record_id": "horates:p_type:Feuil1:42",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "not measured",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_e77bfacb949db53d",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 42,
+        "doi": [
+          "10.1021/acsenergylett.0c01410"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_8d58522f3346720f"
+    },
+    {
+      "observation_id": "horates_obs_e2af875d48537e1e",
+      "record_id": "horates:p_type:Feuil1:62",
+      "property_id": "electrical_conductivity",
+      "value_raw": "9.13 x 10-4",
+      "value": 0.0009130000000000001,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "loose_sci_notation"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_d9a052ccccba69ec",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 62,
+        "doi": [
+          "10.1002/marc.202100443"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_e2af875d48537e1e"
+    },
+    {
+      "observation_id": "horates_obs_89f2d4b7da50915d",
+      "record_id": "horates:p_type:Feuil1:66",
+      "property_id": "electrical_conductivity",
+      "value_raw": "1.78 x 10-4",
+      "value": 0.00017800000000000002,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "loose_sci_notation"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_d9a052ccccba69ec",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 66,
+        "doi": [
+          "10.1002/marc.202100443"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_89f2d4b7da50915d"
+    },
+    {
+      "observation_id": "horates_obs_585dca610871bade",
+      "record_id": "horates:p_type:Feuil1:67",
+      "property_id": "electrical_conductivity",
+      "value_raw": "2.27 x 10-4",
+      "value": 0.00022700000000000002,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "loose_sci_notation"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_d9a052ccccba69ec",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 67,
+        "doi": [
+          "10.1002/marc.202100443"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_585dca610871bade"
+    },
+    {
+      "observation_id": "horates_obs_e7b21f417755d45a",
+      "record_id": "horates:p_type:Feuil1:71",
+      "property_id": "electrical_conductivity",
+      "value_raw": "1.83 ± 0.55",
+      "value": 1.83,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_cf0b05a2b9276d9c",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 71,
+        "doi": [
+          "10.1021/acsaem.1c00274"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_e7b21f417755d45a"
+    },
+    {
+      "observation_id": "horates_obs_90826c752fd8301e",
+      "record_id": "horates:p_type:Feuil1:71",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "193.66 ± 53.60",
+      "value": 193.66,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_cf0b05a2b9276d9c",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 71,
+        "doi": [
+          "10.1021/acsaem.1c00274"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_90826c752fd8301e"
+    },
+    {
+      "observation_id": "horates_obs_f13dd904887ca5d5",
+      "record_id": "horates:p_type:Feuil1:72",
+      "property_id": "electrical_conductivity",
+      "value_raw": "0.10 ± 0.09",
+      "value": 0.1,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_cf0b05a2b9276d9c",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 72,
+        "doi": [
+          "10.1021/acsaem.1c00274"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_f13dd904887ca5d5"
+    },
+    {
+      "observation_id": "horates_obs_942262e9c36e5642",
+      "record_id": "horates:p_type:Feuil1:72",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "160.95 ± 2.45",
+      "value": 160.95,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "temperature_multiple_values"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_cf0b05a2b9276d9c",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 72,
+        "doi": [
+          "10.1021/acsaem.1c00274"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_942262e9c36e5642"
+    },
+    {
+      "observation_id": "horates_obs_6b17630ee1878ae8",
+      "record_id": "horates:p_type:Feuil1:80",
+      "property_id": "electrical_conductivity",
+      "value_raw": "250 (extracted from graph)",
+      "value": 250.0,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 80,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_6b17630ee1878ae8"
+    },
+    {
+      "observation_id": "horates_obs_903ff4c5c9096404",
+      "record_id": "horates:p_type:Feuil1:80",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "115 (extracted from graph)",
+      "value": 115.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 80,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_903ff4c5c9096404"
+    },
+    {
+      "observation_id": "horates_obs_ac3d9e459ad342df",
+      "record_id": "horates:p_type:Feuil1:81",
+      "property_id": "electrical_conductivity",
+      "value_raw": "100 (extracted from graph)",
+      "value": 100.0,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 81,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_ac3d9e459ad342df"
+    },
+    {
+      "observation_id": "horates_obs_0a4793a39db631ff",
+      "record_id": "horates:p_type:Feuil1:81",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "115 (extracted from graph)",
+      "value": 115.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 81,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_0a4793a39db631ff"
+    },
+    {
+      "observation_id": "horates_obs_29ddd91da9aaf958",
+      "record_id": "horates:p_type:Feuil1:81",
+      "property_id": "power_factor",
+      "value_raw": "99 (extracted from graph)",
+      "value": 99.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 81,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_29ddd91da9aaf958"
+    },
+    {
+      "observation_id": "horates_obs_bdab572e5b44cbe8",
+      "record_id": "horates:p_type:Feuil1:82",
+      "property_id": "electrical_conductivity",
+      "value_raw": "19 (extracted from graph)",
+      "value": 19.0,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 82,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_bdab572e5b44cbe8"
+    },
+    {
+      "observation_id": "horates_obs_540eede5226cee6d",
+      "record_id": "horates:p_type:Feuil1:82",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "230.5 (extracted from graph)",
+      "value": 230.5,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 82,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_540eede5226cee6d"
+    },
+    {
+      "observation_id": "horates_obs_66f7653c735153b1",
+      "record_id": "horates:p_type:Feuil1:82",
+      "property_id": "thermal_conductivity",
+      "value_raw": "2-5",
+      "value": null,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 82,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_66f7653c735153b1"
+    },
+    {
+      "observation_id": "horates_obs_9a000e7c82f81a3d",
+      "record_id": "horates:p_type:Feuil1:82",
+      "property_id": "power_factor",
+      "value_raw": "105 (extracted from graph)",
+      "value": 105.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 82,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_9a000e7c82f81a3d"
+    },
+    {
+      "observation_id": "horates_obs_bbfed7955e648f7a",
+      "record_id": "horates:p_type:Feuil1:82",
+      "property_id": "figure_of_merit",
+      "value_raw": "0.01 - 0.05",
+      "value": 0.01,
+      "unit": "dimensionless",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 82,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_bbfed7955e648f7a"
+    },
+    {
+      "observation_id": "horates_obs_16d25a35194b9bd9",
+      "record_id": "horates:p_type:Feuil1:83",
+      "property_id": "electrical_conductivity",
+      "value_raw": "1730 (extracted from graph)",
+      "value": 1730.0,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 83,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_16d25a35194b9bd9"
+    },
+    {
+      "observation_id": "horates_obs_36a979ad8617beae",
+      "record_id": "horates:p_type:Feuil1:83",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "18 (extracted from graph)",
+      "value": 18.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 83,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_36a979ad8617beae"
+    },
+    {
+      "observation_id": "horates_obs_57a148b41884a33d",
+      "record_id": "horates:p_type:Feuil1:83",
+      "property_id": "power_factor",
+      "value_raw": "56 (extracted from graph)",
+      "value": 56.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_ba271b4197043222",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 83,
+        "doi": [
+          "10.1038/nenergy.2016.33"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_57a148b41884a33d"
+    },
+    {
+      "observation_id": "horates_obs_2b48f9642a35d863",
+      "record_id": "horates:p_type:Feuil1:84",
+      "property_id": "thermal_conductivity",
+      "value_raw": "2.45−3.85",
+      "value": null,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_25d1007114c348db",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 84,
+        "doi": [
+          "10.1021/acsenergylett.6b00417"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_2b48f9642a35d863"
+    },
+    {
+      "observation_id": "horates_obs_12cf0e653b7413f3",
+      "record_id": "horates:p_type:Feuil1:84",
+      "property_id": "figure_of_merit",
+      "value_raw": "0.031−0.048",
+      "value": null,
+      "unit": "dimensionless",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_25d1007114c348db",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 84,
+        "doi": [
+          "10.1021/acsenergylett.6b00417"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_12cf0e653b7413f3"
+    },
+    {
+      "observation_id": "horates_obs_1954fc36497ac37d",
+      "record_id": "horates:p_type:Feuil1:85",
+      "property_id": "thermal_conductivity",
+      "value_raw": "1.39 +/- 0.43",
+      "value": 1.39,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_f7cdbcc468823a8f",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 85,
+        "doi": [
+          "10.1039/c7ee01130j"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_1954fc36497ac37d"
+    },
+    {
+      "observation_id": "horates_obs_ebf2319ebc212f0d",
+      "record_id": "horates:p_type:Feuil1:85",
+      "property_id": "figure_of_merit",
+      "value_raw": "0.12 +/- 0.05",
+      "value": 0.12,
+      "unit": "dimensionless",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_f7cdbcc468823a8f",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 85,
+        "doi": [
+          "10.1039/c7ee01130j"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_ebf2319ebc212f0d"
+    },
+    {
+      "observation_id": "horates_obs_74329b0412afa55b",
+      "record_id": "horates:p_type:Feuil1:86",
+      "property_id": "thermal_conductivity",
+      "value_raw": "2.38 +/- 0.98",
+      "value": 2.38,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_f7cdbcc468823a8f",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 86,
+        "doi": [
+          "10.1039/c7ee01130j"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_74329b0412afa55b"
+    },
+    {
+      "observation_id": "horates_obs_fe5c0f6581e25887",
+      "record_id": "horates:p_type:Feuil1:86",
+      "property_id": "figure_of_merit",
+      "value_raw": "0.04 +/- 0.02",
+      "value": 0.04,
+      "unit": "dimensionless",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_f7cdbcc468823a8f",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 86,
+        "doi": [
+          "10.1039/c7ee01130j"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_fe5c0f6581e25887"
+    },
+    {
+      "observation_id": "horates_obs_a00a3355548c13b1",
+      "record_id": "horates:p_type:Feuil1:87",
+      "property_id": "figure_of_merit",
+      "value_raw": "0.08 +/- 0.04",
+      "value": 0.08,
+      "unit": "dimensionless",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_f7cdbcc468823a8f",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 87,
+        "doi": [
+          "10.1039/c7ee01130j"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_a00a3355548c13b1"
+    },
+    {
+      "observation_id": "horates_obs_33f00f3029e33236",
+      "record_id": "horates:p_type:Feuil1:129",
+      "property_id": "power_factor",
+      "value_raw": "100",
+      "value": 100.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_87e758e3fc62d5f6",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 129,
+        "doi": [
+          "10.1126/sciadv.adf3495"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_33f00f3029e33236"
+    },
+    {
+      "observation_id": "horates_obs_2af78615da0d0fce",
+      "record_id": "horates:p_type:Feuil1:130",
+      "property_id": "power_factor",
+      "value_raw": "351.5",
+      "value": 351.5,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_2c1ccc34e3bfd507",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 130,
+        "doi": [
+          "10.1002/adfm.202212825"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_2af78615da0d0fce"
+    },
+    {
+      "observation_id": "horates_obs_59784bb62407a187",
+      "record_id": "horates:p_type:Feuil1:131",
+      "property_id": "power_factor",
+      "value_raw": "30.7",
+      "value": 30.7,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_b1f53ff2ae8059aa",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 131,
+        "doi": [
+          "10.1021/acs.chemmater.2c03739"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_59784bb62407a187"
+    },
+    {
+      "observation_id": "horates_obs_3d027f2dfd3f60c1",
+      "record_id": "horates:p_type:Feuil1:132",
+      "property_id": "power_factor",
+      "value_raw": "35.1",
+      "value": 35.1,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_b1f53ff2ae8059aa",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 132,
+        "doi": [
+          "10.1021/acs.chemmater.2c03739"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_3d027f2dfd3f60c1"
+    },
+    {
+      "observation_id": "horates_obs_8f2d456f91a6711f",
+      "record_id": "horates:p_type:Feuil1:133",
+      "property_id": "thermal_conductivity",
+      "value_raw": "ca. 0.45",
+      "value": null,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5db1243d5f3f0fba",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 133,
+        "doi": [
+          "10.1002/adma.200902221"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_8f2d456f91a6711f"
+    },
+    {
+      "observation_id": "horates_obs_8c3af73a314d3bb7",
+      "record_id": "horates:p_type:Feuil1:133",
+      "property_id": "power_factor",
+      "value_raw": "5.04",
+      "value": 5.04,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5db1243d5f3f0fba",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 133,
+        "doi": [
+          "10.1002/adma.200902221"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_8c3af73a314d3bb7"
+    },
+    {
+      "observation_id": "horates_obs_84b4078d29c2b173",
+      "record_id": "horates:p_type:Feuil1:133",
+      "property_id": "figure_of_merit",
+      "value_raw": "ca. 0.0034",
+      "value": null,
+      "unit": "dimensionless",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5db1243d5f3f0fba",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 133,
+        "doi": [
+          "10.1002/adma.200902221"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_84b4078d29c2b173"
+    },
+    {
+      "observation_id": "horates_obs_e64cc8f81e3bee24",
+      "record_id": "horates:p_type:Feuil1:134",
+      "property_id": "thermal_conductivity",
+      "value_raw": "ca. 1.5",
+      "value": null,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_97fdf8b3bc0859b3",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 134,
+        "doi": [
+          "10.1021/nn1002562"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_e64cc8f81e3bee24"
+    },
+    {
+      "observation_id": "horates_obs_3a72a3d53722bfd6",
+      "record_id": "horates:p_type:Feuil1:134",
+      "property_id": "power_factor",
+      "value_raw": "20",
+      "value": 20.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_97fdf8b3bc0859b3",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 134,
+        "doi": [
+          "10.1021/nn1002562"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_3a72a3d53722bfd6"
+    },
+    {
+      "observation_id": "horates_obs_3c4e089608a467f8",
+      "record_id": "horates:p_type:Feuil1:134",
+      "property_id": "figure_of_merit",
+      "value_raw": "ca. 0.004",
+      "value": null,
+      "unit": "dimensionless",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_97fdf8b3bc0859b3",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 134,
+        "doi": [
+          "10.1021/nn1002562"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_3c4e089608a467f8"
+    },
+    {
+      "observation_id": "horates_obs_65e775315d9791b9",
+      "record_id": "horates:p_type:Feuil1:135",
+      "property_id": "power_factor",
+      "value_raw": "25",
+      "value": 25.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_2484bb0e296a39ca",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 135,
+        "doi": [
+          "10.1021/nn9013577"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_65e775315d9791b9"
+    },
+    {
+      "observation_id": "horates_obs_758bbea01441a0d0",
+      "record_id": "horates:p_type:Feuil1:135",
+      "property_id": "figure_of_merit",
+      "value_raw": "ca. 0.02",
+      "value": null,
+      "unit": "dimensionless",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_2484bb0e296a39ca",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 135,
+        "doi": [
+          "10.1021/nn9013577"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_758bbea01441a0d0"
+    },
+    {
+      "observation_id": "horates_obs_ee49e2be0cc98fdb",
+      "record_id": "horates:p_type:Feuil1:137",
+      "property_id": "electrical_conductivity",
+      "value_raw": "(4.1 ± 2.2)*E-2",
+      "value": null,
+      "unit": "S cm⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_67c06504ec98e277",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 137,
+        "doi": [
+          "10.1039/D3TA01117H"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_ee49e2be0cc98fdb"
+    },
+    {
+      "observation_id": "horates_obs_6535dd9833f787c5",
+      "record_id": "horates:p_type:Feuil1:138",
+      "property_id": "electrical_conductivity",
+      "value_raw": "(3.1 ± 2.5)*E-1",
+      "value": null,
+      "unit": "S cm⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_67c06504ec98e277",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 138,
+        "doi": [
+          "10.1039/D3TA01117H"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_6535dd9833f787c5"
+    },
+    {
+      "observation_id": "horates_obs_3a4e1e61902d87c9",
+      "record_id": "horates:p_type:Feuil1:141",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "119/1",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_96a7f97bfc5c2f80",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 141,
+        "doi": [
+          "10.1039/D3TC00883E"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_3a4e1e61902d87c9"
+    },
+    {
+      "observation_id": "horates_obs_c4de72d510cd82b5",
+      "record_id": "horates:p_type:Feuil1:148",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "not mentioned",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5942af2824c7a02f",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 148,
+        "doi": [
+          "10.1039/d1tc00211b"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_c4de72d510cd82b5"
+    },
+    {
+      "observation_id": "horates_obs_962ba517b83046d1",
+      "record_id": "horates:p_type:Feuil1:149",
+      "property_id": "power_factor",
+      "value_raw": "7",
+      "value": 7.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed",
+        "pf_suspect_unit_factor_1000"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_2d241182114076a4",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 149,
+        "doi": [
+          "10.1002/aelm.201900945"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_962ba517b83046d1"
+    },
+    {
+      "observation_id": "horates_obs_34333f1eade5f8a8",
+      "record_id": "horates:p_type:Feuil1:150",
+      "property_id": "figure_of_merit",
+      "value_raw": "ZT = 0.027 ± 0.005",
+      "value": null,
+      "unit": "dimensionless",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_6c5c5c953239a493",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 150,
+        "doi": [
+          "10.1021/acsaelm.3c00936"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_34333f1eade5f8a8"
+    },
+    {
+      "observation_id": "horates_obs_19e3470fb7e2dabc",
+      "record_id": "horates:p_type:Feuil1:153",
+      "property_id": "power_factor",
+      "value_raw": "33-51",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_9d254402932b5773",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 153,
+        "doi": [
+          "10.1021/acsami.3c15651"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_19e3470fb7e2dabc"
+    },
+    {
+      "observation_id": "horates_obs_640c576ba1b01803",
+      "record_id": "horates:p_type:Feuil1:154",
+      "property_id": "power_factor",
+      "value_raw": "16-40",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_9d254402932b5773",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 154,
+        "doi": [
+          "10.1021/acsami.3c15651"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_640c576ba1b01803"
+    },
+    {
+      "observation_id": "horates_obs_7ca053af45d90291",
+      "record_id": "horates:p_type:Feuil1:155",
+      "property_id": "electrical_conductivity",
+      "value_raw": "up to 0.05",
+      "value": null,
+      "unit": "S cm⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5bc36467fedb1dd8",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 155,
+        "doi": [
+          "10.1039/D2SE01413K"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_7ca053af45d90291"
+    },
+    {
+      "observation_id": "horates_obs_e71b67db5446a2c1",
+      "record_id": "horates:p_type:Feuil1:155",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "up to 1030.3",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5bc36467fedb1dd8",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 155,
+        "doi": [
+          "10.1039/D2SE01413K"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_e71b67db5446a2c1"
+    },
+    {
+      "observation_id": "horates_obs_8dddcff57d56c9ce",
+      "record_id": "horates:p_type:Feuil1:155",
+      "property_id": "thermal_conductivity",
+      "value_raw": "0.087-0.420",
+      "value": null,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5bc36467fedb1dd8",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 155,
+        "doi": [
+          "10.1039/D2SE01413K"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_8dddcff57d56c9ce"
+    },
+    {
+      "observation_id": "horates_obs_518c0bf18b96ce57",
+      "record_id": "horates:p_type:Feuil1:155",
+      "property_id": "power_factor",
+      "value_raw": "0.18-0.46",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5bc36467fedb1dd8",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 155,
+        "doi": [
+          "10.1039/D2SE01413K"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_518c0bf18b96ce57"
+    },
+    {
+      "observation_id": "horates_obs_ce75a160a8383054",
+      "record_id": "horates:p_type:Feuil1:156",
+      "property_id": "electrical_conductivity",
+      "value_raw": "op to 0.43",
+      "value": null,
+      "unit": "S cm⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5bc36467fedb1dd8",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 156,
+        "doi": [
+          "10.1039/D2SE01413K"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_ce75a160a8383054"
+    },
+    {
+      "observation_id": "horates_obs_460492ec64920621",
+      "record_id": "horates:p_type:Feuil1:156",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "up to 1011.5",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5bc36467fedb1dd8",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 156,
+        "doi": [
+          "10.1039/D2SE01413K"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_460492ec64920621"
+    },
+    {
+      "observation_id": "horates_obs_e1e3da76119a42f5",
+      "record_id": "horates:p_type:Feuil1:156",
+      "property_id": "thermal_conductivity",
+      "value_raw": "0.168-0.276",
+      "value": null,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5bc36467fedb1dd8",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 156,
+        "doi": [
+          "10.1039/D2SE01413K"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_e1e3da76119a42f5"
+    },
+    {
+      "observation_id": "horates_obs_849119d67404e326",
+      "record_id": "horates:p_type:Feuil1:156",
+      "property_id": "power_factor",
+      "value_raw": "0.006-0.354",
+      "value": null,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_5bc36467fedb1dd8",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 156,
+        "doi": [
+          "10.1039/D2SE01413K"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_849119d67404e326"
+    },
+    {
+      "observation_id": "horates_obs_067da76cfcc9b736",
+      "record_id": "horates:p_type:Feuil1:157",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "up to 35",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_29434922926cb450",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 157,
+        "doi": [
+          "10.1016/j.carbon.2023.118654"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_067da76cfcc9b736"
+    },
+    {
+      "observation_id": "horates_obs_a5e18ce4d88d4c6f",
+      "record_id": "horates:p_type:Feuil1:157",
+      "property_id": "thermal_conductivity",
+      "value_raw": "0.13-1.5",
+      "value": null,
+      "unit": "W m⁻¹ K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_29434922926cb450",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 157,
+        "doi": [
+          "10.1016/j.carbon.2023.118654"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_a5e18ce4d88d4c6f"
+    },
+    {
+      "observation_id": "horates_obs_d88ddc85d93ea9a1",
+      "record_id": "horates:p_type:Feuil1:159",
+      "property_id": "electrical_conductivity",
+      "value_raw": "~250-450",
+      "value": 250.0,
+      "unit": "S cm⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate",
+        "trailing_text"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_37527c7d7d064cdb",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 159,
+        "doi": [
+          "10.1093/nsr/nwae009"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_d88ddc85d93ea9a1"
+    },
+    {
+      "observation_id": "horates_obs_5bdca887ccd6db53",
+      "record_id": "horates:p_type:Feuil1:160",
+      "property_id": "power_factor",
+      "value_raw": "4.24e-05",
+      "value": 4.24e-05,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "out_of_bounds"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_8e236577c432a7b3",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 160,
+        "doi": [
+          "10.1039/D3FD00139C"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_5bdca887ccd6db53"
+    },
+    {
+      "observation_id": "horates_obs_0f087e6e6bbb19e0",
+      "record_id": "horates:p_type:Feuil1:163",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "46-315",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_3e7c8aa0530eb303",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 163,
+        "doi": [
+          "10.1021/acsmaterialslett.3c00758"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_0f087e6e6bbb19e0"
+    },
+    {
+      "observation_id": "horates_obs_a92948e0f27c411b",
+      "record_id": "horates:p_type:Feuil1:164",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "50-600",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_3e7c8aa0530eb303",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 164,
+        "doi": [
+          "10.1021/acsmaterialslett.3c00758"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_a92948e0f27c411b"
+    },
+    {
+      "observation_id": "horates_obs_c5eea69c6a1c7cd6",
+      "record_id": "horates:p_type:Feuil1:165",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "15-26",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_c4e037d7a48c6af6",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 165,
+        "doi": [
+          "10.1002/sstr.202300321"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_c5eea69c6a1c7cd6"
+    },
+    {
+      "observation_id": "horates_obs_6b04a6f58cca9e2d",
+      "record_id": "horates:p_type:Feuil1:166",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "150-280",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_7f2cdf756ad44e5a",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 166,
+        "doi": [
+          "10.1039/D2TC03684C"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_6b04a6f58cca9e2d"
+    },
+    {
+      "observation_id": "horates_obs_45ae06b58fe1bac5",
+      "record_id": "horates:p_type:Feuil1:167",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "~50",
+      "value": 50.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_fbaa027e80b9e489",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 167,
+        "doi": [
+          "10.1016/j.coco.2022.101461"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_45ae06b58fe1bac5"
+    },
+    {
+      "observation_id": "horates_obs_050e2ef67ab87835",
+      "record_id": "horates:p_type:Feuil1:168",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "~60",
+      "value": 60.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_fbaa027e80b9e489",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 168,
+        "doi": [
+          "10.1016/j.coco.2022.101461"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_050e2ef67ab87835"
+    },
+    {
+      "observation_id": "horates_obs_d70ba495cc951611",
+      "record_id": "horates:p_type:Feuil1:169",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "~40",
+      "value": 40.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "approximate"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_fbaa027e80b9e489",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 169,
+        "doi": [
+          "10.1016/j.coco.2022.101461"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_d70ba495cc951611"
+    },
+    {
+      "observation_id": "horates_obs_873123a4d2501d11",
+      "record_id": "horates:p_type:Feuil1:172",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "nearly 100",
+      "value": null,
+      "unit": "μV K⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_93104b7168d3bcd6",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 172,
+        "doi": [
+          "10.1016/j.xcrp.2023.101407"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_873123a4d2501d11"
+    },
+    {
+      "observation_id": "horates_obs_1cfaa0526f9a54f3",
+      "record_id": "horates:p_type:Feuil1:181",
+      "property_id": "power_factor",
+      "value_raw": "21±6",
+      "value": 21.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_0f8beb271f42abd6",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 181,
+        "doi": [
+          "10.1002/aenm.201900266"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_1cfaa0526f9a54f3"
+    },
+    {
+      "observation_id": "horates_obs_2204a28b92e20e61",
+      "record_id": "horates:p_type:Feuil1:188",
+      "property_id": "electrical_conductivity",
+      "value_raw": "(2.2 ± 0.5) × 10^5",
+      "value": null,
+      "unit": "S cm⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_0f8beb271f42abd6",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 188,
+        "doi": [
+          "10.1002/aenm.201900266"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_2204a28b92e20e61"
+    },
+    {
+      "observation_id": "horates_obs_2898aca82e152248",
+      "record_id": "horates:p_type:Feuil1:190",
+      "property_id": "electrical_conductivity",
+      "value_raw": "(5 ± 2) × 10^4",
+      "value": null,
+      "unit": "S cm⁻¹",
+      "quality_status": "failed",
+      "quality_flags": [
+        "parse_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_0a0623fe393f20ec",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 190,
+        "doi": [
+          "10.1002/aenm.202103049"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_2898aca82e152248"
+    },
+    {
+      "observation_id": "horates_obs_c549de8805c9e811",
+      "record_id": "horates:p_type:Feuil1:198",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "26",
+      "value": 26.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "same_value_across_geometry"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_d3b68e9a5da07c5b",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 198,
+        "doi": [
+          "10.1021/acsenergylett.4c01278"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_c549de8805c9e811"
+    },
+    {
+      "observation_id": "horates_obs_5995480750d1e4f4",
+      "record_id": "horates:p_type:Feuil1:198",
+      "property_id": "seebeck_coefficient",
+      "value_raw": "26",
+      "value": 26.0,
+      "unit": "μV K⁻¹",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "same_value_across_geometry"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_d3b68e9a5da07c5b",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 198,
+        "doi": [
+          "10.1021/acsenergylett.4c01278"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_5995480750d1e4f4"
+    },
+    {
+      "observation_id": "horates_obs_8c0deb0bb9fcb5a7",
+      "record_id": "horates:p_type:Feuil1:198",
+      "property_id": "power_factor",
+      "value_raw": "618",
+      "value": 618.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_d3b68e9a5da07c5b",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 198,
+        "doi": [
+          "10.1021/acsenergylett.4c01278"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_8c0deb0bb9fcb5a7"
+    },
+    {
+      "observation_id": "horates_obs_57e56b9820531c3a",
+      "record_id": "horates:p_type:Feuil1:198",
+      "property_id": "power_factor",
+      "value_raw": "167",
+      "value": 167.0,
+      "unit": "μW m⁻¹ K⁻²",
+      "quality_status": "needs_review",
+      "quality_flags": [
+        "pf_consistency_failed"
+      ],
+      "source_anchor": {
+        "dataset": "HORATES",
+        "source_id": "src_d3b68e9a5da07c5b",
+        "workbook": "Data-TE-materials-P-type-_update_2025_HORATES.xlsx",
+        "sheet": "Feuil1",
+        "row": 198,
+        "doi": [
+          "10.1021/acsenergylett.4c01278"
+        ],
+        "coordinate_status": "source_registered_unlocated"
+      },
+      "workbench_url": "http://127.0.0.1:8765/quality?observation_id=horates_obs_57e56b9820531c3a"
+    }
+  ],
+  "resolved_via_literature_correction_count": 14,
+  "corrections_applied_at": "2026-11-12",
+  "condition_pairing_registry": "data/curation/dpp_condition_pairings.json",
+  "condition_pairing_retired_pf_checks": 1,
+  "condition_pairing_policy": "PF consistency requires explicit compatible sample-condition and pairing evidence."
+}

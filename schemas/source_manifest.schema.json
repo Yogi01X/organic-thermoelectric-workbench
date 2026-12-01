@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Paper source manifest record",
+  "type": "object",
+  "required": ["source_id", "paper_id", "version_id", "source_path", "sha256", "size_bytes", "registered_at"],
+  "properties": {
+    "source_id": {"type": "string"},
+    "paper_id": {"type": "string"},
+    "version_id": {"type": "string"},
+    "source_path": {"type": "string"},
+    "managed_path": {"type": ["string", "null"]},
+    "file_name": {"type": "string"},
+    "mime_type": {"type": "string"},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "size_bytes": {"type": "integer", "minimum": 0},
+    "registered_at": {"type": "string"},
+    "license": {"type": ["string", "null"]},
+    "access_status": {"type": "string"}
+  }
+}

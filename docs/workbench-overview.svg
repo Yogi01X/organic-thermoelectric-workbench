@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="248" viewBox="0 0 920 248" role="img" aria-labelledby="title description">
+  <title id="title">Organic Thermoelectric Database · public snapshot</title>
+  <desc id="description">From paper to evidence to measurement. Coverage includes 869 observations, 175 materials, 64 structure records and 226 conductivity–Seebeck candidates.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="1" y2="0">
+      <stop offset="0" stop-color="#101f32"/>
+      <stop offset="1" stop-color="#1a3449"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#a9cfff" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="919" height="247" rx="16" fill="url(#background)" stroke="#39546f"/>
+  <path d="M568 15h321v120H568z" fill="url(#dots)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="30" y="46" fill="#8ce7d9" font-size="14" font-weight="700" letter-spacing="1.8">PUBLIC DATA SNAPSHOT</text>
+    <text x="30" y="86" fill="#f4f8fc" font-size="40" font-weight="700">Traceable measurements</text>
+    <text x="31" y="116" fill="#c7dbed" font-size="19">Materials, sample conditions and reported properties</text>
+    <g fill="#1d3d54" stroke="#6aacc3" stroke-width="1.5">
+      <rect x="594" y="37" width="58" height="56" rx="11"/>
+      <rect x="698" y="37" width="58" height="56" rx="11"/>
+      <rect x="802" y="37" width="58" height="56" rx="11"/>
+      <path d="M662 65h25m-5-5 5 5-5 5m84-5h25m-5-5 5 5-5 5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g fill="none" stroke="#bbefe9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M612 50h14l8 8v22h-22z m14 0v8h8m-17 8h12m-12 6h9"/>
+      <path d="M712 52h30v26h-30z m6 6h12v10h-12z m17-7h3m-3 6h3m-20 6h20"/>
+      <path d="M818 51v28h29m-25-6 7-8 6 3 10-12"/>
+      <circle cx="845" cy="56" r="2" fill="#bbefe9"/>
+    </g>
+    <g text-anchor="middle" fill="#e2edf8" font-size="14" font-weight="600">
+      <text x="623" y="115">Paper</text>
+      <text x="727" y="115">Evidence</text>
+      <text x="831" y="115">Measurement</text>
+    </g>
+    <g transform="translate(30 147)">
+      <rect width="206" height="77" rx="10" fill="#182b3d" stroke="#38516a"/>
+      <path d="M16 14h21" stroke="#8ce7d9" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="16" y="49" fill="#8ce7d9" font-size="30" font-weight="700">869</text>
+      <text x="16" y="68" fill="#e2edf8" font-size="15">Observations</text>
+    </g>
+    <g transform="translate(248 147)">
+      <rect width="206" height="77" rx="10" fill="#182b3d" stroke="#38516a"/>
+      <path d="M16 14h21" stroke="#a9cfff" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="16" y="49" fill="#a9cfff" font-size="30" font-weight="700">175</text>
+      <text x="16" y="68" fill="#e2edf8" font-size="15">Materials</text>
+    </g>
+    <g transform="translate(466 147)">
+      <rect width="206" height="77" rx="10" fill="#182b3d" stroke="#38516a"/>
+      <path d="M16 14h21" stroke="#cfc2ff" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="16" y="49" fill="#cfc2ff" font-size="30" font-weight="700">64</text>
+      <text x="16" y="68" fill="#e2edf8" font-size="15">Structure records</text>
+    </g>
+    <g transform="translate(684 147)">
+      <rect width="206" height="77" rx="10" fill="#182b3d" stroke="#38516a"/>
+      <path d="M16 14h21" stroke="#f5d195" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="16" y="49" fill="#f5d195" font-size="30" font-weight="700">226</text>
+      <text x="16" y="68" fill="#e2edf8" font-size="15">σ–Seebeck candidates</text>
+    </g>
+  </g>
+</svg>

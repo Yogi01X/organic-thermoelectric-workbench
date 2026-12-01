@@ -1,0 +1,123 @@
+name: Deploy public guide and explorer to Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/guide/**'
+      - 'docs/explorer/**'
+      - 'docs/evidence-flow.png'
+      - 'docs/evidence-flow.svg'
+      - 'docs/research-roadmap.svg'
+      - 'docs/research-workflow.svg'
+      - 'docs/workbench-overview.svg'
+      - 'scripts/export_public_explorer.py'
+      - 'scripts/export_dpp_benchmark.py'
+      - 'scripts/validate_public_explorer.py'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: Validate the sanitized public explorer
+        run: python scripts/validate_public_explorer.py
+      - name: Stage allowlisted read-only public assets
+        run: |
+          mkdir _site
+          cp docs/guide/index.html docs/guide/guide.css docs/guide/guide.js docs/guide/mindmap.png _site/
+          cp docs/guide/source-library.png docs/guide/polymer-registry.png docs/guide/structure-registry.png _site/
+          cp docs/guide/property-matrix.png docs/guide/property-matrix-before.png _site/
+          cp docs/evidence-flow.png docs/evidence-flow.svg docs/research-roadmap.svg docs/research-workflow.svg _site/
+          cp docs/workbench-overview.svg _site/
+          cp -r docs/explorer _site/explorer
+      - name: Check the public package for private source material
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          root = Path('_site')
+          expected_root = {
+              'index.html', 'guide.css', 'guide.js', 'mindmap.png',
+              'source-library.png', 'polymer-registry.png', 'structure-registry.png',
+              'property-matrix.png', 'property-matrix-before.png', 'evidence-flow.png', 'workbench-overview.svg',
+              'evidence-flow.svg', 'research-roadmap.svg', 'research-workflow.svg',
+          }
+          actual_root = {path.name for path in root.iterdir() if path.is_file()}
+          assert actual_root == expected_root, f'Unexpected public package: {sorted(actual_root)}'
+          assert {path.name for path in root.iterdir() if path.is_dir()} == {'explorer'}, 'Unexpected public directory'
+          expected_explorer = {
+              path.relative_to('docs/explorer') for path in Path('docs/explorer').rglob('*') if path.is_file()
+          }
+          actual_explorer = {
+              path.relative_to('_site/explorer') for path in (root / 'explorer').rglob('*') if path.is_file()
+          }
+          assert actual_explorer == expected_explorer, 'The staged explorer differs from the validated source tree'
+          html = (root / 'index.html').read_text(encoding='utf-8')
+          assert '"mode": "static"' in html, 'The guide must be a static replay'
+          assert 'href="./guide.css?v=' in html and 'src="./guide.js?v=' in html
+          guide_js = (root / 'guide.js').read_text(encoding='utf-8')
+          explorer_js = (root / 'explorer' / 'explorer.js').read_text(encoding='utf-8')
+          explorer_html = (root / 'explorer' / 'index.html').read_text(encoding='utf-8')
+          benchmark_js = (root / 'explorer' / 'benchmark' / 'benchmark.js').read_text(encoding='utf-8')
+          benchmark_html = (root / 'explorer' / 'benchmark' / 'index.html').read_text(encoding='utf-8')
+          assert 'id="public-data"' in explorer_html and 'id="benchmark-data"' in benchmark_html
+          assert 'download=' not in explorer_html and 'download=' not in benchmark_html
+          assert 'fetch(' not in explorer_js and 'fetch(' not in benchmark_js
+          assert 'HORATES_ITN' in explorer_html and 'CC BY 4.0' in explorer_html
+          assert 'href="#data-explorer"' in html
+          assert 'href="./research-workflow.svg"' in html and 'id="fullscreen-map"' in html
+          assert 'class="mindmap research-diagram"' in html and 'id="research-roadmap"' in html
+          assert 'src="./workbench-overview.svg"' in html
+          assert html.index('id="summary"') < html.index('id="pipeline"') < html.index('id="functions"')
+          assert 'Bohr platform' not in html.split('<footer>', 1)[0]
+          assert 'src="./explorer/?embed=1&amp;all=1&amp;v=' in html
+          assert all(name in html for name in ('id="functions"', 'id="measurement-reliability"', 'HallCheck',
+                                               'FETCheck', '4PP conductivity', 'Seebeck check', 'More criteria'))
+          assert '<video' not in html
+          assert "'source-library': 'explore'" in guide_js and "'structure-registry': 'structures'" in guide_js
+          assert "liveLink.href = '#data-explorer'" in guide_js
+          assert 'Jump to this function below' in guide_js and 'ResizeObserver' in guide_js
+          assert "document.body.classList.add('all-views')" in explorer_js
+          assert 'href="/' not in html and 'src="/' not in html, 'Local application links are not public assets'
+          for path in root.rglob('*'):
+              if not path.is_file():
+                  continue
+              assert path.suffix in {'.html', '.css', '.js', '.png', '.jpg', '.svg'}, path
+              if path.suffix in {'.html', '.css', '.js', '.svg'}:
+                  text = path.read_text(encoding='utf-8')
+                  assert not re.search(r'workbook|feuil\d|\.xlsx\b|horates:|horates_obs_|material:horates', text, re.I), f'Internal source reference in {path}'
+                  for forbidden in (
+                      'OneDrive', 'yg423', '127.0.0.1', 'localhost', '/api/', 'managed_path',
+                      'source_path', 'local_pdf', 'source_extracts', 'text_quote', 'condition_quote',
+                      'review_tasks', '/guide/assets/', 'github.com/Yogi01X/organic-thermoelectric-database',
+                      'href="/polymers', 'href="/structures', 'href="/properties',
+                  ):
+                      assert forbidden not in text, f'{forbidden} found in {path}'
+          PY
+      - uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: _site
+  deploy:
+    if: github.repository == 'Yogi01X/organic-thermoelectric-database'
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5.0.1
+        id: deployment

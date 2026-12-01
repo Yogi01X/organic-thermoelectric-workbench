@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="268" viewBox="0 0 1080 268" role="img" aria-labelledby="title description">
+<title id="title">Source Library registration example</title>
+<desc id="description">Illustration of the local Workbench form. Choose a paper or supplement and optionally parse it on registration.</desc>
+<defs>
+<linearGradient id="background" x2="1" y2="1"><stop stop-color="#142d40"/><stop offset="1" stop-color="#10192c"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#83c6d7" opacity=".18"/></pattern>
+</defs>
+<rect x="1" y="1" width="1078" height="266" rx="18" fill="url(#background)" stroke="#3c5870"/>
+<rect x="1" y="1" width="1078" height="266" rx="18" fill="url(#dots)" stroke="none"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="30" y="47" font-size="29" fill="#f1f7ff" font-weight="700" text-anchor="start">Add a paper</text>
+<text x="30" y="77" font-size="18" fill="#c5d9e9" font-weight="400" text-anchor="start">Register the source, then extract page text and its figure inventory.</text>
+<text x="30" y="121" font-size="17" fill="#f1f7ff" font-weight="700" text-anchor="start">PDF or supplementary PDF</text>
+<rect x="30" y="137" width="1020" height="66" rx="8" fill="#132c40" stroke="#52798d"/>
+<rect x="46" y="153" width="127" height="34" rx="6" fill="#8fdcf7" stroke="none"/>
+<text x="63" y="176" font-size="17" fill="#102938" font-weight="700" text-anchor="start">Choose file</text>
+<text x="187" y="176" font-size="17" fill="#c5d9e9" font-weight="400" text-anchor="start">No file chosen</text>
+<rect x="920" y="153" width="114" height="34" rx="6" fill="#8fdcf7" stroke="none"/>
+<text x="936" y="176" font-size="17" fill="#102938" font-weight="700" text-anchor="start">Add paper</text>
+<rect x="30" y="225" width="17" height="17" rx="4" fill="#8fdcf7" stroke="none"/>
+<path d="m34 234 3 3 7-8" fill="none" stroke="#102938" stroke-width="2"/>
+<text x="57" y="240" font-size="17" fill="#c5d9e9" font-weight="400" text-anchor="start">Parse after registration</text>
+</g>
+</svg>

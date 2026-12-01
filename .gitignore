@@ -1,0 +1,51 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+
+# Local configuration and logs
+.env
+.env.*
+*.log
+logs/
+evaluation/results/
+.playwright-cli/
+output/playwright/
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local indexes and large source-derived bundles
+index/*.duckdb
+index/*.db
+data/raw/
+data/normalized/
+data/processed/
+data/registry/
+data/qa/
+data/science/*.jsonl
+data/science/*.parquet
+data/science/*.arrow
+data/science/assets/
+data/science/backups/
+data/science/entities_materialized_summary.json
+data/science/horates_import_summary.json
+data/curation/backups/
+
+# Accidental absolute-path artifacts created by local tools
+%SystemDrive%/
+
+# Keep curated registries and small derived depictions under version control
+!data/curation/
+!data/curation/*.json
+!data/science/depictions.json
+!data/science/chemical_features.csv
+!data/science/chemical_features_report.json

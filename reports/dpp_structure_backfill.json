@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "checked_at": "2026-11-25T00:49:26Z",
+  "dry_run": false,
+  "registry_path": "data/curation/structures.json",
+  "before_count": 63,
+  "checks": [
+    {
+      "entity_id": "material:dpp:pdpp3t-2hd",
+      "ok": true,
+      "checks": {
+        "parse": true,
+        "expected_formula_match": true,
+        "ring_size_multiset_match": true,
+        "pubchem_comonomer_graph_match": true,
+        "wildcard_count_is_two": true,
+        "local_evidence_files_present": true
+      },
+      "computed_formula": "C50H72*2N2O2S3",
+      "computed_ring_sizes": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "canonical_smiles": "*c1ccc(C2=C3C(=O)N(CC(CCCCCC)CCCCCCCC)C(c4ccc(-c5ccc(*)s5)s4)=C3C(=O)N2CC(CCCCCC)CCCCCCCC)s1",
+      "required_cip_stereochemistry": [],
+      "present_cip_double_bond_stereochemistry": [],
+      "comonomer_reference": {
+        "smiles": "C[Sn](C)(C)C1=CC=C(S1)[Sn](C)(C)C",
+        "cid": 12841052,
+        "iupac": "trimethyl-(5-trimethylstannylthiophen-2-yl)stannane",
+        "derived_diyl": "*c1ccc(*)s1"
+      }
+    },
+    {
+      "entity_id": "material:dpp:pdpptt-2od",
+      "ok": true,
+      "checks": {
+        "parse": true,
+        "expected_formula_match": true,
+        "ring_size_multiset_match": true,
+        "pubchem_comonomer_graph_match": true,
+        "wildcard_count_is_two": true,
+        "local_evidence_files_present": true
+      },
+      "computed_formula": "C60H88*2N2O2S4",
+      "computed_ring_sizes": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "canonical_smiles": "*c1ccc(C2=C3C(=O)N(CC(CCCCCCCC)CCCCCCCCCC)C(c4ccc(-c5cc6sc(*)cc6s5)s4)=C3C(=O)N2CC(CCCCCCCC)CCCCCCCCCC)s1",
+      "required_cip_stereochemistry": [],
+      "present_cip_double_bond_stereochemistry": [],
+      "comonomer_reference": {
+        "smiles": "C[Sn](C)(C)C1=CC2=C(S1)C=C(S2)[Sn](C)(C)C",
+        "cid": 12978043,
+        "iupac": "trimethyl-(5-trimethylstannylthieno[3,2-b]thiophen-2-yl)stannane",
+        "derived_diyl": "*c1cc2sc(*)cc2s1"
+      }
+    },
+    {
+      "entity_id": "material:dpp:pdppene-2od",
+      "ok": true,
+      "checks": {
+        "parse": true,
+        "expected_formula_match": true,
+        "ring_size_multiset_match": true,
+        "pubchem_comonomer_graph_match": true,
+        "wildcard_count_is_two": true,
+        "local_evidence_files_present": true,
+        "required_cip_stereochemistry_match": true
+      },
+      "computed_formula": "C64H92*2N2O2S4",
+      "computed_ring_sizes": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "canonical_smiles": "*c1ccc(/C=C/c2ccc(-c3ccc(C4=C5C(=O)N(CC(CCCCCCCC)CCCCCCCCCC)C(c6ccc(*)s6)=C5C(=O)N4CC(CCCCCCCC)CCCCCCCCCC)s3)s2)s1",
+      "required_cip_stereochemistry": [
+        "E"
+      ],
+      "present_cip_double_bond_stereochemistry": [
+        "E"
+      ],
+      "comonomer_reference": {
+        "smiles": "C1=C(SC(=C1)Br)/C=C/C2=CC=C(S2)Br",
+        "cid": 6537079,
+        "iupac": "2-bromo-5-[(E)-2-(5-bromothiophen-2-yl)ethenyl]thiophene",
+        "precursor_kind": "dibromo_analogue",
+        "reference_scope": "Connectivity and E-stereochemistry of the T-(E)-T bridge only; the actual Hofmann route uses the trimethylstannyl-TVT precursor documented in Choi 2015 SI.",
+        "derived_diyl": "*c1ccc(/C=C/c2ccc(*)s2)s1"
+      }
+    }
+  ],
+  "unchanged": [
+    "material:dpp:pdpp3t-2hd",
+    "material:dpp:pdpptt-2od"
+  ],
+  "to_add": [
+    "material:dpp:pdppene-2od"
+  ],
+  "metadata_updates": [],
+  "after_count": 64,
+  "outcome": "changed"
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "viewport": {"width": 1600, "height": 1000},
+  "scenes": [
+    {
+      "id": "source-library",
+      "title": "Source Library",
+      "short_description": "Add and parse a paper",
+      "description": "Start with a real PDF. Registration preserves the source hash; parsing prepares page text and figure inventories for review.",
+      "action": "Choose a PDF and optionally parse it. Registration preserves the source hash; no observations are merged automatically.",
+      "image": "source-library.png",
+      "live_url": "/#add-paper",
+      "alt": "The actual Source Library with a concise five-step pipeline, four Workbench views, real database counts and a local PDF import panel.",
+      "target": {"x": 46.88, "y": 83.90, "width": 65.38, "height": 6.80}
+    },
+    {
+      "id": "polymer-registry",
+      "title": "Polymer Registry",
+      "short_description": "Inspect a material",
+      "description": "Find a material by name, alias or entity ID. Identity, structure, measurement conditions and source context remain in one view.",
+      "action": "Use Filter materials, then choose a material or an observation to inspect its evidence.",
+      "image": "polymer-registry.png",
+      "live_url": "/polymers?entity_id=material:dpp-literature:dppttt",
+      "alt": "The actual DPPTTT Polymer Registry page with material filtering, identity, verified repeat-unit structure, measurement conditions and source context.",
+      "target": {"x": 14.94, "y": 22.00, "width": 23.75, "height": 4.40}
+    },
+    {
+      "id": "structure-registry",
+      "title": "Structure Registry",
+      "short_description": "Verify chemical identity",
+      "description": "Inspect a repeat unit or dopant without guessing from a material label. Source type and review state are shown separately.",
+      "action": "Compare the depiction, SMILES and evidence. Verify or Reject only after literature review; the tour never clicks these actions.",
+      "image": "structure-registry.png",
+      "live_url": "/structures?entity_id=material:dpp:pdppene-2od",
+      "alt": "The actual Structure Registry filtered to the verified PDPP-ene repeat unit, with its depiction, SMILES, source type and review state.",
+      "target": {"x": 12.64, "y": 58.43, "width": 14.04, "height": 2.65}
+    },
+    {
+      "id": "property-matrix",
+      "title": "Property Matrix",
+      "short_description": "Compare real observations",
+      "description": "Filter exact same-material, same-record conductivity–Seebeck pairs. Conditions and source links stay attached to every point.",
+      "action": "Type DPP in Material search. The real plot updates from 226 pairs to 36 DPP matches; zoom and source controls remain available.",
+      "image": "property-matrix.png",
+      "before_image": "property-matrix-before.png",
+      "before_alt": "The actual interactive conductivity–Seebeck plot before filtering, showing all 226 numeric pairs.",
+      "completed_action": "Filter applied: 36 of 226 real pairs now match DPP. The conditions and source links remain attached.",
+      "live_url": "/properties",
+      "alt": "The actual interactive conductivity–Seebeck plot filtered to DPP, showing 36 of 226 real numeric pairs with conditions and source links.",
+      "target": {"x": 32.81, "y": 16.85, "width": 8.88, "height": 3.10}
+    }
+  ]
+}

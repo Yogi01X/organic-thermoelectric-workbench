@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "checked_at": "2026-11-25T01:52:45Z",
+  "dry_run": false,
+  "input": "data/curation/dpp_literature_records.json",
+  "input_sha256": "cb26903e6652fd74c4de59badbe4ee7062d91a09ccb28ac4dc497bf631b80cf3",
+  "curated_source_records": 11,
+  "curated_observations": 14,
+  "retained_observations": 855,
+  "replaced_previous_dpp_literature_observations": 0,
+  "total_observations": 869,
+  "papers": [
+    "10.1002/aelm.202000249",
+    "10.1021/acs.chemmater.5c02923",
+    "10.31635/ccschem.021.202101070"
+  ],
+  "properties": {
+    "charge_carrier_density": 3,
+    "charge_carrier_mobility": 3,
+    "electrical_conductivity": 4,
+    "power_factor": 2,
+    "seebeck_coefficient": 2
+  },
+  "observation_ids": [
+    "dpp_obs_570bce8e8c0fcfec",
+    "dpp_obs_72a977bb6533537f",
+    "dpp_obs_df7d555fcafbf152",
+    "dpp_obs_964aaa6a3f39d8ce",
+    "dpp_obs_318e79b02aa9d8cc",
+    "dpp_obs_27be7cf4e9162f21",
+    "dpp_obs_b6577dc85034e22a",
+    "dpp_obs_b6e340a8219662e2",
+    "dpp_obs_4cc6a0c36a30de91",
+    "dpp_obs_7d0574bc1776bf67",
+    "dpp_obs_2e58dc82cac5432c",
+    "dpp_obs_ec6a1bfe5984cc66",
+    "dpp_obs_f8783c567f9712f2",
+    "dpp_obs_e388713d95cdfbc2"
+  ],
+  "quality_statuses": {
+    "failed": 56,
+    "unverified": 714,
+    "needs_review": 99
+  }
+}

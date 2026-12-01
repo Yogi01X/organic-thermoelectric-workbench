@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scientific entity",
+  "type": "object",
+  "required": ["entity_id", "entity_type", "canonical_name", "aliases", "properties", "provenance"],
+  "properties": {
+    "entity_id": {"type": "string"},
+    "entity_type": {"enum": ["polymer", "material", "sample", "device", "method", "condition"]},
+    "canonical_name": {"type": "string"},
+    "abbreviation": {"type": ["string", "null"]},
+    "aliases": {"type": "array", "items": {"type": "string"}},
+    "external_ids": {"type": "object"},
+    "structure": {
+      "type": "object",
+      "properties": {
+        "repeat_unit": {"type": ["string", "null"]},
+        "smiles": {"type": ["string", "null"]},
+        "inchi": {"type": ["string", "null"]},
+        "structure_image": {"type": ["string", "null"]},
+        "status": {"type": "string"},
+        "structure_source": {"type": "object"}
+      }
+    },
+    "properties": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["property_id", "observations"],
+        "properties": {
+          "property_id": {"type": "string"},
+          "label": {"type": "string"},
+          "observations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "value": {},
+                "uncertainty": {},
+                "unit": {"type": ["string", "null"]},
+                "condition": {"type": ["string", "null"]},
+                "condition_status": {"enum": ["reported_text", "inferred", "not_recorded"]},
+                "condition_quote": {"type": ["string", "null"]},
+                "method": {"type": ["string", "null"]},
+                "device_geometry": {"type": ["object", "null"]},
+                "source_anchor": {"type": "object"},
+                "review_status": {"enum": ["candidate", "needs_review", "verified"]}
+              }
+            }
+          }
+        }
+      }
+    },
+    "linked_papers": {"type": "array", "items": {"type": "string"}},
+    "provenance": {"type": "array", "items": {"type": "object"}},
+    "review_status": {"enum": ["candidate", "needs_review", "verified"]}
+  }
+}

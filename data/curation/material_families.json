@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.1",
+  "comment": "High-confidence material-family aliases. Sample/formulation entities remain separate; only family links are added. granularity: exact_material = alternate names for the same material; backbone_motif = a polymer family sharing a backbone motif, not the same material.",
+  "families": [
+    {"family_id": "material-family:curated:p3ht", "canonical_name": "P3HT", "granularity": "exact_material", "aliases": ["P3HT", "Oriented regioregular P3HT", "poly(3-hexylthiophene)"]},
+    {"family_id": "material-family:curated:pedot", "canonical_name": "PEDOT", "granularity": "exact_material", "aliases": ["PEDOT"]},
+    {"family_id": "material-family:curated:pedot-tos", "canonical_name": "PEDOT-Tos", "granularity": "exact_material", "aliases": ["PEDOT-Tos", "PEDOT-Tos (2,900 Mw)", "PEDOT-Tos (5,800 Mw)", "poly(3,4-ethylenedioxythiophene)–tosylate", "PEDOT/Tos", "PEDOT tosylate"]},
+    {"family_id": "material-family:curated:pedot-pss", "canonical_name": "PEDOT:PSS", "granularity": "exact_material", "aliases": ["PEDOT:PSS", "PEDOT:PSS (Baytron PH 510)"]},
+    {"family_id": "material-family:curated:pbttt", "canonical_name": "PBTTT", "granularity": "backbone_motif", "aliases": ["PBTTT", "Oriented PBTTT-C12", "PBTTT (C14)", "Oriented PBTTT-8O", "PBTTT-siloxane", "PBTTT/CNT"]},
+    {"family_id": "material-family:curated:p3ddt", "canonical_name": "P3DDT", "granularity": "exact_material", "aliases": ["P3DDT", "rr-P3DDT/sc-SWNT"]},
+    {"family_id": "material-family:curated:pani", "canonical_name": "PANI", "granularity": "exact_material", "aliases": ["PANI", "PAni", "PANI/MWCNT", "PANI/SWCNT"], "note": "PANI/MWCNT and PANI/SWCNT are composites; represent their components explicitly in a future schema"},
+    {"family_id": "material-family:curated:pdpp-3t", "canonical_name": "PDPP-3T", "granularity": "exact_material", "aliases": ["PDPP3T", "PDPP-3T"]},
+    {"family_id": "material-family:curated:fbdppv", "canonical_name": "FBDPPV", "granularity": "exact_material", "aliases": ["FBDPPV", "FBDPPV-318", "FBDPPV-OEG", "FBDPPV-OEG30", "FBDPPV-OEG50", "FBDPPV-OEG70"]},
+    {"family_id": "material-family:curated:pg42t-t", "canonical_name": "P(g42T-T)", "granularity": "exact_material", "aliases": ["p(g4 2T-T)", "P(g42T-T)"]},
+    {"family_id": "material-family:curated:swcnt", "canonical_name": "SWCNT", "granularity": "exact_material", "aliases": ["SWCNT", "SWNT", "SWCNTs", "SWNTs", "SWCNT pulsed LV", "PT SWCNT", "AD SWCNT", "eDIPS SWCNT", "SWNTs polymer sorted. PFH-A/HiPCO. Average diameter = 1.1 nm.", "SWNTs polymer sorted. PFH-A/LV.", "SWNTs polymer sorted. PFO-BPy/LV. Average diameter = 1.3 nm.", "SWNTs polymer sorted. PFO-BPy/Tuball. Average diameter = 1.8 nm.", "SWNTs polymer sorted. PFPD/Plasma Torch RN-020 (PT). Average diameter = 1.3 nm. Polymer removed from thin film.", "SWNTs polymer sorted. Removable polyfluorene/LV. Average diameter = 1.3 nm. Polymer removed from thin film.", "SWNTs polymer sorted. SG65i/PFO. (7,5) chirality.", "SWNTs polymer sorted. SMP/HiPCO. Average diameter = 1.0 nm. Polymer removed from thin film.", "SWNTs polymer sorted. SMP/Plasma Torch (PT). Average diameter = 1.0 nm. Polymer removed from thin film."], "note": "SWNT is an abbreviation variant of SWCNT; aliases are grouped as one family"},
+    {"family_id": "material-family:curated:mwcnt", "canonical_name": "MWCNT", "granularity": "exact_material", "aliases": ["MWCNT", "MWCNTs"]},
+    {"family_id": "material-family:curated:pndi", "canonical_name": "PNDI", "granularity": "backbone_motif", "aliases": ["PNDI-TVT", "PNDI-T2", "PNDI2C8TEG-2Tz", "PNDI2OD-T2", "PNDI2OD-T2DEG", "PNDI2OD-T2DO", "PNDI2TEG-2T", "PNDI2TEG-2Tz", "PNDI2TEG-T2DEG", "PNDI2TEG-T2DO", "P(NDI-alt-[T270-co-TPT30])", "P(NDI-alt-[T298-co-TPT2])", "P(NDI-alt-[T2x-co-TPTy])", "P(EO-NDIT2)", "p(gNDI-gT2)"], "note": "NDI motif family; members remain distinct polymers"},
+    {"family_id": "material-family:curated:pdpp", "canonical_name": "PDPP", "granularity": "backbone_motif", "aliases": ["PDPP-4T", "PDPP-4T-EDOT", "PDPP-5T", "PDPP-ene", "PDPP-g32T0.3", "PDPP-T-TT-T", "PDPP-TT", "PDPPS-12", "PDPPSe-12", "PDPPT"], "note": "DPP motif family; PDPP-3T has a separate exact-material family"},
+    {"family_id": "material-family:curated:pbdt", "canonical_name": "PBDT", "granularity": "backbone_motif", "aliases": ["PBDT-T", "PBDT-TT", "PBDT-TTT"]},
+    {"family_id": "material-family:curated:pbbtl", "canonical_name": "PBBTL", "granularity": "backbone_motif", "aliases": ["PBBTL", "PBBTL-CH3", "PBBTL-Ph"]}
+  ]
+}

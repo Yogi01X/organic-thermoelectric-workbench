@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "scope": "Explicit measurement-condition and cross-property pairing metadata. This file does not alter published numerical values or infer specimen identity from a shared nominal condition.",
+  "curator": "SciMaster",
+  "curated_on": "2026-11-24",
+  "status_definitions": {
+    "paired": "A source-supported nominal condition is assigned. Different observations may be compared only when every member has explicitly compatible pairing metadata; this does not imply they are measurements on the same physical specimen.",
+    "independent_extrema": "Each value is retained as an independent reported optimum or extremum. Values must not be combined as a simultaneous sigma/S/PF triple.",
+    "condition_incomplete": "The source does not unambiguously identify the processing condition needed for cross-property pairing.",
+    "unresolved": "Contradictory or missing source evidence prevents a defensible assignment."
+  },
+  "pairing_policy": {
+    "same_workbook_row_or_doi_is_not_sufficient": true,
+    "shared_color_or_nearest_x_coordinate_is_not_sufficient": true,
+    "pf_must_not_be_overwritten_with_sigma_times_seebeck_squared": true,
+    "unit_consistency_is_necessary_but_not_sufficient": true,
+    "source_value_dispute_history_must_be_retained": true
+  },
+  "legacy_check_retirements": [
+    {
+      "record_id": "horates:p_type:Feuil1:130",
+      "pf_observation_id": "horates_obs_2af78615da0d0fce",
+      "reason": "The 3040 value is only a hypothetical joint-state PF calculated from the independently reported extremes. The primary text assigns S = 400 to 10 s doping and does not establish that the maximum conductivity or maximum PF belongs to that same state. The arithmetic is retained as a diagnostic, with active=false, not used to correct a published value.",
+      "pf_observation_ids": [
+        "horates_obs_d0d05b627956e99f",
+        "horates_obs_bbd0258243c356bf",
+        "horates_obs_2af78615da0d0fce"
+      ]
+    }
+  ],
+  "digitized_evidence": {
+    "status": "validated_unique_ordered_full_match",
+    "source_doi": "10.1002/adfm.202212825",
+    "source_locator": "Figure 1d, PDF p. 3, DPPDTT magenta markers",
+    "audit_file": "data/processed/dpp_digitization/min_figure1d_audit.json",
+    "joined_file": "data/processed/dpp_digitization/min_figure1d_dppdtt_candidate_pairs.csv",
+    "audit_sha256": "4c06962c1e0dfee3087613c89b232e8288a5083b3014e86b669356e9203334cf",
+    "joined_sha256": "0e9867ba3a049f720aff79033a3d6ce9d7c1cb1ee7df6c4f47e6cadc6ed9dd4b",
+    "expected_full_match_count": 10,
+    "links": {
+      "horates_obs_d0d05b627956e99f": {
+        "property_id": "electrical_conductivity",
+        "audit_group": "sigma_190_candidate",
+        "relation": "cross_panel_image_estimate_candidate_for_independent_sigma_extremum"
+      },
+      "horates_obs_2af78615da0d0fce": {
+        "property_id": "power_factor",
+        "audit_group": "pf_351_5_candidate",
+        "relation": "cross_panel_image_estimate_candidate_for_independent_pf_extremum"
+      }
+    },
+    "interpretation_limit": "Figure-derived calibrated estimates, not authors' raw data or experimental uncertainties. This evidence supports distinct plotted states for the independent conductivity and PF extrema. It does not assign doping times or prove physical-specimen identity, and it does not replace source-reported numbers. Original maximum and independent-extrema pairing statuses remain unchanged."
+  },
+  "observations": [
+    {
+      "observation_id": "dpp_obs_b6577dc85034e22a",
+      "property_id": "electrical_conductivity",
+      "expected_value": 130.6,
+      "source_doi": "10.31635/ccschem.021.202101070",
+      "sample_condition_id": "dpp:wang2021:dppttt:fecl3-21wt",
+      "pairing_status": "paired",
+      "value_role": "p_type_conductivity_maximum",
+      "pairing_evidence": {
+        "kind": "explicit_condition_in_main_text",
+        "locator": "CCS Chemistry 2021, p. 2484, Figure 2a and adjacent text",
+        "condition": {"dopant": "FeCl3", "dopant_concentration_wt_percent": 21.0, "temperature_raw": "room temperature"},
+        "evidence": "The reported maximum conductivity of 130.6 S/cm is explicitly assigned to FeCl3 = 21 wt%."
+      }
+    },
+    {
+      "observation_id": "dpp_obs_4cc6a0c36a30de91",
+      "property_id": "seebeck_coefficient",
+      "expected_value": 223.0,
+      "source_doi": "10.31635/ccschem.021.202101070",
+      "sample_condition_id": "dpp:wang2021:dppttt:fecl3-10wt",
+      "pairing_status": "paired",
+      "value_role": "positive_seebeck_extremum",
+      "pairing_evidence": {
+        "kind": "explicit_condition_in_main_text",
+        "locator": "CCS Chemistry 2021, p. 2484, Figure 2b and adjacent text",
+        "condition": {"dopant": "FeCl3", "dopant_concentration_wt_percent": 10.0, "temperature_raw": "room temperature"},
+        "evidence": "The reported Seebeck coefficient of +223 microV/K is explicitly assigned to FeCl3 = 10 wt%."
+      }
+    },
+    {
+      "observation_id": "dpp_obs_7d0574bc1776bf67",
+      "property_id": "electrical_conductivity",
+      "expected_value": 14.2,
+      "source_doi": "10.31635/ccschem.021.202101070",
+      "sample_condition_id": "dpp:wang2021:dppttt:fecl3-47wt-n-type",
+      "pairing_status": "paired",
+      "value_role": "n_type_conductivity_maximum",
+      "pairing_evidence": {
+        "kind": "explicit_condition_in_main_text",
+        "locator": "CCS Chemistry 2021, p. 2485, adjacent text",
+        "condition": {"dopant": "FeCl3", "dopant_concentration_wt_percent": 47.0, "temperature_raw": "room temperature"},
+        "evidence": "The reported maximum n-type conductivity of 14.2 S/cm is explicitly assigned to FeCl3 = 47 wt%."
+      }
+    },
+    {
+      "observation_id": "dpp_obs_2e58dc82cac5432c",
+      "property_id": "seebeck_coefficient",
+      "expected_value": -78.9,
+      "source_doi": "10.31635/ccschem.021.202101070",
+      "sample_condition_id": "dpp:wang2021:dppttt:fecl3-84wt-n-type",
+      "pairing_status": "paired",
+      "value_role": "negative_seebeck_extremum",
+      "pairing_evidence": {
+        "kind": "explicit_condition_in_main_text",
+        "locator": "CCS Chemistry 2021, p. 2485, adjacent text",
+        "condition": {"dopant": "FeCl3", "dopant_concentration_wt_percent": 84.0, "temperature_raw": "room temperature"},
+        "evidence": "The reported Seebeck extremum of -78.9 microV/K is explicitly assigned to FeCl3 = 84 wt%."
+      }
+    },
+    {
+      "observation_id": "dpp_obs_b6e340a8219662e2",
+      "property_id": "power_factor",
+      "expected_value": 23.4,
+      "source_doi": "10.31635/ccschem.021.202101070",
+      "sample_condition_id": null,
+      "pairing_status": "condition_incomplete",
+      "value_role": "p_type_power_factor_optimum",
+      "pairing_evidence": {
+        "kind": "reported_optimum_without_unambiguous_condition",
+        "locator": "CCS Chemistry 2021, p. 2483 and supporting Figure S7",
+        "condition": {"dopant": "FeCl3", "dopant_concentration_wt_percent": null},
+        "evidence": "Neither the main-text optimum nor Figure S7 supplies an unambiguous common doping state for the maximum sigma, Seebeck magnitude and PF. Figure 2 must not be used to pair points by proximity alone."
+      }
+    },
+    {
+      "observation_id": "dpp_obs_ec6a1bfe5984cc66",
+      "property_id": "power_factor",
+      "expected_value": 0.66,
+      "source_doi": "10.31635/ccschem.021.202101070",
+      "sample_condition_id": null,
+      "pairing_status": "condition_incomplete",
+      "value_role": "n_type_power_factor_optimum",
+      "pairing_evidence": {
+        "kind": "reported_optimum_without_unambiguous_condition",
+        "locator": "CCS Chemistry 2021, p. 2483 and supporting Figure S7",
+        "condition": {"dopant": "FeCl3", "dopant_concentration_wt_percent": null},
+        "evidence": "The n-type PF optimum is not assigned to a unique FeCl3 concentration. It must remain separate from the 47 wt% conductivity maximum and the 84 wt% Seebeck extremum."
+      }
+    },
+    {
+      "observation_id": "horates_obs_d0d05b627956e99f",
+      "property_id": "electrical_conductivity",
+      "expected_value": 190.0,
+      "source_doi": "10.1002/adfm.202212825",
+      "sample_condition_id": null,
+      "pairing_status": "independent_extrema",
+      "value_role": "reported_conductivity_maximum",
+      "pairing_evidence": {
+        "kind": "independent_maximum_not_assigned_to_10_s",
+        "locator": "Advanced Functional Materials 2023, 2212825, Section 2.1 and Figure 1d",
+        "text_anchor": {
+          "source_id": "src_2c1ccc34e3bfd507",
+          "pdf_page": 2,
+          "bbox": [423.93, 564.33, 436.59, 574.92],
+          "text_quote": "190 S cm−1"
+        },
+        "condition": {"dopant": "FeCl3", "dopant_concentration_wt_percent": 1.0, "doping_time_s": null},
+        "evidence": "The conductivity increases with doping time and reaches 190 S/cm. The text does not assign this maximum to the 10 s state."
+      }
+    },
+    {
+      "observation_id": "horates_obs_bbd0258243c356bf",
+      "property_id": "seebeck_coefficient",
+      "expected_value": 400.0,
+      "source_doi": "10.1002/adfm.202212825",
+      "sample_condition_id": "dpp:min2023:dppdtt:fecl3-1wt:td10s",
+      "pairing_status": "independent_extrema",
+      "value_role": "reported_low_doping_seebeck_value",
+      "pairing_evidence": {
+        "kind": "explicit_doping_time_in_main_text",
+        "locator": "Advanced Functional Materials 2023, 2212825, Section 2.1",
+        "text_anchor": {
+          "source_id": "src_2c1ccc34e3bfd507",
+          "pdf_page": 2,
+          "bbox": [461.47, 498.33, 474.5, 508.92],
+          "text_quote": "400 µV K−1"
+        },
+        "condition": {"dopant": "FeCl3", "dopant_concentration_wt_percent": 1.0, "doping_time_s": 10.0, "measurement_temperature_raw": "room temperature"},
+        "evidence": "After t_D = 10 s, DPPDTT exhibited S approximately 400 microV/K. This specific condition must not be combined with independently optimized sigma and PF. The prior value-error inference based on their joint PF arithmetic is not valid evidence that the 10 s value is numerically wrong."
+      }
+    },
+    {
+      "observation_id": "horates_obs_2af78615da0d0fce",
+      "property_id": "power_factor",
+      "expected_value": 351.5,
+      "source_doi": "10.1002/adfm.202212825",
+      "sample_condition_id": null,
+      "pairing_status": "independent_extrema",
+      "value_role": "reported_power_factor_maximum",
+      "pairing_evidence": {
+        "kind": "independent_maximum_not_assigned_to_10_s",
+        "locator": "Advanced Functional Materials 2023, 2212825, Section 2.1 and Figure 1d",
+        "text_anchor": {
+          "source_id": "src_2c1ccc34e3bfd507",
+          "pdf_page": 2,
+          "bbox": [344.01, 597.33, 363.42, 607.92],
+          "text_quote": "351.5 µW m−1 K−2"
+        },
+        "condition": {"dopant": "FeCl3", "dopant_concentration_wt_percent": 1.0, "doping_time_s": null},
+        "evidence": "The maximum PF of 351.5 microW/(m K2) is retained as a reported optimum. It is not assigned to the state having S approximately 400 at 10 s or to the conductivity maximum without a demonstrated matched condition."
+      }
+    }
+  ]
+}

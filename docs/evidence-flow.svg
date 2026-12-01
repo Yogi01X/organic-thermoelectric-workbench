@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1005" viewBox="0 0 1080 1005" role="img" aria-labelledby="title description">
+<title id="title">From literature to reusable measurements</title>
+<desc id="description">Five stages: register sources, recover evidence, connect sample and measurement records, check measurement reliability, and review and reuse. HallCheck and FETCheck are companion tools. Four-point probe conductivity and Seebeck checks are planned integrations.</desc>
+<defs>
+<linearGradient id="background" x2="1" y2="1"><stop stop-color="#142d40"/><stop offset="1" stop-color="#10192c"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#83c6d7" opacity=".18"/></pattern>
+</defs>
+<rect x="1" y="1" width="1078" height="1003" rx="18" fill="url(#background)" stroke="#3c5870"/>
+<rect x="1" y="1" width="1078" height="1003" rx="18" fill="url(#dots)" stroke="none"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<path d="M540 121v27m-6-7 6 7 6-7" fill="none" stroke="#83d1fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M540 254v27m-6-7 6 7 6-7" fill="none" stroke="#83d1fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M540 406v27m-6-7 6 7 6-7" fill="none" stroke="#83d1fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M540 852v27m-6-7 6 7 6-7" fill="none" stroke="#83d1fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="116" y="18" width="848" height="103" rx="12" fill="#132c41" stroke="#4c798e"/>
+<text x="540" y="44" font-size="14" fill="#96e9dc" font-weight="700" text-anchor="middle">LITERATURE</text>
+<text x="540" y="75" font-size="25" fill="#f1f7ff" font-weight="700" text-anchor="middle">Register the source</text>
+<text x="540" y="101" font-size="17" fill="#c5d9e9" font-weight="400" text-anchor="middle">Paper and supplementary information, linked by DOI, version and file hash.</text>
+<rect x="116" y="151" width="848" height="103" rx="12" fill="#132c41" stroke="#4c798e"/>
+<text x="540" y="177" font-size="14" fill="#96e9dc" font-weight="700" text-anchor="middle">EXTRACTION</text>
+<text x="540" y="208" font-size="25" fill="#f1f7ff" font-weight="700" text-anchor="middle">Recover the evidence</text>
+<text x="540" y="234" font-size="17" fill="#c5d9e9" font-weight="400" text-anchor="middle">Capture values from text, tables or figures with page, panel and row locators.</text>
+<rect x="116" y="284" width="848" height="122" rx="12" fill="#132c41" stroke="#4c798e"/>
+<text x="540" y="310" font-size="14" fill="#96e9dc" font-weight="700" text-anchor="middle">STRUCTURED RECORDS</text>
+<text x="540" y="341" font-size="25" fill="#f1f7ff" font-weight="700" text-anchor="middle">Connect identity, conditions and measurements</text>
+<rect x="144" y="358" width="188" height="31" rx="6" fill="#19364a" stroke="#4c798e"/>
+<text x="238" y="379" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="middle">Material &amp; repeat unit</text>
+<rect x="342" y="358" width="188" height="31" rx="6" fill="#19364a" stroke="#4c798e"/>
+<text x="436" y="379" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="middle">Sample &amp; dopants</text>
+<rect x="540" y="358" width="188" height="31" rx="6" fill="#19364a" stroke="#4c798e"/>
+<text x="634" y="379" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="middle">Geometry &amp; conditions</text>
+<rect x="738" y="358" width="188" height="31" rx="6" fill="#19364a" stroke="#4c798e"/>
+<text x="832" y="379" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="middle">Value &amp; source anchor</text>
+<rect x="116" y="882" width="848" height="105" rx="12" fill="#132c41" stroke="#4c798e"/>
+<text x="540" y="908" font-size="14" fill="#96e9dc" font-weight="700" text-anchor="middle">REVIEW &amp; REUSE</text>
+<text x="540" y="939" font-size="25" fill="#f1f7ff" font-weight="700" text-anchor="middle">Review the evidence, compare and export</text>
+<text x="540" y="965" font-size="17" fill="#c5d9e9" font-weight="400" text-anchor="middle">Keep the original measurement, check results and reviewer decision together.</text>
+<rect x="18" y="436" width="1044" height="416" rx="12" fill="#233040" stroke="#bc9753"/>
+<text x="540" y="465" font-size="14" fill="#ffda91" font-weight="700" text-anchor="middle">EVIDENCE &amp; METHOD CHECKS</text>
+<text x="540" y="500" font-size="27" fill="#f1f7ff" font-weight="700" text-anchor="middle">Measurement Reliability</text>
+<text x="540" y="528" font-size="16" fill="#c5d9e9" font-weight="400" text-anchor="middle">Check units, matching conditions and digitization overlays. Apply measurement-specific criteria where the</text>
+<text x="540" y="549" font-size="16" fill="#c5d9e9" font-weight="400" text-anchor="middle">available evidence supports them.</text>
+<rect x="34" y="575" width="196" height="253" rx="9" fill="#102739" stroke="#668095"/>
+<rect x="45" y="587" width="36" height="35" rx="6" fill="#43382f" stroke="none"/>
+<text x="63" y="611" font-size="23" fill="#ffda91" font-weight="700" text-anchor="middle">Rₕ</text>
+<text x="45" y="648" font-size="17" fill="#f1f7ff" font-weight="700" text-anchor="start">HallCheck</text>
+<text x="45" y="675" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">Check when Hall data</text>
+<text x="45" y="695" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">support carrier-density</text>
+<text x="45" y="715" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">inference, including Q1D</text>
+<text x="45" y="735" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">model applicability.</text>
+<text x="45" y="810" font-size="14" fill="#96e9dc" font-weight="700" text-anchor="start">Companion tool</text>
+<rect x="238" y="575" width="196" height="253" rx="9" fill="#102739" stroke="#668095"/>
+<rect x="249" y="587" width="36" height="35" rx="6" fill="#43382f" stroke="none"/>
+<text x="267" y="611" font-size="23" fill="#ffda91" font-weight="700" text-anchor="middle">μ</text>
+<text x="249" y="648" font-size="17" fill="#f1f7ff" font-weight="700" text-anchor="start">FETCheck</text>
+<text x="249" y="675" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">Assess reported</text>
+<text x="249" y="695" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">field-effect mobility</text>
+<text x="249" y="715" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">using contact resistance</text>
+<text x="249" y="735" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">and available probe</text>
+<text x="249" y="755" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">geometry.</text>
+<text x="249" y="810" font-size="14" fill="#96e9dc" font-weight="700" text-anchor="start">Companion tool</text>
+<rect x="442" y="575" width="196" height="253" rx="9" fill="#102739" stroke="#668095"/>
+<rect x="453" y="587" width="36" height="35" rx="6" fill="#43382f" stroke="none"/>
+<text x="471" y="611" font-size="23" fill="#ffda91" font-weight="700" text-anchor="middle">σ</text>
+<text x="453" y="648" font-size="17" fill="#f1f7ff" font-weight="700" text-anchor="start">4PP conductivity</text>
+<text x="453" y="675" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">Check probe placement,</text>
+<text x="453" y="695" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">film geometry, and the</text>
+<text x="453" y="715" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">conversion from measured</text>
+<text x="453" y="735" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">resistance to</text>
+<text x="453" y="755" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">conductivity.</text>
+<text x="453" y="810" font-size="14" fill="#ffda91" font-weight="700" text-anchor="start">Planned integration</text>
+<rect x="646" y="575" width="196" height="253" rx="9" fill="#102739" stroke="#668095"/>
+<rect x="657" y="587" width="36" height="35" rx="6" fill="#43382f" stroke="none"/>
+<text x="675" y="611" font-size="23" fill="#ffda91" font-weight="700" text-anchor="middle">S</text>
+<text x="657" y="648" font-size="17" fill="#f1f7ff" font-weight="700" text-anchor="start">Seebeck check</text>
+<text x="657" y="675" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">Check voltage and</text>
+<text x="657" y="695" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">temperature probe</text>
+<text x="657" y="715" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">placement, the effective</text>
+<text x="657" y="735" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">temperature difference,</text>
+<text x="657" y="755" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">and sign convention.</text>
+<text x="657" y="810" font-size="14" fill="#ffda91" font-weight="700" text-anchor="start">Planned integration</text>
+<rect x="850" y="575" width="196" height="253" rx="9" fill="#102739" stroke="#668095"/>
+<rect x="861" y="587" width="36" height="35" rx="6" fill="#43382f" stroke="none"/>
+<text x="879" y="611" font-size="23" fill="#ffda91" font-weight="700" text-anchor="middle">…</text>
+<text x="861" y="648" font-size="17" fill="#f1f7ff" font-weight="700" text-anchor="start">More criteria</text>
+<text x="861" y="675" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">Add method-specific</text>
+<text x="861" y="695" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">checks as their evidence</text>
+<text x="861" y="715" font-size="15" fill="#c5d9e9" font-weight="400" text-anchor="start">requirements are defined.</text>
+</g>
+</svg>

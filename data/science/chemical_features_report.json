@@ -1,0 +1,1220 @@
+{
+  "schema_version": "1.0",
+  "generated_from": "horates_observations.jsonl",
+  "observation_count": 869,
+  "unique_material_names": 180,
+  "coverage": {
+    "molecular_registry": 13,
+    "molecular_curate": 131,
+    "non_molecular": 36
+  },
+  "coverage_fraction": {
+    "molecular_registry": 0.072,
+    "molecular_curate": 0.728,
+    "non_molecular": 0.2
+  },
+  "registry": {
+    "total_structures": 64,
+    "material_records": 12,
+    "dopant_records": 52,
+    "review_status_distribution": {
+      "pending_literature_verification": 61,
+      "verified": 3
+    },
+    "registry_materials_matched_by_observations": 10,
+    "registry_materials_unmatched_by_observations": [
+      "material:curated:pss",
+      "material:curated:ptv"
+    ]
+  },
+  "method": "ECFP16 = Morgan fingerprint radius=8, 2048-bit (OFETnow recipe, Li et al. JACS 2026 10.1021/jacs.6c11486). Structures resolved from data/curation/structures.json; review_status carried through verbatim (pending_literature_verification is NOT promoted to verified here).",
+  "materials": {
+    "PEDOT:PSS": {
+      "obs_count": 57,
+      "category": "molecular_registry",
+      "detail": "registry exact match",
+      "registry_entity_id": "material:horates:pedot-pss",
+      "review_status": "pending_literature_verification",
+      "source_type": "expert_curated",
+      "smiles": "[*]c1sc([*])c2c1OCCO2",
+      "rdkit_valid": true
+    },
+    "P3HT": {
+      "obs_count": 43,
+      "category": "molecular_registry",
+      "detail": "registry exact match",
+      "registry_entity_id": "poly:p3ht",
+      "review_status": "pending_literature_verification",
+      "source_type": "expert_curated",
+      "smiles": "[*]c1sc([*])cc1CCCCCC",
+      "rdkit_valid": true
+    },
+    "p(g4 2T-T)": {
+      "obs_count": 19,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "Oriented PBTTT-C12": {
+      "obs_count": 18,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES (candidates: material:horates:pbttt)"
+    },
+    "PDPP-3T": {
+      "obs_count": 16,
+      "category": "molecular_curate",
+      "detail": "source-scoped structure: 15/16 observations matched by name and DOI; 1 not assigned",
+      "structure_assigned_obs_count": 15,
+      "structure_unresolved_obs_count": 1,
+      "source_coverage": {
+        "10.1002/aelm.202000249": [
+          15,
+          true
+        ],
+        "10.1021/acs.chemmater.8b04151": [
+          1,
+          false
+        ]
+      },
+      "source_scope": {
+        "mode": "name_and_doi_allowlist",
+        "rules": [
+          {
+            "aliases": [
+              "pdpp3t"
+            ],
+            "dois": [
+              "10.1038/srep44704",
+              "10.1039/d0tc04094k"
+            ]
+          },
+          {
+            "aliases": [
+              "pdpp-3t"
+            ],
+            "dois": [
+              "10.1002/aelm.202000249"
+            ]
+          }
+        ],
+        "note": "The HD identity has been checked against Jung's monomer synthesis, Hofmann Figure 1 and the D0TC supplementary Figure S15. Other same-name samples still need primary-source identity checks."
+      },
+      "registry_entity_id": "material:dpp:pdpp3t-2hd",
+      "review_status": "verified",
+      "source_type": "expert_curated",
+      "smiles": "O=C1N(CC(CCCCCCCC)CCCCCC)C(c3ccc(-c4ccc([*])s4)s3)=C2C(=O)N(CC(CCCCCCCC)CCCCCC)C(c5ccc([*])s5)=C12",
+      "rdkit_valid": true
+    },
+    "--": {
+      "obs_count": 15,
+      "category": "non_molecular",
+      "detail": "unknown/empty"
+    },
+    "Oriented regioregular P3HT": {
+      "obs_count": 15,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES (candidates: poly:p3ht)"
+    },
+    "PTEG-2": {
+      "obs_count": 15,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "FBDPPV": {
+      "obs_count": 12,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PEDOT-Tos": {
+      "obs_count": 11,
+      "category": "molecular_registry",
+      "detail": "registry exact match",
+      "registry_entity_id": "polymer:pedot-tos",
+      "review_status": "pending_literature_verification",
+      "source_type": "expert_curated",
+      "smiles": "[*]c1sc([*])c2c1OCCO2",
+      "rdkit_valid": true
+    },
+    "TBDOPV-T": {
+      "obs_count": 11,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "BBL": {
+      "obs_count": 10,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PANI": {
+      "obs_count": 10,
+      "category": "molecular_registry",
+      "detail": "registry exact match",
+      "registry_entity_id": "material:horates:pani",
+      "review_status": "pending_literature_verification",
+      "source_type": "expert_curated",
+      "smiles": "[*]c1ccc(N[*])cc1",
+      "rdkit_valid": true
+    },
+    "PDPIN": {
+      "obs_count": 10,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PNDI-T2": {
+      "obs_count": 10,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDPP3T": {
+      "obs_count": 9,
+      "category": "molecular_registry",
+      "detail": "source-scoped structure: 9/9 observations matched by name and DOI; 0 not assigned",
+      "structure_assigned_obs_count": 9,
+      "structure_unresolved_obs_count": 0,
+      "source_coverage": {
+        "10.1038/srep44704": [
+          3,
+          true
+        ],
+        "10.1039/d0tc04094k": [
+          6,
+          true
+        ]
+      },
+      "source_scope": {
+        "mode": "name_and_doi_allowlist",
+        "rules": [
+          {
+            "aliases": [
+              "pdpp3t"
+            ],
+            "dois": [
+              "10.1038/srep44704",
+              "10.1039/d0tc04094k"
+            ]
+          },
+          {
+            "aliases": [
+              "pdpp-3t"
+            ],
+            "dois": [
+              "10.1002/aelm.202000249"
+            ]
+          }
+        ],
+        "note": "The HD identity has been checked against Jung's monomer synthesis, Hofmann Figure 1 and the D0TC supplementary Figure S15. Other same-name samples still need primary-source identity checks."
+      },
+      "registry_entity_id": "material:dpp:pdpp3t-2hd",
+      "review_status": "verified",
+      "source_type": "expert_curated",
+      "smiles": "O=C1N(CC(CCCCCCCC)CCCCCC)C(c3ccc(-c4ccc([*])s4)s3)=C2C(=O)N(CC(CCCCCCCC)CCCCCC)C(c5ccc([*])s5)=C12",
+      "rdkit_valid": true
+    },
+    "PNDI-TVT": {
+      "obs_count": 9,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "SWCNT": {
+      "obs_count": 9,
+      "category": "non_molecular",
+      "detail": "non-molecular marker: CNT"
+    },
+    "ClBDPPV": {
+      "obs_count": 8,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "EHT6-20DPP": {
+      "obs_count": 8,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(g32T-T)": {
+      "obs_count": 8,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBTTT": {
+      "obs_count": 8,
+      "category": "molecular_registry",
+      "detail": "registry exact match",
+      "registry_entity_id": "material:horates:pbttt",
+      "review_status": "pending_literature_verification",
+      "source_type": "expert_curated",
+      "smiles": "[*]c1c(CCCCCCCCCCCC)csc1c2sc3ccsc3c2c2scc(CCCCCCCCCCCC)c2[*]",
+      "rdkit_valid": true
+    },
+    "PDPP-TT": {
+      "obs_count": 8,
+      "category": "molecular_registry",
+      "detail": "source-scoped structure: 8/8 observations matched by name and DOI; 0 not assigned",
+      "structure_assigned_obs_count": 8,
+      "structure_unresolved_obs_count": 0,
+      "source_coverage": {
+        "10.1002/aelm.202000249": [
+          6,
+          true
+        ],
+        "10.1002/adfm.202004378": [
+          2,
+          true
+        ]
+      },
+      "source_scope": {
+        "mode": "name_and_doi_allowlist",
+        "rules": [
+          {
+            "aliases": [
+              "pdpptt",
+              "pdpp-tt"
+            ],
+            "dois": [
+              "10.1002/aelm.202000249",
+              "10.1002/adfm.202004378"
+            ]
+          },
+          {
+            "aliases": [
+              "dppttt"
+            ],
+            "dois": [
+              "10.31635/ccschem.021.202101070"
+            ]
+          },
+          {
+            "aliases": [
+              "dppdtt"
+            ],
+            "dois": [
+              "10.1002/adfm.202212825"
+            ]
+          }
+        ],
+        "note": "The same OD DPP(T)2-alt-TT identity has been checked in Hofmann 2020, the authors of AdFM 2004378, Wang 2021 and Min 2023 primary text/figures. No assignment is extended to other DPP derivatives."
+      },
+      "registry_entity_id": "material:dpp:pdpptt-2od",
+      "review_status": "verified",
+      "source_type": "expert_curated",
+      "smiles": "O=C1N(CC(CCCCCCCCCC)CCCCCCCC)C(c3ccc(-c4cc5sc([*])cc5s4)s3)=C2C(=O)N(CC(CCCCCCCCCC)CCCCCCCC)C(c6ccc([*])s6)=C12",
+      "rdkit_valid": true
+    },
+    "A-DCV-DPPTT": {
+      "obs_count": 6,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "DPPTTT": {
+      "obs_count": 6,
+      "category": "molecular_registry",
+      "detail": "source-scoped structure: 6/6 observations matched by name and DOI; 0 not assigned",
+      "structure_assigned_obs_count": 6,
+      "structure_unresolved_obs_count": 0,
+      "source_coverage": {
+        "10.31635/ccschem.021.202101070": [
+          6,
+          true
+        ]
+      },
+      "source_scope": {
+        "mode": "name_and_doi_allowlist",
+        "rules": [
+          {
+            "aliases": [
+              "pdpptt",
+              "pdpp-tt"
+            ],
+            "dois": [
+              "10.1002/aelm.202000249",
+              "10.1002/adfm.202004378"
+            ]
+          },
+          {
+            "aliases": [
+              "dppttt"
+            ],
+            "dois": [
+              "10.31635/ccschem.021.202101070"
+            ]
+          },
+          {
+            "aliases": [
+              "dppdtt"
+            ],
+            "dois": [
+              "10.1002/adfm.202212825"
+            ]
+          }
+        ],
+        "note": "The same OD DPP(T)2-alt-TT identity has been checked in Hofmann 2020, the authors of AdFM 2004378, Wang 2021 and Min 2023 primary text/figures. No assignment is extended to other DPP derivatives."
+      },
+      "registry_entity_id": "material:dpp:pdpptt-2od",
+      "review_status": "verified",
+      "source_type": "expert_curated",
+      "smiles": "O=C1N(CC(CCCCCCCCCC)CCCCCCCC)C(c3ccc(-c4cc5sc([*])cc5s4)s3)=C2C(=O)N(CC(CCCCCCCCCC)CCCCCCCC)C(c6ccc([*])s6)=C12",
+      "rdkit_valid": true
+    },
+    "PBBTL": {
+      "obs_count": 6,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBTTT-siloxane": {
+      "obs_count": 6,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES (candidates: material:horates:pbttt)"
+    },
+    "PC61BM": {
+      "obs_count": 6,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PCD1": {
+      "obs_count": 6,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PCD2": {
+      "obs_count": 6,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PCD3": {
+      "obs_count": 6,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PCDTBT": {
+      "obs_count": 6,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDPP-ene": {
+      "obs_count": 6,
+      "category": "molecular_registry",
+      "detail": "source-scoped structure: 6/6 observations matched by name and DOI; 0 not assigned",
+      "structure_assigned_obs_count": 6,
+      "structure_unresolved_obs_count": 0,
+      "source_coverage": {
+        "10.1002/aelm.202000249": [
+          6,
+          true
+        ]
+      },
+      "source_scope": {
+        "mode": "name_and_doi_allowlist",
+        "rules": [
+          {
+            "aliases": [
+              "pdppene",
+              "pdpp-ene"
+            ],
+            "dois": [
+              "10.1002/aelm.202000249"
+            ]
+          }
+        ],
+        "note": "This E-vinylene repeat unit is assigned only to the explicitly drawn Hofmann PDPP-ene. Do not infer the same side chains, double-bond geometry or connectivity for other papers sharing the PDPP-ene label."
+      },
+      "registry_entity_id": "material:dpp:pdppene-2od",
+      "review_status": "verified",
+      "source_type": "expert_curated",
+      "smiles": "O=C1N(CC(CCCCCCCCCC)CCCCCCCC)C(c3ccc(-c4ccc(/C=C/c5ccc([*])s5)s4)s3)=C2C(=O)N(CC(CCCCCCCCCC)CCCCCCCC)C(c6ccc([*])s6)=C12",
+      "rdkit_valid": true
+    },
+    "PDVT-10": {
+      "obs_count": 6,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "SWCNT pulsed LV": {
+      "obs_count": 6,
+      "category": "non_molecular",
+      "detail": "non-molecular marker: CNT"
+    },
+    "SWNTs polymer sorted. PFPD/Plasma Torch RN-020 (PT). Average diameter = 1.3 nm. Polymer removed from thin film.": {
+      "obs_count": 6,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "TBDPPV": {
+      "obs_count": 6,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "UFBDPPV": {
+      "obs_count": 6,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "-": {
+      "obs_count": 5,
+      "category": "non_molecular",
+      "detail": "unknown/empty"
+    },
+    "IDTBT/CNT": {
+      "obs_count": 5,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "PANI/MWCNT": {
+      "obs_count": 5,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "PANI/SWCNT": {
+      "obs_count": 5,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "PBTTT/CNT": {
+      "obs_count": 5,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "PDPPSe-12:PBTTT": {
+      "obs_count": 5,
+      "category": "non_molecular",
+      "detail": "compositional (colon/comma), review before fingerprinting"
+    },
+    "PEDOT": {
+      "obs_count": 5,
+      "category": "molecular_registry",
+      "detail": "registry exact match",
+      "registry_entity_id": "material:horates:pedot",
+      "review_status": "pending_literature_verification",
+      "source_type": "expert_curated",
+      "smiles": "[*]c1sc([*])c2c1OCCO2",
+      "rdkit_valid": true
+    },
+    "PIDF-BT": {
+      "obs_count": 5,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "SWNTs polymer sorted. PFO-BPy/LV. Average diameter = 1.3 nm.": {
+      "obs_count": 5,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "bacterial cellulose": {
+      "obs_count": 5,
+      "category": "non_molecular",
+      "detail": "non-molecular marker: cellulose"
+    },
+    "n-PT3": {
+      "obs_count": 5,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "n-PT4": {
+      "obs_count": 5,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "rr-P3DDT/sc-SWNT": {
+      "obs_count": 5,
+      "category": "molecular_registry",
+      "detail": "registry exact match",
+      "registry_entity_id": "material:horates:rr-p3ddt-sc-swnt",
+      "review_status": "pending_literature_verification",
+      "source_type": "expert_curated",
+      "smiles": "[*]c1sc([*])cc1CCCCCCCCCCCC",
+      "rdkit_valid": true
+    },
+    "F8DTBT": {
+      "obs_count": 4,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "F8T2": {
+      "obs_count": 4,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "MWCNTs": {
+      "obs_count": 4,
+      "category": "non_molecular",
+      "detail": "non-molecular marker: CNT"
+    },
+    "PDPPS-12": {
+      "obs_count": 4,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDPPSe-12": {
+      "obs_count": 4,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDPPT": {
+      "obs_count": 4,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDPP[T]2{2-HD}2-3-MEET": {
+      "obs_count": 4,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDPP[T]2{TEG}2-3-MEET": {
+      "obs_count": 4,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PEDOT-Tos (5,800 Mw)": {
+      "obs_count": 4,
+      "category": "non_molecular",
+      "detail": "compositional (colon/comma), review before fingerprinting"
+    },
+    "PIQ-A": {
+      "obs_count": 4,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "TBDOPV-2T": {
+      "obs_count": 4,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "TQ1": {
+      "obs_count": 4,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "-PDFD-DTT(L)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "2S-trans-PNDIT2": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "AD SWCNT": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "non-molecular marker: CNT"
+    },
+    "BDPPV": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "BTCNOg-FT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "BTOgCN-FT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "CNg4T2-2FT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "CNg4T2-CNT2": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "non-molecular marker: CNT"
+    },
+    "DPPDTT": {
+      "obs_count": 3,
+      "category": "molecular_registry",
+      "detail": "source-scoped structure: 3/3 observations matched by name and DOI; 0 not assigned",
+      "structure_assigned_obs_count": 3,
+      "structure_unresolved_obs_count": 0,
+      "source_coverage": {
+        "10.1002/adfm.202212825": [
+          3,
+          true
+        ]
+      },
+      "source_scope": {
+        "mode": "name_and_doi_allowlist",
+        "rules": [
+          {
+            "aliases": [
+              "pdpptt",
+              "pdpp-tt"
+            ],
+            "dois": [
+              "10.1002/aelm.202000249",
+              "10.1002/adfm.202004378"
+            ]
+          },
+          {
+            "aliases": [
+              "dppttt"
+            ],
+            "dois": [
+              "10.31635/ccschem.021.202101070"
+            ]
+          },
+          {
+            "aliases": [
+              "dppdtt"
+            ],
+            "dois": [
+              "10.1002/adfm.202212825"
+            ]
+          }
+        ],
+        "note": "The same OD DPP(T)2-alt-TT identity has been checked in Hofmann 2020, the authors of AdFM 2004378, Wang 2021 and Min 2023 primary text/figures. No assignment is extended to other DPP derivatives."
+      },
+      "registry_entity_id": "material:dpp:pdpptt-2od",
+      "review_status": "verified",
+      "source_type": "expert_curated",
+      "smiles": "O=C1N(CC(CCCCCCCCCC)CCCCCCCC)C(c3ccc(-c4cc5sc([*])cc5s4)s3)=C2C(=O)N(CC(CCCCCCCCCC)CCCCCCCC)C(c6ccc([*])s6)=C12",
+      "rdkit_valid": true
+    },
+    "NDI-T1/SWCNT": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "NTCDI-AF4A": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "NTCDI2DT-2T": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "Ni(ibtt)0.2(btt)0.8": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "inorganic/metal token: Ni"
+    },
+    "Ni(ibtt)0.5(btt)0.5": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "inorganic/metal token: Ni"
+    },
+    "Ni-btt": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "inorganic/metal token: Ni"
+    },
+    "Ni-ibtt": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "inorganic/metal token: Ni"
+    },
+    "Orie+A213:C224nted regioregular P3HT": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "compositional (colon/comma), review before fingerprinting"
+    },
+    "Oriented PBTTT-8O": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES (candidates: material:horates:pbttt)"
+    },
+    "P(BDTTT-DPP)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(DBT-DPP)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(EO-NDIT2)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(NDI2OD-T2)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(PymPh)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(Si–F)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(Si–O)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(Si–Si)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(g42T-T)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P-Tz5-DPP": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P1 (no name)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P2 (no name)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P3,4EHTV": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "compositional (colon/comma), review before fingerprinting"
+    },
+    "P3EHT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P3RSe": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P3RT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P3RTe": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBBTL-CH3": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBDT-T": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBDT-TT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBDT-TTT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBDTC2FBT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBDTC3FBT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBFDO": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBTTT (C14)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES (candidates: material:horates:pbttt)"
+    },
+    "PCDTPT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PCNBT-DPP": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PCNBTSe-DPP": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PCNI-BTI": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PCNI2-BTI": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDCNBSe-DPP": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDCNBT-DPP": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDFD-(H)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDFD-(L)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDFD-(M)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDFD-TT(L)": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDI-n (n=2, 4, 6 is the length of an alkyl chain spacer, maximum reported values for n=6)": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "compositional (colon/comma), review before fingerprinting"
+    },
+    "PDPP-4T-EDOT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDPP-5T": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PEDOT:PSS (Baytron PH 510)": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "compositional (colon/comma), review before fingerprinting"
+    },
+    "PIQ-O": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PNDI2C8TEG-2Tz": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PNDI2OD-T2DEG": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PNDI2OD-T2DO": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PNDI2TEG-2T": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PNDI2TEG-2Tz": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PNDI2TEG-T2DEG": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PNDI2TEG-T2DO": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PNDTI-BBT-DT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PNDTIBBT-DP": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PO12": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PO16": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PO8": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PT SWCNT": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "non-molecular marker: CNT"
+    },
+    "PTEG-1": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PTQDPP-FT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PTQDPP-T": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PTTT-C10, PTTSe-C10": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "compositional (colon/comma), review before fingerprinting"
+    },
+    "PTbTTV": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PTbTTV-F": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PTz-5-DPP": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "Q-DCM-DPPTT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "SWNTs polymer sorted. PFH-A/HiPCO. Average diameter = 1.1 nm.": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "SWNTs polymer sorted. PFH-A/LV.": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "SWNTs polymer sorted. PFO-BPy/Tuball. Average diameter = 1.8 nm.": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "SWNTs polymer sorted. Removable polyfluorene/LV. Average diameter = 1.3 nm. Polymer removed from thin film.": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "SWNTs polymer sorted. SG65i/PFO. (7,5) chirality.": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "SWNTs polymer sorted. SMP/HiPCO. Average diameter = 1.0 nm. Polymer removed from thin film.": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "SWNTs polymer sorted. SMP/Plasma Torch (PT). Average diameter = 1.0 nm. Polymer removed from thin film.": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "multi-component (blend/composite)"
+    },
+    "TQ1_MB": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "eDIPS SWCNT": {
+      "obs_count": 3,
+      "category": "non_molecular",
+      "detail": "non-molecular marker: CNT"
+    },
+    "f-BTI2TEG-FT": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "n-PT1": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "n-PT2": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "pNB": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "pNB-Tz": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "pNB-TzDP": {
+      "obs_count": 3,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "DPP-C6C8-T": {
+      "obs_count": 2,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(PzDPP-CT2)": {
+      "obs_count": 2,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(TDPP-CT2)": {
+      "obs_count": 2,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PAni": {
+      "obs_count": 2,
+      "category": "molecular_registry",
+      "detail": "registry exact match",
+      "registry_entity_id": "material:horates:pani",
+      "review_status": "pending_literature_verification",
+      "source_type": "expert_curated",
+      "smiles": "[*]c1ccc(N[*])cc1",
+      "rdkit_valid": true
+    },
+    "PBBTL-Ph": {
+      "obs_count": 2,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBDB-T": {
+      "obs_count": 2,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PBDP-T": {
+      "obs_count": 2,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDPP-g32T0.3": {
+      "obs_count": 2,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PEDOT-Tos (2,900 Mw)": {
+      "obs_count": 2,
+      "category": "non_molecular",
+      "detail": "compositional (colon/comma), review before fingerprinting"
+    },
+    "PTB7-Th": {
+      "obs_count": 2,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "Pg32T-TT": {
+      "obs_count": 2,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "p(gNDI-gT2)": {
+      "obs_count": 2,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "FBDPPV-318": {
+      "obs_count": 1,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "FBDPPV-OEG": {
+      "obs_count": 1,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "FBDPPV-OEG30": {
+      "obs_count": 1,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "FBDPPV-OEG50": {
+      "obs_count": 1,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "FBDPPV-OEG70": {
+      "obs_count": 1,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(NDI-alt-[T270-co-TPT30])": {
+      "obs_count": 1,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(NDI-alt-[T298-co-TPT2])": {
+      "obs_count": 1,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "P(NDI-alt-[T2x-co-TPTy])": {
+      "obs_count": 1,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDPP-4T": {
+      "obs_count": 1,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    },
+    "PDPP-T-TT-T": {
+      "obs_count": 1,
+      "category": "molecular_curate",
+      "detail": "polymer; no registry SMILES"
+    }
+  }
+}

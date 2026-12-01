@@ -1,0 +1,211 @@
+<!doctype html>
+<!-- Standalone read-only Workbench guide. No application code or local source files are required. -->
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An automatic Workbench tour with interactive organic thermoelectric observations, materials, structures and transport plots directly on the same page.">
+<link rel="icon" href="data:,">
+<title>Workbench Guide · Organic Thermoelectric Database</title>
+<link rel="stylesheet" href="./guide.css?v=20261129-cross-material-roadmap">
+<script src="./guide.js?v=20261129-pair-review" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to guide</a>
+<header class="site-header">
+  <a class="brand" href="./">Organic Thermoelectric Database</a>
+  <nav aria-label="Guide sections"><a href="#summary">Summary</a><a href="#pipeline">How it works</a><a href="#dpp-benchmark">DPP benchmark</a><a href="#functions">Functions</a><a href="#data-explorer">Interactive data</a><a href="#import-title">Add a paper</a></nav>
+</header>
+<main id="main">
+  <section class="intro" id="summary" aria-labelledby="summary-title">
+    <div><p class="eyebrow">Summary</p><h1 id="summary-title">Organic Thermoelectric Database</h1></div>
+    <p>Trace measurements to the literature, compare materials and see which reliability checks apply.</p>
+    <img class="summary-illustration" src="./workbench-overview.svg" width="920" height="248" alt="Public snapshot coverage for observations, materials, structure records and conductivity–Seebeck candidates.">
+  </section>
+  <section class="mindmap-section" id="pipeline" aria-labelledby="mindmap-title">
+    <div class="map-heading">
+      <div><p class="eyebrow">How it works</p><h2 id="mindmap-title">From traceable measurements to materials design</h2></div>
+      <div class="map-actions">
+        <button type="button" id="replay-map" hidden>Animate evidence flow</button>
+        <button type="button" id="fullscreen-map" hidden>Full screen</button>
+        <a class="map-image-link" href="./research-workflow.svg">Open combined SVG</a>
+      </div>
+    </div>
+    <p class="map-status" id="fullscreen-map-status" role="status"></p>
+    <p class="section-intro">The Workbench links literature measurements to their materials, samples, test conditions, and available paper locators. The research goal is to use reviewed, comparable measurements to explain charge transport and inform organic thermoelectric materials design.</p>
+    <figure class="mindmap research-diagram" aria-labelledby="mindmap-title">
+      <p class="diagram-phase">Evidence workflow</p>
+      <ol class="evidence-map" role="list">
+        <li class="map-layer" style="--step:0">
+          <article class="map-node map-core"><p class="map-label">Literature</p><h3>Register the source</h3><p>Paper and supplementary information, linked by DOI, version and file hash.</p></article>
+        </li>
+        <li class="map-layer" style="--step:1">
+          <article class="map-node map-core"><p class="map-label">Extraction</p><h3>Recover the evidence</h3><p>Capture values from text, tables or figures with page, panel and row locators.</p></article>
+        </li>
+        <li class="map-layer" style="--step:2">
+          <article class="map-node map-core"><p class="map-label">Structured records</p><h3>Connect identity, conditions and measurements</h3>
+            <ul class="map-tags"><li>Material &amp; repeat unit</li><li>Sample &amp; dopants</li><li>Geometry &amp; conditions</li><li>Value &amp; source anchor</li></ul>
+          </article>
+        </li>
+        <li class="map-layer" id="measurement-reliability" style="--step:3">
+          <article class="map-node map-reliability">
+            <p class="map-label">Evidence &amp; method checks</p><h3>Measurement Reliability</h3>
+            <p>Check units, matching conditions and digitization overlays. Apply measurement-specific criteria where the available evidence supports them.</p>
+            <div class="criteria-grid">
+              <div class="criterion"><span class="criterion-symbol" aria-hidden="true">R<sub>H</sub></span><h4>HallCheck</h4><p>Check when Hall data support carrier-density inference, including Q1D model applicability.</p><span class="criterion-status">Companion tool</span></div>
+              <div class="criterion"><span class="criterion-symbol" aria-hidden="true">μ</span><h4>FETCheck</h4><p>Assess reported field-effect mobility using contact resistance and available probe geometry.</p><span class="criterion-status">Companion tool</span></div>
+              <div class="criterion"><span class="criterion-symbol" aria-hidden="true">σ</span><h4>4PP conductivity</h4><p>Check probe placement, film geometry, and the conversion from measured resistance to conductivity.</p><span class="criterion-status planned">Planned integration</span></div>
+              <div class="criterion"><span class="criterion-symbol" aria-hidden="true">S</span><h4>Seebeck check</h4><p>Check voltage and temperature probe placement, the effective temperature difference, and sign convention.</p><span class="criterion-status planned">Planned integration</span></div>
+              <div class="criterion future"><span class="criterion-symbol" aria-hidden="true">…</span><h4>More criteria</h4><p>Add method-specific checks as their evidence requirements are defined.</p></div>
+            </div>
+          </article>
+        </li>
+        <li class="map-layer" style="--step:4">
+          <article class="map-node map-core map-outcome"><p class="map-label">Review &amp; reuse</p><h3>Review the evidence, compare and export</h3><p>Keep the original measurement, check results and reviewer decision together.</p><a href="#data-explorer">Explore the database ↓</a></article>
+        </li>
+      </ol>
+      <div class="research-roadmap" id="research-roadmap">
+        <div class="roadmap-bridge map-node">
+          <p class="map-label">Research milestones</p>
+          <p>Build comparable evidence across material families, then test how far the findings transfer.</p>
+        </div>
+        <ol class="roadmap-stages" role="list">
+          <li><p class="map-label">Evidence and comparison</p><h3>Validate measurements across material families</h3><p>Check reported and digitized values against their sources. Link each value to its sample, enable exact and similar-structure searches, and compare measurements under documented conditions.</p></li>
+          <li><p class="map-label">Transport analysis</p><h3>Test transport hypotheses</h3><p>Compare transport, structure and spectra across families. Test descriptors with monomer and oligomer DFT. Use finite-element models to quantify geometry effects on conductivity and Seebeck.</p></li>
+          <li><p class="map-label">Model evaluation</p><h3>Benchmark predictions and uncertainty</h3><p>Test structure, doping and processing models on held-out papers, material families and new measurements. Report uncertainty and extend calculations to polymers and aggregates as validation supports.</p></li>
+          <li><p class="map-label">Long term</p><h3>Pilot inverse design</h3><p>Within validated material and processing ranges, propose candidates for target properties. Screen them computationally, test them experimentally, and add the results and evidence to the database.</p></li>
+        </ol>
+      </div>
+    </figure>
+  </section>
+  <section class="benchmark-section" id="dpp-benchmark" aria-label="DPP figure benchmark">
+    <iframe id="benchmark-frame" src="./explorer/benchmark/?v=1" title="Interactive DPPDTT figure audit" loading="lazy"></iframe>
+  </section>
+  <section class="tour" id="tour" aria-label="Workbench feature tour">
+    <div class="tour-controls" aria-label="Tour playback controls">
+      <button type="button" class="primary" id="tour-play">Play tour</button>
+      <button type="button" id="tour-previous">Previous</button>
+      <button type="button" id="tour-next">Next</button>
+      <span id="tour-status" class="tour-status">Paused · choose any chapter</span>
+    </div>
+    <nav class="chapter-nav" aria-label="Guide chapters"><button type='button' class='chapter' data-scene='source-library' aria-current='true' aria-controls='scene-frame'><span>01</span><strong>Source Library</strong><small>Add and parse a paper</small></button><button type='button' class='chapter' data-scene='polymer-registry' aria-current='false' aria-controls='scene-frame'><span>02</span><strong>Polymer Registry</strong><small>Inspect a material</small></button><button type='button' class='chapter' data-scene='structure-registry' aria-current='false' aria-controls='scene-frame'><span>03</span><strong>Structure Registry</strong><small>Verify chemical identity</small></button><button type='button' class='chapter' data-scene='property-matrix' aria-current='false' aria-controls='scene-frame'><span>04</span><strong>Property Matrix</strong><small>Compare real observations</small></button></nav>
+    <div class="tour-layout">
+      <div class="scene-column">
+        <div class="scene-frame" id="scene-frame" aria-roledescription="slide" aria-label="1 of 4: Source Library">
+          <img id="scene-image" src="./source-library.png" alt="The actual Source Library with a concise five-step pipeline, four Workbench views, real database counts and a local PDF import panel." width="1600" height="1000">
+          <div id="scene-highlight" class="scene-highlight" hidden aria-hidden="true"></div>
+          <div id="guide-cursor" class="guide-cursor" hidden aria-hidden="true">
+            <span class="cursor-ring"></span>
+            <svg viewBox="0 0 30 34" focusable="false"><path d="M4 2L25 20L15 21L10 31Z" stroke="#0f172a" stroke-width="2" fill="#ffffff"/><path d="M16 22L22 30" stroke="#0f172a" stroke-width="4"/></svg>
+            <span class="cursor-label">guide</span>
+          </div>
+        </div>
+        <a class="image-link" id="scene-image-link" href="./source-library.png" target="_blank" rel="noreferrer">Enlarge the current screenshot</a>
+      </div>
+      <aside class="scene-caption" id="scene-caption" aria-live="polite" aria-atomic="true">
+        <span class="scene-count" id="scene-count">01 / 04</span>
+        <h2 id="scene-title">Source Library</h2>
+        <p id="scene-description">Start with a real PDF. Registration preserves the source hash; parsing prepares page text and figure inventories for review.</p>
+        <p class="scene-action"><strong>Follow the cursor</strong><span id="scene-action">Choose a PDF and optionally parse it. Registration preserves the source hash; no observations are merged automatically.</span></p>
+        <a class="primary live-link local-only" id="scene-live-link">Runs in the local Workbench</a>
+        <p class="fine-print">Recorded from current local data. The replay does not change records or review states.</p>
+      </aside>
+    </div>
+  </section>
+  <section class="function-showcase" id="functions" aria-labelledby="functions-title">
+    <h2 id="functions-title">Workbench functions</h2>
+    <p class="section-intro">Open any example in place or use the public dataset further down the page.</p>
+    <div class="function-grid">
+      <article class="function-card" id="function-source">
+        <p class="function-status">Local workflow</p><h3>Source Library</h3>
+        <p>Register a PDF or supplement, record its SHA-256 hash, and parse pages and figure inventories.</p>
+        <details><summary>See what registration produces</summary>
+          <div class="mini-flow"><span>PDF or SI</span><span>Source ID + hash</span><span>Page and figure inventory</span></div>
+        </details>
+      </article>
+      <article class="function-card" id="function-materials">
+        <p class="function-status">Public explorer</p><h3>Materials &amp; samples</h3>
+        <p>Search material names, aliases and IDs. Inspect sample-specific processing, doping, temperature and geometry where reported.</p>
+        <details><summary>Inspect a DPPDTT figure record</summary>
+          <dl class="function-example"><dt>Material</dt><dd>DPPDTT</dd><dt>Source</dt><dd>Min et al., Figure 1d · point 8</dd><dt>Digitized estimates</dt><dd>Conductivity ≈ 100 S cm⁻¹ · Seebeck ≈ 187 µV K⁻¹</dd></dl>
+          <a href="#dpp-benchmark">Inspect the figure audit</a>
+        </details>
+      </article>
+      <article class="function-card" id="function-structures">
+        <p class="function-status">Public explorer · local review</p><h3>Structure Registry</h3>
+        <p>Inspect repeat units and dopants, canonical SMILES, source type and review status. Verify or reject locally after checking the literature.</p>
+        <details><summary>Inspect a repeat-unit depiction</summary>
+          <figure class="structure-example">
+            <img src="./explorer/depictions/structure-poly-p3ht-9109702b8d.svg" width="210" height="130" alt="P3HT repeat-unit depiction with two attachment points" loading="lazy">
+            <figcaption>P3HT · polymer repeat unit</figcaption>
+          </figure>
+        </details>
+      </article>
+      <article class="function-card" id="function-properties">
+        <p class="function-status">Public explorer</p><h3>Property Matrix &amp; transport plots</h3>
+        <p>Filter observations and inspect the conductivity–Seebeck scatter. Compare PF, thermal conductivity and ZT where available.</p>
+        <details><summary>See the DPP filter example</summary>
+          <p>Enter <strong>DPP</strong> in the plot’s material filter, then use <strong>Pair evidence</strong> to inspect comparison candidates and exclusions.</p>
+          <div class="mini-flow"><span>σ · conductivity</span><span>S · Seebeck</span><span>S²σ · power factor</span><span>κ · thermal conductivity</span><span>ZT · figure of merit</span></div>
+        </details>
+      </article>
+      <article class="function-card" id="function-evidence">
+        <p class="function-status">Public locators · local reader</p><h3>Evidence &amp; figure digitization</h3>
+        <p>Inspect the DOI and available paper locators. In the local reader, open the reconstructed document and check digitized points against the original panel.</p>
+        <details><summary>See the digitization review steps</summary>
+          <div class="mini-flow"><span>Original panel</span><span>Axis calibration</span><span>Point file + overlay</span><span>Review</span></div>
+        </details>
+      </article>
+      <article class="function-card" id="function-qa">
+        <p class="function-status">Local review · public example</p><h3>Science QA</h3>
+        <p>Review units, ambiguous conditions and power-factor inconsistencies. Compare reported PF with S²σ for matching measurements.</p>
+        <details><summary>Try an illustrative PF check</summary>
+          <form id="pf-example" class="pf-example">
+            <p>Given σ = 100 S cm⁻¹ and S = 50 µV K⁻¹, the calculated PF is 25 µW m⁻¹ K⁻².</p>
+            <label>Example reported PF
+              <select id="pf-reported" name="reported"><option value="25">25 µW m⁻¹ K⁻²</option><option value="0.025">0.025 µW m⁻¹ K⁻²</option></select>
+            </label>
+            <output for="pf-reported" aria-live="polite">Reported and calculated values agree.</output>
+          </form>
+        </details>
+      </article>
+      <article class="function-card">
+        <p class="function-status">Companion tools · planned integration</p><h3>Measurement Reliability</h3>
+        <p>HallCheck and FETCheck assess how transport quantities were measured and inferred. Four-point conductivity and Seebeck checks extend the same approach.</p>
+        <a href="#measurement-reliability">See the criteria in the mindmap ↓</a>
+      </article>
+      <article class="function-card">
+        <p class="function-status">Public explorer</p><h3>Evidence fields</h3>
+        <p>Inspect observations, materials, structures and transport pairs with their available provenance.</p>
+        <details><summary>See the record fields</summary>
+          <div class="mini-flow"><span>Record ID</span><span>Value + unit</span><span>Sample conditions</span><span>Source anchor</span></div>
+        </details>
+      </article>
+    </div>
+  </section>
+  <section class="inline-explorer" id="data-explorer" aria-labelledby="data-explorer-title">
+    <div class="inline-explorer-head">
+      <div><p class="eyebrow">Interactive data</p><h2 id="data-explorer-title">Explore observations, materials and structures</h2></div>
+      <p>Filter the dataset, select points in the conductivity–Seebeck plot, and inspect available evidence locators.</p>
+    </div>
+    <div class="embedded-explorer-shell">
+      <iframe id="data-explorer-frame" src="./explorer/?embed=1&amp;all=1&amp;v=20261129-pair-review#explore" title="All interactive observations, materials, structures and conductivity–Seebeck plots" loading="lazy"></iframe>
+    </div>
+    <p class="embedded-note">Search covers the complete public snapshot. Source upload, parsing and review run in the local Workbench.</p>
+  </section>
+  <section class="import-workflow" aria-labelledby="import-title">
+    <p class="eyebrow">Reading a new paper</p>
+    <h2 id="import-title">Add it easily without turning unchecked extraction into fact</h2>
+    <p class="section-intro">Use text and tables when they report the values directly. Use figure digitization when values exist only in plots. Both routes produce candidates for review, not automatic ground truth.</p>
+    <ol class="import-steps">
+      <li><span class="status available">Available now</span><h3>1. Register and parse</h3><p>Choose a PDF in Source Library. The Workbench stores the file hash and extracts page text and figure inventories.</p></li>
+      <li><span class="status assisted">Assisted extraction</span><h3>2. Build candidate records</h3><p>Extract reported text or table values, or digitize a figure with its crop, axis calibration, point file and overlay.</p></li>
+      <li><span class="status checks">Evidence checks</span><h3>3. Check while reading</h3><p>Check duplicate sources, material and sample identity, units, conditions and source coordinates. Recompute PF only for supported matching states.</p></li>
+      <li><span class="status approval">Human approval</span><h3>4. Review and merge</h3><p>Accept, edit or reject candidates. Only approved observations enter the canonical data; original values, source files and review history remain traceable.</p></li>
+    </ol>
+    <div class="review-boundary"><strong>What “learning the paper” means here</strong><p>The assistant can help interpret a paper and propose candidates. It must not silently learn unchecked values as facts, infer missing doping conditions from a material name, pair independent extrema, or overwrite a published number. Automated checks flag issues for review; they do not replace scientific judgment.</p></div>
+  </section>
+</main>
+<footer><p>Read-only guided replay and embedded data explorer · no PDF uploads, private paths or local source files are included.</p><p><strong>Acknowledgements</strong> · We thank the Bohr platform (Bohrium) for scientific-computing support.</p></footer>
+<script type="application/json" id="guide-data">{"version": 1, "viewport": {"width": 1600, "height": 1000}, "scenes": [{"id": "source-library", "title": "Source Library", "short_description": "Add and parse a paper", "description": "Start with a real PDF. Registration preserves the source hash; parsing prepares page text and figure inventories for review.", "action": "Choose a PDF and optionally parse it. Registration preserves the source hash; no observations are merged automatically.", "image": "source-library.png", "alt": "The actual Source Library with a concise five-step pipeline, four Workbench views, real database counts and a local PDF import panel.", "target": {"x": 46.88, "y": 83.9, "width": 65.38, "height": 6.8}}, {"id": "polymer-registry", "title": "Polymer Registry", "short_description": "Inspect a material", "description": "Find a material by name, alias or entity ID. Identity, structure, measurement conditions and source context remain in one view.", "action": "Use Filter materials, then choose a material or an observation to inspect its evidence.", "image": "polymer-registry.png", "alt": "The actual DPPTTT Polymer Registry page with material filtering, identity, verified repeat-unit structure, measurement conditions and source context.", "target": {"x": 14.94, "y": 22.0, "width": 23.75, "height": 4.4}}, {"id": "structure-registry", "title": "Structure Registry", "short_description": "Verify chemical identity", "description": "Inspect a repeat unit or dopant without guessing from a material label. Source type and review state are shown separately.", "action": "Compare the depiction, SMILES and evidence. Verify or Reject only after literature review; the tour never clicks these actions.", "image": "structure-registry.png", "alt": "The actual Structure Registry filtered to the verified PDPP-ene repeat unit, with its depiction, SMILES, source type and review state.", "target": {"x": 12.64, "y": 58.43, "width": 14.04, "height": 2.65}}, {"id": "property-matrix", "title": "Property Matrix", "short_description": "Compare real observations", "description": "Filter exact same-material, same-record conductivity–Seebeck pairs. Conditions and source links stay attached to every point.", "action": "Type DPP in Material search. The real plot updates from 226 pairs to 36 DPP matches; zoom and source controls remain available.", "image": "property-matrix.png", "before_image": "property-matrix-before.png", "before_alt": "The actual interactive conductivity–Seebeck plot before filtering, showing all 226 numeric pairs.", "completed_action": "Filter applied: 36 of 226 real pairs now match DPP. The conditions and source links remain attached.", "alt": "The actual interactive conductivity–Seebeck plot filtered to DPP, showing 36 of 226 real numeric pairs with conditions and source links.", "target": {"x": 32.81, "y": 16.85, "width": 8.88, "height": 3.1}}], "mode": "static"}</script>
+</body>
+</html>

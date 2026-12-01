@@ -1,0 +1,27 @@
+Organic Thermoelectric Database Workbench — third-party notices
+
+Upstream dataset attribution
+----------------------------
+HORATES_ITN (2025), Database of Thermoelectric Data for Organic p- and n-Type
+Materials, version v02. Zenodo. https://doi.org/10.5281/zenodo.14866868
+
+The upstream dataset is licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Changes made for this independent Workbench include field normalization,
+public identifier projection, material and same-record pairing links, quality
+and review-state presentation, and inclusion of independently curated records.
+Missing values and measurement conditions are not imputed. HORATES does not
+endorse this adaptation.
+
+Original research articles and supplementary documents retain their respective
+rights. The public interactive site provides available DOI links but does not
+redistribute source PDFs, supplementary files, normalized source text or page
+images. The software license in LICENSE does not relicense third-party content.
+
+Public delivery boundary
+------------------------
+GitHub Pages embeds the public snapshot in the interactive interface. The
+browser receives the complete public snapshot, which visitors can inspect or
+save. Record review status and source attribution apply to this snapshot.

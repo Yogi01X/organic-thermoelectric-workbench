@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.1",
+  "audit_date": "2026-11-25",
+  "previous_audit_date": "2026-11-24",
+  "source_doi": "10.1002/aelm.202000249",
+  "material_scope": ["PDPP-TT", "PDPP-ene"],
+  "resolution_status": "pdppene_identity_resolved_and_registered; residual_pdpptt_supplementary_IUPAC_conflict_retained",
+  "registry_effect": {
+    "new_structures_added": 1,
+    "new_structure_id": "material:dpp:pdppene-2od",
+    "existing_verified_structures_overridden": false,
+    "pdppene_registered": true,
+    "registry_count_before": 63,
+    "registry_count_after": 64,
+    "verified_dpp_structure_count": 3,
+    "numeric_observations_modified": 0,
+    "assignment_scope": "Only the PDPP-ene name in DOI 10.1002/aelm.202000249. Other same-name papers do not inherit these side chains, connectivity or E geometry.",
+    "basis": "Hofmann Figure 4 provides the full repeat-unit graph, two 2-octyldodecyl chains and the central double bond. Its experimental section identifies the dibromo-DPP(T)2 and (E)-TVT comonomers. Choi 2015 SI independently documents the TVT precursor synthesis."
+  },
+  "supplementary_name_conflicts": [
+    {
+      "material_name": "PDPP-TT",
+      "finding": "The supplementary IUPAC line names a dithienosilole/benzothiadiazole polymer, inconsistent with the DPP/TT monomers and main-paper structural figure.",
+      "action": "Retain the independently verified material:dpp:pdpptt-2od record within its existing source scope; do not import the conflicting supplementary name as a structure override.",
+      "resolution_status": "source_conflict_retained_without_structural_override"
+    },
+    {
+      "material_name": "PDPP-ene",
+      "finding": "The main experimental text uses ethane, whereas the supplementary IUPAC line uses (E)-ethene. The two descriptions correspond to chemically different repeat units if read literally.",
+      "original_action_before_full_review": "Do not add a repeat-unit structure from the name alone. Connectivity and stereochemistry require an unambiguous original structural drawing or synthetic-monomer evidence.",
+      "resolution": "The name conflict is resolved as non-systematic '(E)-...ethane' wording, not a saturated ethane backbone. Hofmann Figure 4 explicitly draws the central double bond and the complete DPP(T)2-vinylene-T2 graph. Choi 2015 SI also repeats this '(E)-...ethane' spelling while using thiophene-2-carbaldehyde with TiCl4/Zn reductive coupling; its 7.05 ppm 2H olefinic signal supports an alkene. E geometry is checked against the source drawing and a stereo-specific PubChem reference, not inferred from NMR multiplicity alone.",
+      "action": "Register material:dpp:pdppene-2od only after formula, graph, attachment, local-source and CIP E-stereochemistry checks pass.",
+      "resolution_status": "resolved_verified_registered"
+    }
+  ],
+  "reference_checks": [
+    {
+      "hofmann_reference_number": 51,
+      "cited_reference": "J. Choi et al., Chemistry of Materials 2015, 27, 5230.",
+      "identified_work": {
+        "doi": "10.1021/acs.chemmater.5b01274",
+        "title": "Importance of Electron Transport Ability in Naphthalene Diimide-Based Polymer Acceptors for High-Performance, Additive-Free, All-Polymer Solar Cells",
+        "journal": "Chemistry of Materials",
+        "volume": "27",
+        "pages": "5230-5237",
+        "year": 2015
+      },
+      "evidence_retrieved": "Crossref bibliographic record matched the exact cited journal, year, volume and pages. The publisher supplementary PDF was then retrieved in the user-authorized browser and directly read, including its E-TVT synthesis on PDF p. 4.",
+      "finding": "The NDI topic of the main article does not preclude valid use as a reference for a shared TVT precursor. Its supplement explicitly prepares (E)-1,2-di(thiophen-2-yl)titled ethane via TiCl4/Zn reductive coupling and the subsequent bis(trimethylstannyl) derivative. The literal ethane spelling is retained as a source oddity; it is not treated as proof of a saturated alkane.",
+      "supplementary_source": {
+        "local_pdf": "data/raw/dpp_literature/identified_refs/10.1021_acs.chemmater.5b01274/cm5b01274_si_001.pdf",
+        "sha256": "c235023ee7ea7830d4b3704cdeddca0d6f98814f27450c056d0f8bbbc458ba93",
+        "pages": 21,
+        "pdf_version": "1.5",
+        "bytes": 1177023,
+        "source_page": "https://pubs.acs.org/cmatex/article/27/15/5230/1484725/Importance-of-Electron-Transport-Ability-in",
+        "download_url": "https://pubs.acs.org/cmatex/article-supplement/1484725/pdf/cm5b01274_si_001/",
+        "relevant_page": 4,
+        "scope_note": "Supplementary download evidence; this is not an open-access claim for the original NDI main article. No institutional check or CAPTCHA was bypassed."
+      },
+      "previous_topic_only_assessment": "The earlier assessment based only on the NDI main-article topic was insufficient for deciding whether the reference supports the common TVT monomer.",
+      "reference_url": "https://api.crossref.org/works?query.bibliographic=Choi%20Kim%20Yu%20Lee%20Kang%20Song%20Kim%20Oh%20Kim%20Chemistry%20of%20Materials%202015%2027%205230%205237&rows=1&select=DOI%2Ctitle%2Ccontainer-title%2Cpublished%2Cvolume%2Cpage"
+    },
+    {
+      "hofmann_reference_number": 52,
+      "cited_reference": "Y. N. Li, S. P. Singh, P. Sonar, Advanced Materials 2010, 22, 4862.",
+      "identified_work": {
+        "doi": "10.1002/adma.201002313",
+        "title": "A High Mobility P-Type DPP-Thieno[3,2-b]thiophene Copolymer for Organic Thin-Film Transistors",
+        "journal": "Advanced Materials",
+        "year": 2010
+      },
+      "evidence_retrieved": "Original-paper bibliographic record and abstract obtained by exact title search.",
+      "finding": "The title and abstract identify a DPP/thienothiophene copolymer but do not independently establish Hofmann PDPP-ene geometry. Hofmann's own complete Figure 4 and the direct Choi supporting PDF provided the relevant additional evidence.",
+      "structure_usage": "Not used as the stereo-decisive source for PDPP-ene."
+    }
+  ],
+  "source_files": {
+    "main_paper": "data/raw/cda1feeaa5ed18fe_Hofmann et al. - 2020 - Chemical doping of conjugated polymers with the strong oxidant magic blue.pdf",
+    "main_structure_figure": "Figure 4, PDF p. 5",
+    "publisher_supplement": "data/raw/dpp_literature/papers/10.1002_aelm.202000249/aelm202000249-sup-0001-suppmat.pdf",
+    "supplement_sha256": "89ad057e47244ebc086696e4716f4af8e2cb15aaeca06c095e1ae05caff1e9e9",
+    "extracted_structure_figure": "data/processed/dpp_identity_sources/hofmann2020_page5-000.png",
+    "inspected_pdppene_detail": "data/processed/dpp_identity_sources/hofmann2020_pdppene_detail.png"
+  },
+  "pubchem_reference": {
+    "cid": 6537079,
+    "iupac_name": "2-bromo-5-[(E)-2-(5-bromothiophen-2-yl)ethenyl]thiophene",
+    "molecular_formula": "C10H6Br2S2",
+    "smiles": "C1=C(SC(=C1)Br)/C=C/C2=CC=C(S2)Br",
+    "scope": "Used only to verify the connection graph and stereo of the T-(E)-T bridge. It is not described as the actual trimethylstannyl Stille precursor; that precursor is documented in Choi 2015 SI.",
+    "retrieval_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6537079/property/IUPACName,CanonicalSMILES,IsomericSMILES,MolecularFormula/JSON"
+  },
+  "completed_validation": {
+    "repeat_unit_formula_excluding_two_connection_points": "C64H92N2O2S4",
+    "computed_formula_with_attachments": "C64H92*2N2O2S4",
+    "ring_sizes": [5, 5, 5, 5, 5, 5],
+    "wildcards": 2,
+    "all_three_dpp_importers_pass": true,
+    "pubchem_comonomer_graph_match": true,
+    "cip_required": ["E"],
+    "cip_observed": ["E"],
+    "z_negative_control": {
+      "overall_rejected": true,
+      "graph_match": false,
+      "observed_cip": ["Z"],
+      "formula_match_despite_wrong_geometry": true
+    },
+    "formula_verifier_expected_registry_added": true,
+    "all_smiles_formula_checks_passed": 36,
+    "not_checked_or_formula_failed": 0,
+    "pdppene_review_status": "verified",
+    "verified_scope": "Chemical identity only, not thermoelectric numerical quality"
+  },
+  "previously_required_checks": [
+    "An unambiguous original repeat-unit drawing with attachment positions",
+    "The intended DPP comonomer identity",
+    "A direct ethane versus E-ethene/Z-ethene stereochemical decision supported by a primary source",
+    "Formula, connectivity, attachment-valence and imagery validation before registry insertion"
+  ],
+  "backups": {
+    "before_registration": "data/curation/backups/structures.pre_pdppene.20261125-004925.json",
+    "before_independent_formula_verification": "data/curation/backups/structures.pre_pdppene_formula_verification.20261125-011700.json"
+  },
+  "remaining_limitations": [
+    "The conflicting PDPP-TT supplementary IUPAC name is retained as a source caveat and does not override independently verified structures.",
+    "No blanket assignment of the Hofmann PDPP-ene structure to other papers or to other PDPP side-chain variants is permitted.",
+    "No contact was made with the authors. No CAPTCHA, authentication barrier or source restriction was bypassed."
+  ]
+}

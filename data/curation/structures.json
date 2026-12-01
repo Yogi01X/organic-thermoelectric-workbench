@@ -1,0 +1,3334 @@
+{
+  "_comment": "Single source of truth for machine-readable material and dopant structures. [*] marks polymer repeat-unit connection points. Never mark a structure verified without manual literature review.",
+  "schema_version": "1.0",
+  "updated_at": "2026-11-11",
+  "source_type_vocabulary": {
+    "expert_curated": "Structure encoded by a curator from domain knowledge; not automatically literature-verified.",
+    "literature_extracted": "Structure recovered from a paper source and retained with a figure/page/crop anchor.",
+    "paper_figure_crop": "Original paper structure image crop retained while machine-readable encoding is pending."
+  },
+  "review_status_vocabulary": {
+    "pending_literature_verification": "Machine-readable candidate requiring manual comparison with the paper.",
+    "verified": "Manually checked against the cited source.",
+    "rejected": "Rejected during manual review; preserve the record and reason."
+  },
+  "structures": [
+    {
+      "entity_id": "poly:p3ht",
+      "canonical_name": "P3HT (regioregular)",
+      "kind": "material",
+      "aliases": [
+        "p3ht",
+        "P3HT (regioregular)"
+      ],
+      "smiles": "[*]c1sc([*])cc1CCCCCC",
+      "note": "thiophene-2,5-diyl with a 3-hexyl substituent",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "*c1cc(CCCCCC)c(*)s1",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C10H14S",
+        "computed_formula": {
+          "C": 10,
+          "H": 14,
+          "S": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "material:horates:pbttt",
+      "canonical_name": "PBTTT-C12",
+      "kind": "material",
+      "aliases": [
+        "pbttt",
+        "PBTTT-C12"
+      ],
+      "smiles": "[*]c1c(CCCCCCCCCCCC)csc1c2sc3ccsc3c2c2scc(CCCCCCCCCCCC)c2[*]",
+      "note": "2,5-bis(3-dodecylthiophen-2-yl)thieno[3,2-b]thiophene",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "*c1c(CCCCCCCCCCCC)csc1-c1sc2ccsc2c1-c1scc(CCCCCCCCCCCC)c1*",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C38H54S4",
+        "computed_formula": {
+          "C": 38,
+          "H": 54,
+          "S": 4
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "material:horates:pedot",
+      "canonical_name": "PEDOT",
+      "kind": "material",
+      "aliases": [
+        "pedot",
+        "PEDOT"
+      ],
+      "smiles": "[*]c1sc([*])c2c1OCCO2",
+      "note": "3,4-ethylenedioxythiophene-2,5-diyl",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "*c1sc(*)c2c1OCCO2",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C6H4O2S",
+        "computed_formula": {
+          "C": 6,
+          "H": 4,
+          "S": 1,
+          "O": 2
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "polymer:pedot-tos",
+      "canonical_name": "PEDOT",
+      "kind": "material",
+      "aliases": [
+        "pedot-tos",
+        "PEDOT"
+      ],
+      "smiles": "[*]c1sc([*])c2c1OCCO2",
+      "note": "Same backbone as PEDOT; see dopants:tos for the counter-ion",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "*c1sc(*)c2c1OCCO2",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C6H4O2S",
+        "computed_formula": {
+          "C": 6,
+          "H": 4,
+          "S": 1,
+          "O": 2
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "material:horates:pedot-pss",
+      "canonical_name": "PEDOT",
+      "kind": "material",
+      "aliases": [
+        "pedot-pss",
+        "PEDOT"
+      ],
+      "smiles": "[*]c1sc([*])c2c1OCCO2",
+      "note": "Same backbone as PEDOT; see dopants:pss for PSS",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "*c1sc(*)c2c1OCCO2",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C6H4O2S",
+        "computed_formula": {
+          "C": 6,
+          "H": 4,
+          "S": 1,
+          "O": 2
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "material:horates:rr-p3ddt-sc-swnt",
+      "canonical_name": "P3DDT",
+      "kind": "material",
+      "aliases": [
+        "p3ddt",
+        "P3DDT"
+      ],
+      "smiles": "[*]c1sc([*])cc1CCCCCCCCCCCC",
+      "note": "3-dodecylthiophene-2,5-diyl",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "*c1cc(CCCCCCCCCCCC)c(*)s1",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C16H26S",
+        "computed_formula": {
+          "C": 16,
+          "H": 26,
+          "S": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "material:curated:pss",
+      "canonical_name": "PSS",
+      "kind": "material",
+      "aliases": [
+        "pss",
+        "PSS"
+      ],
+      "smiles": "[*]CC([*])c1ccc(S(=O)(=O)O)cc1",
+      "note": "Polystyrenesulfonic acid repeat unit (free-acid form)",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "*CC(*)c1ccc(S(=O)(=O)O)cc1",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C8H8O3S",
+        "computed_formula": {
+          "C": 8,
+          "H": 8,
+          "S": 1,
+          "O": 3
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "material:horates:pani",
+      "canonical_name": "PANI (leucoemeraldine repeat)",
+      "kind": "material",
+      "aliases": [
+        "pani",
+        "PANI (leucoemeraldine repeat)"
+      ],
+      "smiles": "[*]c1ccc(N[*])cc1",
+      "note": "Approximate representation (reduced-state repeat unit); the structure varies with oxidation state",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "*Nc1ccc(*)cc1",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C6H5N",
+        "computed_formula": {
+          "C": 6,
+          "H": 5,
+          "N": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "material:curated:ptv",
+      "canonical_name": "PTV",
+      "kind": "material",
+      "aliases": [
+        "ptv",
+        "PTV"
+      ],
+      "smiles": "[*]/C=C/c1sc([*])cc1",
+      "note": "Poly(thienylene vinylene), approximate representation",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "*/C=C/c1ccc(*)s1",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C6H4S",
+        "computed_formula": {
+          "C": 6,
+          "H": 4,
+          "S": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:n-dmbi",
+      "canonical_name": "N-DMBI",
+      "kind": "dopant",
+      "aliases": [
+        "N-DMBI",
+        "(N-DMBI)_2"
+      ],
+      "smiles": "CN1C2=CC=CC=C2N(C)C1C3=CC=CC=C3",
+      "note": "1,3-dimethyl-2-phenyl-2,3-dihydro-1H-benzimidazole; hydride/electron donor; (N-DMBI)2 denotes its dimer",
+      "dopant_kind": "donor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "CN1c2ccccc2N(C)C1c1ccccc1",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C15H16N2",
+        "computed_formula": {
+          "C": 15,
+          "H": 16,
+          "N": 2
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:fecl3",
+      "canonical_name": "FeCl3",
+      "kind": "dopant",
+      "aliases": [
+        "FeCl3",
+        "Fecl3"
+      ],
+      "smiles": "Cl[Fe](Cl)Cl",
+      "note": "Lewis-acid oxidative doping",
+      "dopant_kind": "acceptor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "verified",
+      "canonical_smiles": "[Cl][Fe]([Cl])[Cl]",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "Cl3Fe",
+        "computed_formula": {
+          "Cl": 3,
+          "Fe": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      },
+      "review": {
+        "reviewed_at": "2026-11-25T15:08:19Z"
+      }
+    },
+    {
+      "entity_id": "dopant:f4tcnq",
+      "canonical_name": "F4TCNQ",
+      "kind": "dopant",
+      "aliases": [
+        "F4TCNQ",
+        "F4-TCNQ"
+      ],
+      "smiles": "N#CC(C#N)=C1C(F)=C(F)C(F)=C(F)C1=C(C#N)C#N",
+      "note": "2,3,5,6-tetrafluoro-7,7,8,8-tetracyanoquinodimethane",
+      "dopant_kind": "acceptor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "N#CC(C#N)=c1c(F)c(F)c(F)c(F)c1=C(C#N)C#N",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C12F4N4",
+        "computed_formula": {
+          "N": 4,
+          "C": 12,
+          "F": 4
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:f6tcnnq",
+      "canonical_name": "F6TCNNQ",
+      "kind": "dopant",
+      "aliases": [
+        "F6TCNNQ",
+        "F6-TCNNQ"
+      ],
+      "smiles": "C(#N)C(=C1C(=C2C(=C(C(=C(C#N)C#N)C(=C2F)F)F)C(=C1F)F)F)C#N",
+      "note": "hexafluoro-tetracyanonaphthoquinodimethane [2026-11 formula cross-check: original SMILES gave C15HF5N4 (wrong); corrected to C16F6N4 per PubChem CID 59575033. IUPAC: 2-[6-(dicyanomethylidene)-1,3,4,5,7,8-hexafluoronaphthalen-2-ylidene]propanedinitrile]",
+      "dopant_kind": "acceptor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "N#CC(C#N)=c1c(F)c(F)c2c(F)c(=C(C#N)C#N)c(F)c(F)c2c1F",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C16F6N4",
+        "computed_formula": {
+          "C": 16,
+          "N": 4,
+          "F": 6
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:magic-blue",
+      "canonical_name": "Magic Blue",
+      "kind": "dopant",
+      "aliases": [
+        "Magic blue",
+        "Magic Blue",
+        "MB"
+      ],
+      "smiles": "[N+](C1=CC=C(Br)C=C1)(C2=CC=C(Br)C=C2)C3=CC=C(Br)C=C3.[Sb-](Cl)(Cl)(Cl)(Cl)(Cl)Cl",
+      "note": "tris(4-bromophenyl)aminium hexachloroantimonate",
+      "dopant_kind": "acceptor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "Brc1ccc([N+](c2ccc(Br)cc2)c2ccc(Br)cc2)cc1.[Cl][Sb-]([Cl])([Cl])([Cl])([Cl])[Cl]",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C18H12Br3Cl6NSb",
+        "computed_formula": {
+          "N": 1,
+          "H": 12,
+          "C": 18,
+          "Br": 3,
+          "Sb": 1,
+          "Cl": 6
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:pss",
+      "canonical_name": "PSS",
+      "kind": "dopant",
+      "aliases": [
+        "PSS"
+      ],
+      "smiles": "[*]CC([*])C1=CC=C(S(=O)(=O)O)C=C1",
+      "note": "poly(styrenesulfonate), counter-ion/template for PEDOT:PSS",
+      "dopant_kind": "counterion",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "*CC(*)c1ccc(S(=O)(=O)O)cc1",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C8H8O3S",
+        "computed_formula": {
+          "C": 8,
+          "H": 8,
+          "S": 1,
+          "O": 3
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:tos",
+      "canonical_name": "Tos",
+      "kind": "dopant",
+      "aliases": [
+        "Tos"
+      ],
+      "smiles": "CC1=CC=C(S(=O)(=O)[O-])C=C1",
+      "note": "tosylate counter-ion",
+      "dopant_kind": "counterion",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "Cc1ccc(S(=O)(=O)[O-])cc1",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C7H7O3S",
+        "computed_formula": {
+          "C": 7,
+          "H": 7,
+          "S": 1,
+          "O": 3
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:tdae",
+      "canonical_name": "TDAE",
+      "kind": "dopant",
+      "aliases": [
+        "TDAE"
+      ],
+      "smiles": "CN(C)C(=C(N(C)C)N(C)C)N(C)C",
+      "note": "tetrakis(dimethylamino)ethylene",
+      "dopant_kind": "donor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "CN(C)C(=C(N(C)C)N(C)C)N(C)C",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C10H24N4",
+        "computed_formula": {
+          "C": 10,
+          "H": 24,
+          "N": 4
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:tfsi",
+      "canonical_name": "TFSI",
+      "kind": "dopant",
+      "aliases": [
+        "TFSI"
+      ],
+      "smiles": "O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F",
+      "note": "bis(trifluoromethanesulfonyl)imide anion",
+      "dopant_kind": "counterion",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "verified",
+      "canonical_smiles": "O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C2F6NO4S2",
+        "computed_formula": {
+          "O": 4,
+          "S": 2,
+          "N": 1,
+          "C": 2,
+          "F": 6
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      },
+      "review": {
+        "reviewed_at": "2026-11-25T15:08:30Z"
+      }
+    },
+    {
+      "entity_id": "dopant:o2",
+      "canonical_name": "O2",
+      "kind": "dopant",
+      "aliases": [
+        "O2"
+      ],
+      "smiles": "O=O",
+      "note": "air/oxygen-atmosphere doping",
+      "dopant_kind": "acceptor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "verified",
+      "canonical_smiles": "O=O",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "O2",
+        "computed_formula": {
+          "O": 2
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      },
+      "review": {
+        "reviewed_at": "2026-11-25T15:08:26Z"
+      }
+    },
+    {
+      "entity_id": "dopant:benzyl-viologen",
+      "canonical_name": "Benzyl viologen",
+      "kind": "dopant",
+      "aliases": [
+        "Benzyl viologen",
+        "BV˙+"
+      ],
+      "smiles": "C1=CC=CC=C1C[N+]2=CC=C(C=C2)C3=CC=[N+](CC4=CC=CC=C4)C=C3",
+      "note": "1,1'-dibenzyl-4,4'-bipyridinium; BV˙+ denotes its radical-cation form [2026-11 formula cross-check: the original SMILES had an extra =CH2 (C25H24N2); corrected to the 1,1'-dibenzyl-4,4'-bipyridinium dication (C24H22N2, verified by formula). Connectivity still pending literature confirmation.]",
+      "dopant_kind": "acceptor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "c1ccc(C[n+]2ccc(-c3cc[n+](Cc4ccccc4)cc3)cc2)cc1",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C24H22N2",
+        "computed_formula": {
+          "C": 24,
+          "H": 22,
+          "N": 2
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:bcf",
+      "canonical_name": "BCF",
+      "kind": "dopant",
+      "aliases": [
+        "BCF",
+        "tris(pentafluorophenyl)borane"
+      ],
+      "smiles": "B(C1=C(F)C(F)=C(F)C(F)=C1F)(C2=C(F)C(F)=C(F)C(F)=C2F)C3=C(F)C(F)=C(F)C(F)=C3F",
+      "note": "tris(pentafluorophenyl)borane, Lewis acid",
+      "dopant_kind": "acceptor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "Fc1c(F)c(F)c(B(c2c(F)c(F)c(F)c(F)c2F)c2c(F)c(F)c(F)c(F)c2F)c(F)c1F",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C18BF15",
+        "computed_formula": {
+          "B": 1,
+          "C": 18,
+          "F": 15
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:nitric-acid",
+      "canonical_name": "Nitric acid",
+      "kind": "dopant",
+      "aliases": [
+        "Nitric acid"
+      ],
+      "smiles": "O=[N+]([O-])O",
+      "note": "acid doping",
+      "dopant_kind": "acid",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "O=[N+]([O-])O",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "HNO3",
+        "computed_formula": {
+          "O": 3,
+          "H": 1,
+          "N": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:sulfuric-acid",
+      "canonical_name": "Sulfuric acid",
+      "kind": "dopant",
+      "aliases": [
+        "Sulfuric acid"
+      ],
+      "smiles": "O=S(=O)(O)O",
+      "note": "acid doping/treatment",
+      "dopant_kind": "acid",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "O=S(=O)(O)O",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "H2O4S",
+        "computed_formula": {
+          "O": 4,
+          "H": 2,
+          "S": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:aps",
+      "canonical_name": "Ammonium peroxodisulfate (APS)",
+      "kind": "dopant",
+      "aliases": [
+        "Ammonium peroxodisulfate (APS)"
+      ],
+      "smiles": "[NH4+].[NH4+].[O-]S(=O)(=O)OOS(=O)(=O)[O-]",
+      "note": "ammonium persulfate, oxidant",
+      "dopant_kind": "acceptor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "O=S(=O)([O-])OOS(=O)(=O)[O-].[NH4+].[NH4+]",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "H8N2O8S2",
+        "computed_formula": {
+          "N": 2,
+          "H": 8,
+          "O": 8,
+          "S": 2
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:tbaf",
+      "canonical_name": "TBAF",
+      "kind": "dopant",
+      "aliases": [
+        "TBAF"
+      ],
+      "smiles": "[F-].CCCC[N+](CCCC)(CCCC)CCCC",
+      "note": "tetrabutylammonium fluoride",
+      "dopant_kind": "salt",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[F-]",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C16H36FN",
+        "computed_formula": {
+          "F": 1,
+          "H": 36,
+          "C": 16,
+          "N": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:potassium",
+      "canonical_name": "potassium (K+)",
+      "kind": "dopant",
+      "aliases": [
+        "potassium (K+)"
+      ],
+      "smiles": "[K+]",
+      "note": "alkali-metal-ion doping",
+      "dopant_kind": "donor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "verified",
+      "canonical_smiles": "[K+]",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "K",
+        "computed_formula": {
+          "K": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      },
+      "review": {
+        "reviewed_at": "2026-11-25T15:08:41Z"
+      }
+    },
+    {
+      "entity_id": "dopant:dmso",
+      "canonical_name": "DMSO",
+      "kind": "dopant",
+      "aliases": [
+        "DMSO",
+        "DMSO is secondary dopant"
+      ],
+      "smiles": "CS(=O)C",
+      "note": "secondary dopant for PEDOT:PSS",
+      "dopant_kind": "secondary",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "CS(C)=O",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C2H6OS",
+        "computed_formula": {
+          "C": 2,
+          "H": 6,
+          "S": 1,
+          "O": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:pvp",
+      "canonical_name": "PVP",
+      "kind": "dopant",
+      "aliases": [
+        "PVP"
+      ],
+      "smiles": "[*]CC([*])N1C(=O)CCC1",
+      "note": "polyvinylpyrrolidone, additive/stabilizer",
+      "dopant_kind": "additive",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "*CC(*)N1CCCC1=O",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C6H9NO",
+        "computed_formula": {
+          "C": 6,
+          "H": 9,
+          "N": 1,
+          "O": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:tmhq",
+      "canonical_name": "tetramethylhydroquinone",
+      "kind": "dopant",
+      "aliases": [
+        "tetramethylhydroquinone is the additive that initiates an n-doping process"
+      ],
+      "smiles": "CC1=C(O)C(C)=C(C)C(O)=C1C",
+      "note": "hydroquinone-type additive used to initiate n-doping",
+      "dopant_kind": "donor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "Cc1c(C)c(O)c(C)c(C)c1O",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C10H14O2",
+        "computed_formula": {
+          "C": 10,
+          "H": 14,
+          "O": 2
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:sodium-naphthalenide",
+      "canonical_name": "Sodium naphthalenide (NaNap)",
+      "kind": "dopant",
+      "aliases": [
+        "Sodium Naphtalenide (NaNap"
+      ],
+      "smiles": "[Na+].c1ccc2ccccc2c1",
+      "note": "Workbook entry was truncated at parentheses and completed",
+      "dopant_kind": "donor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "[Na+].c1ccc2ccccc2c1",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C10H8Na",
+        "computed_formula": {
+          "Na": 1,
+          "H": 8,
+          "C": 10
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:nopf6",
+      "canonical_name": "NOPF6",
+      "kind": "dopant",
+      "aliases": [
+        "NOPF6"
+      ],
+      "smiles": "N#[O+].F[P-](F)(F)(F)(F)F",
+      "note": "nitrosonium hexafluorophosphate",
+      "dopant_kind": "acceptor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "F[P-](F)(F)(F)(F)F.N#[O+]",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "F6NOP",
+        "computed_formula": {
+          "N": 1,
+          "O": 1,
+          "F": 6,
+          "P": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:ticl4",
+      "canonical_name": "TiCl4",
+      "kind": "dopant",
+      "aliases": [
+        "TiCl4"
+      ],
+      "smiles": "Cl[Ti](Cl)(Cl)Cl",
+      "note": "vapor-phase-infiltration doping",
+      "dopant_kind": "acceptor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "pending_literature_verification",
+      "canonical_smiles": "[Cl][Ti]([Cl])([Cl])[Cl]",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "Cl4Ti",
+        "computed_formula": {
+          "Cl": 4,
+          "Ti": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    },
+    {
+      "entity_id": "dopant:aucl3",
+      "canonical_name": "AuCl3",
+      "kind": "dopant",
+      "aliases": [
+        "AuCl3"
+      ],
+      "smiles": "Cl[Au](Cl)Cl",
+      "note": "oxidative doping",
+      "dopant_kind": "acceptor",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-11",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "review_status": "verified",
+      "canonical_smiles": "[Cl][Au]([Cl])[Cl]",
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "AuCl3",
+        "computed_formula": {
+          "Cl": 3,
+          "Au": 1
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      },
+      "review": {
+        "reviewed_at": "2026-11-25T15:08:58Z"
+      }
+    },
+    {
+      "entity_id": "dopant:n-dmbi-h",
+      "kind": "dopant",
+      "canonical_name": "N-DMBI-H",
+      "aliases": [
+        "N-DMBI-H"
+      ],
+      "smiles": null,
+      "note": "Hydride form of N-DMBI; distinguished from N-DMBI",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:dmbi",
+      "kind": "dopant",
+      "canonical_name": "DMBI",
+      "aliases": [
+        "DMBI"
+      ],
+      "smiles": null,
+      "note": "Dimethylbenzimidazole with unspecified substitution site; verify against the source",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:ndmbh",
+      "kind": "dopant",
+      "canonical_name": "NDMBH",
+      "aliases": [
+        "NDMBH"
+      ],
+      "smiles": null,
+      "note": "Possibly another abbreviation for N-DMBI-H",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:n-dpbi",
+      "kind": "dopant",
+      "canonical_name": "N-DPBI",
+      "aliases": [
+        "N-DPBI"
+      ],
+      "smiles": null,
+      "note": "benzimidazoline-class dopant",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:dpbi",
+      "kind": "dopant",
+      "canonical_name": "DPBI",
+      "aliases": [
+        "DPBI"
+      ],
+      "smiles": null,
+      "note": "benzimidazoline-class dopant; substitution unspecified",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:n-diprbi",
+      "kind": "dopant",
+      "canonical_name": "N-DiPrBI",
+      "aliases": [
+        "DiPrBI",
+        "N-DiPrBI"
+      ],
+      "smiles": null,
+      "note": "benzimidazoline-class dopant (isopropyl)",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:dbubi",
+      "kind": "dopant",
+      "canonical_name": "DBuBI",
+      "aliases": [
+        "DBuBI",
+        "DiBUBI"
+      ],
+      "smiles": null,
+      "note": "benzimidazoline-class dopant (butyl); DiBUBI is a case variant",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:istbi",
+      "kind": "dopant",
+      "canonical_name": "IStBI",
+      "aliases": [
+        "IStBI"
+      ],
+      "smiles": null,
+      "note": "benzimidazoline-class dopant",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:fecl4",
+      "kind": "dopant",
+      "canonical_name": "FeCl4",
+      "aliases": [
+        "FeCl4"
+      ],
+      "smiles": null,
+      "note": "Possibly an [FeCl4]- counter-ion or a typo for FeCl3; verify against the source",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:oa",
+      "kind": "dopant",
+      "canonical_name": "OA",
+      "aliases": [
+        "OA"
+      ],
+      "smiles": null,
+      "note": "Ambiguous abbreviation (oleylamine/oleic acid/other), common in CNT systems; verify against the source",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:tam",
+      "kind": "dopant",
+      "canonical_name": "TAM",
+      "aliases": [
+        "TAM"
+      ],
+      "smiles": null,
+      "note": "Ambiguous abbreviation; verify against the source",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:sodium-silica-gel",
+      "kind": "dopant",
+      "canonical_name": "Sodium silica gel",
+      "aliases": [
+        "Sodium silica gel"
+      ],
+      "smiles": null,
+      "note": "sodium–silica composite reductive dopant",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:trtpfb",
+      "kind": "dopant",
+      "canonical_name": "TrTPFB",
+      "aliases": [
+        "TrTPFB"
+      ],
+      "smiles": null,
+      "note": "fluorinated triarylborane-class Lewis acid",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:cutfsi",
+      "kind": "dopant",
+      "canonical_name": "CuTFSI",
+      "aliases": [
+        "CuTFSI"
+      ],
+      "smiles": null,
+      "note": "copper TFSI salt (possibly Cu(TFSI)2), ionic doping",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:agtfsi",
+      "kind": "dopant",
+      "canonical_name": "AgTFSI",
+      "aliases": [
+        "AgTFSI"
+      ],
+      "smiles": null,
+      "note": "silver TFSI salt",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:pspf",
+      "kind": "dopant",
+      "canonical_name": "PspF",
+      "aliases": [
+        "PspF"
+      ],
+      "smiles": null,
+      "note": "Ambiguous abbreviation; verify against the source",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:fetf",
+      "kind": "dopant",
+      "canonical_name": "Fetf",
+      "aliases": [
+        "Fetf"
+      ],
+      "smiles": null,
+      "note": "Abbreviation could not be resolved; verify against the source",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:ru-cp-mes-dimer",
+      "kind": "dopant",
+      "canonical_name": "(RuCp*mes)2",
+      "aliases": [
+        "(RuCp*mes)_2",
+        "RuCp*mes)2",
+        "RuCp*mes)3",
+        "RuCp*mes)4"
+      ],
+      "smiles": null,
+      "note": "ruthenium pentamethylcyclopentadienyl mesitylene dimer; the final three forms are entry variants",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:p2-tbu",
+      "kind": "dopant",
+      "canonical_name": "P2-t-Bu",
+      "aliases": [
+        "P2-t-Bu"
+      ],
+      "smiles": null,
+      "note": "Schwesinger phosphazene base",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:p4-tbu",
+      "kind": "dopant",
+      "canonical_name": "P4-t-Bu",
+      "aliases": [
+        "P4-t-Bu"
+      ],
+      "smiles": null,
+      "note": "Schwesinger phosphazene base",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:tmcn3-cp",
+      "kind": "dopant",
+      "canonical_name": "TMCN3-CP",
+      "aliases": [
+        "TMCN3-CP"
+      ],
+      "smiles": null,
+      "note": "cyano-cyclopropane-class strong acceptor",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:cn6-cp",
+      "kind": "dopant",
+      "canonical_name": "CN6-CP",
+      "aliases": [
+        "CN6-CP"
+      ],
+      "smiles": null,
+      "note": "hexacyano-cyclopropane-class strong acceptor",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:mo-tfd",
+      "kind": "dopant",
+      "canonical_name": "Mo(tfd-COCF3)3",
+      "aliases": [
+        "Mo(tfd-COCF3)3",
+        "Mo(tfd(CoCF3)3)"
+      ],
+      "smiles": null,
+      "note": "molybdenum tris[1-(trifluoroacetyl)-2-(trifluoromethyl)ethene-1,2-dithiolene]",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:meotpd-pf6",
+      "kind": "dopant",
+      "canonical_name": "MeOTPD2+(PF6)2",
+      "aliases": [
+        "MeOTPD2+(PF6)2"
+      ],
+      "smiles": null,
+      "note": "oxidized hole-transport molecular salt",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:piro-meotad-pf6",
+      "kind": "dopant",
+      "canonical_name": "piro-MeOTAD4+(PF6)4",
+      "aliases": [
+        "piro-MeOTAD4+(PF6)4"
+      ],
+      "smiles": null,
+      "note": "oxidized spiro-MeOTAD salt",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      }
+    },
+    {
+      "entity_id": "dopant:dae",
+      "kind": "dopant",
+      "canonical_name": "DAE",
+      "aliases": [
+        "DAE"
+      ],
+      "smiles": null,
+      "note": "Additive abbreviation used in a PEDOT:PSS system; verify against the source (possibly dimethylaminoethanol)",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:ddb",
+      "kind": "dopant",
+      "canonical_name": "DDB",
+      "aliases": [
+        "DDB"
+      ],
+      "smiles": null,
+      "note": "Ambiguous abbreviation; verify against the source",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "dopant:undetermined",
+      "kind": "dopant",
+      "canonical_name": "(unspecified)",
+      "aliases": [
+        "-",
+        "--",
+        "N/A"
+      ],
+      "smiles": null,
+      "note": "No valid dopant entry in the workbook",
+      "source_type": "expert_curated",
+      "review_status": "pending_literature_verification",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-12",
+        "basis": "domain knowledge; not literature-verified"
+      },
+      "needs_review": true
+    },
+    {
+      "entity_id": "material:dpp:pdpp3t-2hd",
+      "canonical_name": "PDPP3T (N,N'-bis(2-hexyldecyl))",
+      "kind": "material",
+      "aliases": [
+        "pdpp3t",
+        "pdpp-3t",
+        "PDPP3T",
+        "PDPP-3T"
+      ],
+      "smiles": "O=C1N(CC(CCCCCCCC)CCCCCC)C(c3ccc(-c4ccc([*])s4)s3)=C2C(=O)N(CC(CCCCCCCC)CCCCCC)C(c5ccc([*])s5)=C12",
+      "structure_role": "repeat_unit",
+      "side_chain_representation": "two 2-hexyldecyl chains, as reported",
+      "note": "DPP(T)2-alt-T; both N-(2-hexyldecyl) substituents are taken from the reported monomer; methyl substitution was not used.",
+      "canonical_smiles": "*c1ccc(C2=C3C(=O)N(CC(CCCCCC)CCCCCCCC)C(c4ccc(-c5ccc(*)s5)s4)=C3C(=O)N2CC(CCCCCC)CCCCCCCC)s1",
+      "source_type": "expert_curated",
+      "review_status": "verified",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-24T20:56:50Z",
+        "basis": "repeat unit assembled from primary-literature monomer identities; PubChem comonomer graph matched with RDKit",
+        "source_anchors": [
+          {
+            "doi": "10.1038/srep44704",
+            "locator": "Methods, PDPP3T synthesis and Figure 1",
+            "supports": "3,6-bis(5-bromothiophen-2-yl)-2,5-bis(2-hexyldecyl)DPP + 2,5-bis(trimethylstannyl)thiophene"
+          },
+          {
+            "doi": "10.1002/aelm.202000249",
+            "local_pdf": "data/raw/cda1feeaa5ed18fe_Hofmann et al. - 2020 - Chemical doping of conjugated polymers with the strong oxidant magic blue.pdf",
+            "pdf_page": 2,
+            "locator": "Figure 1",
+            "supports": "Complete PDPP-3T repeat-unit drawing, including C6H13/C8H17 side chains on both N atoms and three thiophene rings"
+          },
+          {
+            "doi": "10.1039/d0tc04094k",
+            "local_pdf": "data/raw/6df41e750b487dbd_d0tc04094k1_suppl.pdf",
+            "pdf_page": 22,
+            "locator": "Supplementary Figure S15a",
+            "supports": "The complete PDPP3T drawing repeats the C6H13/C8H17 side chains and DPP(T)2-alt-T connectivity"
+          }
+        ],
+        "identity_validation": {
+          "entity_id": "material:dpp:pdpp3t-2hd",
+          "ok": true,
+          "checks": {
+            "parse": true,
+            "expected_formula_match": true,
+            "ring_size_multiset_match": true,
+            "pubchem_comonomer_graph_match": true,
+            "wildcard_count_is_two": true
+          },
+          "computed_formula": "C50H72*2N2O2S3",
+          "computed_ring_sizes": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "canonical_smiles": "*c1ccc(C2=C3C(=O)N(CC(CCCCCC)CCCCCCCC)C(c4ccc(-c5ccc(*)s5)s4)=C3C(=O)N2CC(CCCCCC)CCCCCCCC)s1",
+          "comonomer_reference": {
+            "smiles": "C[Sn](C)(C)C1=CC=C(S1)[Sn](C)(C)C",
+            "cid": 12841052,
+            "iupac": "trimethyl-(5-trimethylstannylthiophen-2-yl)stannane",
+            "derived_diyl": "*c1ccc(*)s1"
+          }
+        }
+      },
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C50H72N2O2S3",
+        "computed_formula": {
+          "O": 2,
+          "H": 72,
+          "C": 50,
+          "N": 2,
+          "S": 3
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      },
+      "source_scope": {
+        "mode": "name_and_doi_allowlist",
+        "rules": [
+          {
+            "aliases": [
+              "pdpp3t"
+            ],
+            "dois": [
+              "10.1038/srep44704",
+              "10.1039/d0tc04094k"
+            ]
+          },
+          {
+            "aliases": [
+              "pdpp-3t"
+            ],
+            "dois": [
+              "10.1002/aelm.202000249"
+            ]
+          }
+        ],
+        "note": "The HD identity has been checked against Jung's monomer synthesis, Hofmann Figure 1 and the D0TC supplementary Figure S15. Other same-name samples still need primary-source identity checks."
+      },
+      "review": {
+        "reviewed_at": "2026-11-24T22:33:22Z",
+        "note": "Structure identity reviewed against Jung 2017 monomer synthesis, Hofmann 2020 Figure 1 (PDF p. 2), and D0TC04094K supplementary Figure S15 (PDF p. 22). Complete HD side chains and DPP(T)2-alt-T connectivity agree with the monomer-derived graph; formula/graph checks pass. This decision concerns structure identity only, not automatic verification of thermoelectric measurements."
+      }
+    },
+    {
+      "entity_id": "material:dpp:pdpptt-2od",
+      "canonical_name": "PDPP-TT (N,N'-bis(2-octyldodecyl))",
+      "kind": "material",
+      "aliases": [
+        "pdpptt",
+        "pdpp-tt",
+        "dppdtt",
+        "dpp-dtt",
+        "dppttt",
+        "PDPP-TT",
+        "DPPDTT",
+        "DPPTTT"
+      ],
+      "smiles": "O=C1N(CC(CCCCCCCCCC)CCCCCCCC)C(c3ccc(-c4cc5sc([*])cc5s4)s3)=C2C(=O)N(CC(CCCCCCCCCC)CCCCCCCC)C(c6ccc([*])s6)=C12",
+      "structure_role": "repeat_unit",
+      "side_chain_representation": "two 2-octyldodecyl chains, as reported",
+      "note": "DPP(T)2-alt-TT; TT is thieno[3,2-b]thiophene-2,5-diyl; N-(2-octyldodecyl) substituents are taken from the reported monomer. The corresponding OTE literature for DPPDTT and DPPTTT reports the same repeat-unit connectivity.",
+      "canonical_smiles": "*c1ccc(C2=C3C(=O)N(CC(CCCCCCCC)CCCCCCCCCC)C(c4ccc(-c5cc6sc(*)cc6s5)s4)=C3C(=O)N2CC(CCCCCCCC)CCCCCCCCCC)s1",
+      "source_type": "expert_curated",
+      "review_status": "verified",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-24T20:56:50Z",
+        "basis": "repeat unit assembled from primary-literature monomer identities; PubChem comonomer graph matched with RDKit",
+        "source_anchors": [
+          {
+            "doi": "10.1002/aelm.202000249",
+            "locator": "Experimental Section, Synthesis of PDPP-TT and PDPP-ene",
+            "supports": "3,6-bis(5-bromothiophen-2-yl)-2,5-bis(2-octyldodecyl)DPP + 2,5-bis(trimethylstannyl)thieno[3,2-b]thiophene"
+          },
+          {
+            "doi": "10.31635/ccschem.021.202101070",
+            "locator": "Abstract and Figure 1",
+            "supports": "DPPTTT full chemical name independently confirms OD side chains and the same DPP(T)2-alt-TT skeleton"
+          },
+          {
+            "doi": "10.1002/aelm.202000249",
+            "local_pdf": "data/raw/cda1feeaa5ed18fe_Hofmann et al. - 2020 - Chemical doping of conjugated polymers with the strong oxidant magic blue.pdf",
+            "locator": "Experimental Section, Synthesis of PDPP-TT and PDPP-ene, PDF p. 7",
+            "supports": "3,6-bis(5-bromothiophen-2-yl)-2,5-bis(2-octyldodecyl)DPP + 2,5-bis(trimethylstannyl)thieno[3,2-b]thiophene"
+          },
+          {
+            "doi": "10.31635/ccschem.021.202101070",
+            "local_pdf": "data/raw/dpp_literature/papers/10.31635_ccschem.021.202101070/10.31635_ccschem.021.202101070.pdf",
+            "locator": "Results and Discussion, first paragraph and Figure 1a; OA preprint package corresponding to this DOI",
+            "supports": "DPPTTT full chemical name confirms OD side chains and the same DPP(T)2-alt-TT skeleton"
+          },
+          {
+            "doi": "10.1002/adfm.202004378",
+            "local_pdf": "data/raw/dc89cde17cd05907_10.1002_adfm.202004378.pdf",
+            "pdf_page": 3,
+            "locator": "Scheme 1 and Section 2.1",
+            "supports": "DPP2T full chemical name and drawing show OD side chains; PDPP-TT comonomer graph matches DPP(T)2-alt-TT"
+          },
+          {
+            "doi": "10.1002/adfm.202212825",
+            "local_pdf": "data/raw/2c1ccc34e3bfd507_10.1002_adfm.202212825.pdf",
+            "pdf_pages": [
+              2,
+              3
+            ],
+            "locator": "Section 2.1 first paragraph and Figure 1a",
+            "supports": "DPPDTT full chemical name and drawing confirm OD side chains and the DPP(T)2-alt-TT repeat unit"
+          }
+        ],
+        "identity_validation": {
+          "entity_id": "material:dpp:pdpptt-2od",
+          "ok": true,
+          "checks": {
+            "parse": true,
+            "expected_formula_match": true,
+            "ring_size_multiset_match": true,
+            "pubchem_comonomer_graph_match": true,
+            "wildcard_count_is_two": true
+          },
+          "computed_formula": "C60H88*2N2O2S4",
+          "computed_ring_sizes": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "canonical_smiles": "*c1ccc(C2=C3C(=O)N(CC(CCCCCCCC)CCCCCCCCCC)C(c4ccc(-c5cc6sc(*)cc6s5)s4)=C3C(=O)N2CC(CCCCCCCC)CCCCCCCCCC)s1",
+          "comonomer_reference": {
+            "smiles": "C[Sn](C)(C)C1=CC2=C(S1)C=C(S2)[Sn](C)(C)C",
+            "cid": 12978043,
+            "iupac": "trimethyl-(5-trimethylstannylthieno[3,2-b]thiophen-2-yl)stannane",
+            "derived_diyl": "*c1cc2sc(*)cc2s1"
+          }
+        }
+      },
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C60H88N2O2S4",
+        "computed_formula": {
+          "O": 2,
+          "H": 88,
+          "C": 60,
+          "N": 2,
+          "S": 4
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      },
+      "source_scope": {
+        "mode": "name_and_doi_allowlist",
+        "rules": [
+          {
+            "aliases": [
+              "pdpptt",
+              "pdpp-tt"
+            ],
+            "dois": [
+              "10.1002/aelm.202000249",
+              "10.1002/adfm.202004378"
+            ]
+          },
+          {
+            "aliases": [
+              "dppttt"
+            ],
+            "dois": [
+              "10.31635/ccschem.021.202101070"
+            ]
+          },
+          {
+            "aliases": [
+              "dppdtt"
+            ],
+            "dois": [
+              "10.1002/adfm.202212825"
+            ]
+          }
+        ],
+        "note": "The same OD DPP(T)2-alt-TT identity has been checked in Hofmann 2020, the authors of AdFM 2004378, Wang 2021 and Min 2023 primary text/figures. No assignment is extended to other DPP derivatives."
+      },
+      "review": {
+        "reviewed_at": "2026-11-24T22:33:22Z",
+        "note": "Structure identity reviewed against Hofmann 2020 synthesis (PDF p. 7), AdFM 202004378 Scheme 1 (PDF p. 3), Wang 2021 full chemical name/Figure 1a, and Min 2023 Section 2.1/Figure 1a. Complete OD side chains and TT-2,5-diyl topology agree with the PubChem monomer-derived graph; formula/graph checks pass. This decision concerns structure identity only, not automatic verification of thermoelectric measurements."
+      }
+    },
+    {
+      "entity_id": "material:dpp:pdppene-2od",
+      "canonical_name": "PDPP-ene (N,N'-bis(2-octyldodecyl), E-vinylene)",
+      "kind": "material",
+      "aliases": [
+        "pdppene",
+        "pdpp-ene",
+        "PDPP-ene"
+      ],
+      "smiles": "O=C1N(CC(CCCCCCCCCC)CCCCCCCC)C(c3ccc(-c4ccc(/C=C/c5ccc([*])s5)s4)s3)=C2C(=O)N(CC(CCCCCCCCCC)CCCCCCCC)C(c6ccc([*])s6)=C12",
+      "structure_role": "repeat_unit",
+      "side_chain_representation": "two 2-octyldodecyl chains, as drawn in Hofmann Figure 4",
+      "review_status": "verified",
+      "source_scope": {
+        "mode": "name_and_doi_allowlist",
+        "rules": [
+          {
+            "aliases": [
+              "pdppene",
+              "pdpp-ene"
+            ],
+            "dois": [
+              "10.1002/aelm.202000249"
+            ]
+          }
+        ],
+        "note": "This E-vinylene repeat unit is assigned only to the explicitly drawn Hofmann PDPP-ene. Do not infer the same side chains, double-bond geometry or connectivity for other papers sharing the PDPP-ene label."
+      },
+      "note": "DPP(T)2-alt-[(E)-T–CH=CH–T], with two N-(2-octyldodecyl) side chains. The Hofmann and Choi papers retain a non-standard '(E)-...ethane' spelling; Hofmann's drawing explicitly shows the central double bond, while Choi's TiCl4/Zn coupling and olefinic-proton signal support a vinylene linkage rather than a saturated ethane backbone.",
+      "canonical_smiles": "*c1ccc(/C=C/c2ccc(-c3ccc(C4=C5C(=O)N(CC(CCCCCCCC)CCCCCCCCCC)C(c6ccc(*)s6)=C5C(=O)N4CC(CCCCCCCC)CCCCCCCCCC)s3)s2)s1",
+      "source_type": "expert_curated",
+      "provenance": {
+        "curator": "SciMaster",
+        "curated_at": "2026-11-25T00:49:26Z",
+        "basis": "repeat unit assembled from primary-literature monomer identities; PubChem comonomer graph matched with RDKit",
+        "source_anchors": [
+          {
+            "doi": "10.1002/aelm.202000249",
+            "local_pdf": "data/raw/cda1feeaa5ed18fe_Hofmann et al. - 2020 - Chemical doping of conjugated polymers with the strong oxidant magic blue.pdf",
+            "pdf_page": 5,
+            "locator": "PDPP-ene structural drawing in Figure 4",
+            "supports": "Complete DPP(T)2-vinylene-T2 repeat unit, two 2-octyldodecyl substituents and the central double bond"
+          },
+          {
+            "doi": "10.1002/aelm.202000249",
+            "local_pdf": "data/raw/cda1feeaa5ed18fe_Hofmann et al. - 2020 - Chemical doping of conjugated polymers with the strong oxidant magic blue.pdf",
+            "pdf_page": 7,
+            "locator": "Experimental synthesis of PDPP-TT and PDPP-ene",
+            "supports": "Dibromo-DPP(T)2 and the cited (E)-TVT distannyl comonomer in a 1:1 Stille-coupling procedure"
+          },
+          {
+            "doi": "10.1021/acs.chemmater.5b01274",
+            "local_pdf": "data/raw/dpp_literature/identified_refs/10.1021_acs.chemmater.5b01274/cm5b01274_si_001.pdf",
+            "pdf_page": 4,
+            "locator": "Synthesis of E-TVT and its stannylation",
+            "supports": "TiCl4/Zn reductive coupling of thiophene-2-carbaldehyde, 7.05 ppm olefinic 2H signal, and the E-TVT precursor. The source itself repeats the '(E)-...ethane' spelling, which is not treated as evidence for a saturated linkage."
+          }
+        ],
+        "identity_validation": {
+          "entity_id": "material:dpp:pdppene-2od",
+          "ok": true,
+          "checks": {
+            "parse": true,
+            "expected_formula_match": true,
+            "ring_size_multiset_match": true,
+            "pubchem_comonomer_graph_match": true,
+            "wildcard_count_is_two": true,
+            "local_evidence_files_present": true,
+            "required_cip_stereochemistry_match": true
+          },
+          "computed_formula": "C64H92*2N2O2S4",
+          "computed_ring_sizes": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "canonical_smiles": "*c1ccc(/C=C/c2ccc(-c3ccc(C4=C5C(=O)N(CC(CCCCCCCC)CCCCCCCCCC)C(c6ccc(*)s6)=C5C(=O)N4CC(CCCCCCCC)CCCCCCCCCC)s3)s2)s1",
+          "required_cip_stereochemistry": [
+            "E"
+          ],
+          "present_cip_double_bond_stereochemistry": [
+            "E"
+          ],
+          "comonomer_reference": {
+            "smiles": "C1=C(SC(=C1)Br)/C=C/C2=CC=C(S2)Br",
+            "cid": 6537079,
+            "iupac": "2-bromo-5-[(E)-2-(5-bromothiophen-2-yl)ethenyl]thiophene",
+            "precursor_kind": "dibromo_analogue",
+            "reference_scope": "Connectivity and E-stereochemistry of the T-(E)-T bridge only; the actual Hofmann route uses the trimethylstannyl-TVT precursor documented in Choi 2015 SI.",
+            "derived_diyl": "*c1ccc(/C=C/c2ccc(*)s2)s1"
+          }
+        }
+      },
+      "formula_verification": {
+        "checked": true,
+        "match": true,
+        "expected_formula": "C64H92N2O2S4",
+        "computed_formula": {
+          "O": 2,
+          "H": 92,
+          "C": 64,
+          "N": 2,
+          "S": 4
+        },
+        "checked_at": "2026-11-25T01:17:50Z",
+        "checked_by": "SciMaster",
+        "basis": "established repeat-unit / molecular formula; connectivity not literature-confirmed"
+      }
+    }
+  ],
+  "to_encode": [
+    {
+      "entity_id": "dopant:aps-fecl3",
+      "canonical_name": "APS + FeCl3",
+      "kind": "dopant",
+      "smiles": null,
+      "reason": "Composite oxidative-doping system comprising APS and FeCl3",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "dopant:bcf-f4tcnq",
+      "canonical_name": "BCF:F4TCNQ",
+      "kind": "dopant",
+      "smiles": null,
+      "reason": "Lewis-acid/acceptor ion-pair composite dopant",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "dopant:f4tcnq-f6tcnnq-cn6cp-motfd",
+      "canonical_name": "F4-TCNQ, F6-TCNNQ, CN6-CP, Mo(tfd-COCF3)3",
+      "kind": "dopant",
+      "smiles": null,
+      "reason": "Four acceptors compared in the same study; the multi-dopant cell was split",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "dopant:tos-tdae",
+      "canonical_name": "Tos + TDAE",
+      "kind": "dopant",
+      "smiles": null,
+      "reason": "Composite counter-ion-exchange and reductive-doping system",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:curated:bbl",
+      "canonical_name": "bbl",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Ladder polymer; verify against the source",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:curated:fbdppv",
+      "canonical_name": "fbdppv",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Verify the furan-fused DPP backbone against the source",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:curated:pcdtbt",
+      "canonical_name": "pcdtbt",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Carbazole–benzothiadiazole copolymer; encoding pending",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:curated:pdpp-3t",
+      "canonical_name": "pdpp-3t",
+      "kind": "material",
+      "smiles": null,
+      "reason": "DPP-3T; encoding pending",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:curated:pg42t-t",
+      "canonical_name": "pg42t-t",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Verify against the source",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:curated:pndi-t2",
+      "canonical_name": "pndi-t2",
+      "kind": "material",
+      "smiles": null,
+      "reason": "NDI bis-thiophene copolymer; structure clear but long, encoding pending",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:curated:pndi-tvt",
+      "canonical_name": "pndi-tvt",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Encoding pending",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:curated:pteg-2",
+      "canonical_name": "pteg-2",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Verify against the source",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:dpp-literature:dpp-c6c8-t",
+      "canonical_name": "DPP-C6C8-T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:2s-trans-pndit2",
+      "canonical_name": "2S-trans-PNDIT2",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:a-dcv-dpptt",
+      "canonical_name": "A-DCV-DPPTT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ad-swcnt",
+      "canonical_name": "AD SWCNT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:bacterial-cellulose",
+      "canonical_name": "bacterial cellulose",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:bbl",
+      "canonical_name": "BBL",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:bdppv",
+      "canonical_name": "BDPPV",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:btcnog-ft",
+      "canonical_name": "BTCNOg-FT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:btogcn-ft",
+      "canonical_name": "BTOgCN-FT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:clbdppv",
+      "canonical_name": "ClBDPPV",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:cng4t2-2ft",
+      "canonical_name": "CNg4T2-2FT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:cng4t2-cnt2",
+      "canonical_name": "CNg4T2-CNT2",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:dppdtt",
+      "canonical_name": "DPPDTT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:edips-swcnt",
+      "canonical_name": "eDIPS SWCNT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:eht6-20dpp",
+      "canonical_name": "EHT6-20DPP",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:f-bti2teg-ft",
+      "canonical_name": "f-BTI2TEG-FT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:f8dtbt",
+      "canonical_name": "F8DTBT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:f8t2",
+      "canonical_name": "F8T2",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:fbdppv",
+      "canonical_name": "FBDPPV",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:fbdppv-318",
+      "canonical_name": "FBDPPV-318",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:fbdppv-oeg",
+      "canonical_name": "FBDPPV-OEG",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:fbdppv-oeg30",
+      "canonical_name": "FBDPPV-OEG30",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:fbdppv-oeg50",
+      "canonical_name": "FBDPPV-OEG50",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:fbdppv-oeg70",
+      "canonical_name": "FBDPPV-OEG70",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:idtbt-cnt",
+      "canonical_name": "IDTBT/CNT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:mwcnts",
+      "canonical_name": "MWCNTs",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:n-pt1",
+      "canonical_name": "n-PT1",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:n-pt2",
+      "canonical_name": "n-PT2",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:n-pt3",
+      "canonical_name": "n-PT3",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:n-pt4",
+      "canonical_name": "n-PT4",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ndi-t1-swcnt",
+      "canonical_name": "NDI-T1/SWCNT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ni-btt",
+      "canonical_name": "Ni-btt",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ni-ibtt",
+      "canonical_name": "Ni-ibtt",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ni-ibtt-0-2-btt-0-8",
+      "canonical_name": "Ni(ibtt)0.2(btt)0.8",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ni-ibtt-0-5-btt-0-5",
+      "canonical_name": "Ni(ibtt)0.5(btt)0.5",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ntcdi-af4a",
+      "canonical_name": "NTCDI-AF4A",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ntcdi2dt-2t",
+      "canonical_name": "NTCDI2DT-2T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:orie-a213-c224nted-regioregular-p3ht",
+      "canonical_name": "Orie+A213:C224nted regioregular P3HT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-bdttt-dpp",
+      "canonical_name": "P(BDTTT-DPP)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-dbt-dpp",
+      "canonical_name": "P(DBT-DPP)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-eo-ndit2",
+      "canonical_name": "P(EO-NDIT2)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-g32t-t",
+      "canonical_name": "P(g32T-T)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-g4-2t-t",
+      "canonical_name": "p(g4 2T-T)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-gndi-gt2",
+      "canonical_name": "p(gNDI-gT2)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-ndi-alt-t270-co-tpt30",
+      "canonical_name": "P(NDI-alt-[T270-co-TPT30])",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-ndi-alt-t298-co-tpt2",
+      "canonical_name": "P(NDI-alt-[T298-co-TPT2])",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-ndi-alt-t2x-co-tpty",
+      "canonical_name": "P(NDI-alt-[T2x-co-TPTy])",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-ndi2od-t2",
+      "canonical_name": "P(NDI2OD-T2)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-pymph",
+      "canonical_name": "P(PymPh)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-pzdpp-ct2",
+      "canonical_name": "P(PzDPP-CT2)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-si-f",
+      "canonical_name": "P(Si–F)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-si-o",
+      "canonical_name": "P(Si–O)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-si-si",
+      "canonical_name": "P(Si–Si)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-tdpp-ct2",
+      "canonical_name": "P(TDPP-CT2)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p-tz5-dpp",
+      "canonical_name": "P-Tz5-DPP",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p1-no-name",
+      "canonical_name": "P1 (no name)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p2-no-name",
+      "canonical_name": "P2 (no name)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p3-4ehtv",
+      "canonical_name": "P3,4EHTV",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p3eht",
+      "canonical_name": "P3EHT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p3rse",
+      "canonical_name": "P3RSe",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p3rt",
+      "canonical_name": "P3RT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:p3rte",
+      "canonical_name": "P3RTe",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pbbtl",
+      "canonical_name": "PBBTL",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pbbtl-ch3",
+      "canonical_name": "PBBTL-CH3",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pbbtl-ph",
+      "canonical_name": "PBBTL-Ph",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pbdb-t",
+      "canonical_name": "PBDB-T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pbdp-t",
+      "canonical_name": "PBDP-T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pbdt-t",
+      "canonical_name": "PBDT-T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pbdt-tt",
+      "canonical_name": "PBDT-TT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pbdt-ttt",
+      "canonical_name": "PBDT-TTT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pbdtc2fbt",
+      "canonical_name": "PBDTC2FBT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pbdtc3fbt",
+      "canonical_name": "PBDTC3FBT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pbfdo",
+      "canonical_name": "PBFDO",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pc61bm",
+      "canonical_name": "PC61BM",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pcd1",
+      "canonical_name": "PCD1",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pcd2",
+      "canonical_name": "PCD2",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pcd3",
+      "canonical_name": "PCD3",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pcdtbt",
+      "canonical_name": "PCDTBT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pcdtpt",
+      "canonical_name": "PCDTPT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pcnbt-dpp",
+      "canonical_name": "PCNBT-DPP",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pcnbtse-dpp",
+      "canonical_name": "PCNBTSe-DPP",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pcni-bti",
+      "canonical_name": "PCNI-BTI",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pcni2-bti",
+      "canonical_name": "PCNI2-BTI",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdcnbse-dpp",
+      "canonical_name": "PDCNBSe-DPP",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdcnbt-dpp",
+      "canonical_name": "PDCNBT-DPP",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdfd-dtt-l",
+      "canonical_name": "-PDFD-DTT(L)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdfd-h",
+      "canonical_name": "PDFD-(H)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdfd-l",
+      "canonical_name": "PDFD-(L)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdfd-m",
+      "canonical_name": "PDFD-(M)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdfd-tt-l",
+      "canonical_name": "PDFD-TT(L)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdi-n-n-2-4-6-is-the-length-of-an-alkyl-chain-spacer-maximum-reported-values-for-n-6",
+      "canonical_name": "PDI-n (n=2, 4, 6 is the length of an alkyl chain spacer, maximum reported values for n=6)",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpin",
+      "canonical_name": "PDPIN",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpp-3t",
+      "canonical_name": "PDPP-3T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpp-4t",
+      "canonical_name": "PDPP-4T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpp-4t-edot",
+      "canonical_name": "PDPP-4T-EDOT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpp-5t",
+      "canonical_name": "PDPP-5T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpp-ene",
+      "canonical_name": "PDPP-ene",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpp-g32t0-3",
+      "canonical_name": "PDPP-g32T0.3",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpp-t-2-2-hd-2-3-meet",
+      "canonical_name": "PDPP[T]2{2-HD}2-3-MEET",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpp-t-2-teg-2-3-meet",
+      "canonical_name": "PDPP[T]2{TEG}2-3-MEET",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpp-t-tt-t",
+      "canonical_name": "PDPP-T-TT-T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpp-tt",
+      "canonical_name": "PDPP-TT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdpps-12",
+      "canonical_name": "PDPPS-12",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdppse-12",
+      "canonical_name": "PDPPSe-12",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdppse-12-pbttt",
+      "canonical_name": "PDPPSe-12:PBTTT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdppt",
+      "canonical_name": "PDPPT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pdvt-10",
+      "canonical_name": "PDVT-10",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pg32t-tt",
+      "canonical_name": "Pg32T-TT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pidf-bt",
+      "canonical_name": "PIDF-BT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:piq-a",
+      "canonical_name": "PIQ-A",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:piq-o",
+      "canonical_name": "PIQ-O",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pnb",
+      "canonical_name": "pNB",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pnb-tz",
+      "canonical_name": "pNB-Tz",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pnb-tzdp",
+      "canonical_name": "pNB-TzDP",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pndi-t2",
+      "canonical_name": "PNDI-T2",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pndi-tvt",
+      "canonical_name": "PNDI-TVT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pndi2c8teg-2tz",
+      "canonical_name": "PNDI2C8TEG-2Tz",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pndi2od-t2deg",
+      "canonical_name": "PNDI2OD-T2DEG",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pndi2od-t2do",
+      "canonical_name": "PNDI2OD-T2DO",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pndi2teg-2t",
+      "canonical_name": "PNDI2TEG-2T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pndi2teg-2tz",
+      "canonical_name": "PNDI2TEG-2Tz",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pndi2teg-t2deg",
+      "canonical_name": "PNDI2TEG-T2DEG",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pndi2teg-t2do",
+      "canonical_name": "PNDI2TEG-T2DO",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pndti-bbt-dt",
+      "canonical_name": "PNDTI-BBT-DT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pndtibbt-dp",
+      "canonical_name": "PNDTIBBT-DP",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:po12",
+      "canonical_name": "PO12",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:po16",
+      "canonical_name": "PO16",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:po8",
+      "canonical_name": "PO8",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pt-swcnt",
+      "canonical_name": "PT SWCNT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ptb7-th",
+      "canonical_name": "PTB7-Th",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ptbttv",
+      "canonical_name": "PTbTTV",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ptbttv-f",
+      "canonical_name": "PTbTTV-F",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pteg-1",
+      "canonical_name": "PTEG-1",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pteg-2",
+      "canonical_name": "PTEG-2",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ptqdpp-ft",
+      "canonical_name": "PTQDPP-FT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ptqdpp-t",
+      "canonical_name": "PTQDPP-T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:pttt-c10-pttse-c10",
+      "canonical_name": "PTTT-C10, PTTSe-C10",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:q-dcm-dpptt",
+      "canonical_name": "Q-DCM-DPPTT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:swcnt",
+      "canonical_name": "SWCNT",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:swcnt-pulsed-lv",
+      "canonical_name": "SWCNT pulsed LV",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:swnts-polymer-sorted-pfh-a-hipco-average-diameter-1-1-nm",
+      "canonical_name": "SWNTs polymer sorted. PFH-A/HiPCO. Average diameter = 1.1 nm.",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:swnts-polymer-sorted-pfh-a-lv",
+      "canonical_name": "SWNTs polymer sorted. PFH-A/LV.",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:swnts-polymer-sorted-pfo-bpy-lv-average-diameter-1-3-nm",
+      "canonical_name": "SWNTs polymer sorted. PFO-BPy/LV. Average diameter = 1.3 nm.",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:swnts-polymer-sorted-pfo-bpy-tuball-average-diameter-1-8-nm",
+      "canonical_name": "SWNTs polymer sorted. PFO-BPy/Tuball. Average diameter = 1.8 nm.",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:swnts-polymer-sorted-pfpd-plasma-torch-rn-020-pt-average-diameter-1-3-nm-polymer-removed-f",
+      "canonical_name": "SWNTs polymer sorted. PFPD/Plasma Torch RN-020 (PT). Average diameter = 1.3 nm. Polymer removed from thin film.",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:swnts-polymer-sorted-removable-polyfluorene-lv-average-diameter-1-3-nm-polymer-removed-fro",
+      "canonical_name": "SWNTs polymer sorted. Removable polyfluorene/LV. Average diameter = 1.3 nm. Polymer removed from thin film.",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:swnts-polymer-sorted-sg65i-pfo-7-5-chirality",
+      "canonical_name": "SWNTs polymer sorted. SG65i/PFO. (7,5) chirality.",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:swnts-polymer-sorted-smp-hipco-average-diameter-1-0-nm-polymer-removed-from-thin-film",
+      "canonical_name": "SWNTs polymer sorted. SMP/HiPCO. Average diameter = 1.0 nm. Polymer removed from thin film.",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:swnts-polymer-sorted-smp-plasma-torch-pt-average-diameter-1-0-nm-polymer-removed-from-thin",
+      "canonical_name": "SWNTs polymer sorted. SMP/Plasma Torch (PT). Average diameter = 1.0 nm. Polymer removed from thin film.",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:tbdopv-2t",
+      "canonical_name": "TBDOPV-2T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:tbdopv-t",
+      "canonical_name": "TBDOPV-T",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:tbdppv",
+      "canonical_name": "TBDPPV",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:tq1",
+      "canonical_name": "TQ1",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:tq1-mb",
+      "canonical_name": "TQ1_MB",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "material:horates:ufbdppv",
+      "canonical_name": "UFBDPPV",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    },
+    {
+      "entity_id": "poly:pedos-derivatives",
+      "canonical_name": "poly(3,4-ethylenedioxyselenophene) derivatives",
+      "kind": "material",
+      "smiles": null,
+      "reason": "Material entity has no curated machine-readable structure; do not infer from the label.",
+      "review_status": "pending_literature_verification"
+    }
+  ],
+  "_formula_verification_run": {
+    "checked_at": "2026-11-25T01:17:50Z",
+    "summary": {
+      "pass": 36
+    }
+  },
+  "_dpp_backfill_run": {
+    "added": [
+      "material:dpp:pdppene-2od"
+    ],
+    "at": "2026-11-25T00:49:26Z",
+    "identity_method": "formula + ring-size + PubChem comonomer graph match"
+  }
+}

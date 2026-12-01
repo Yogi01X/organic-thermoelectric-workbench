@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -e '.[base,test]'
+      - run: python -m pytest -q
+      - run: node --check docs/guide/guide.js
+      - run: node --check docs/explorer/explorer.js
+      - run: node --check docs/explorer/benchmark/benchmark.js
+      - run: python scripts/validate_public_explorer.py
+      - run: python scripts/validate_evaluation.py
+      - run: python scripts/render_readme_overview.py --check
+      - run: python scripts/render_workflow_svgs.py --check
+      - run: python -m compileall -q src scripts
